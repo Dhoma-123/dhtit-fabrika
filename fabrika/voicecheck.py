@@ -14,21 +14,36 @@ def audio16k(path):
     return np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768
 
 
+NUM = {"zero": "0", "një": "1", "dy": "2", "tre": "3", "katër": "4", "pesë": "5", "gjashtë": "6",
+       "shtatë": "7", "tetë": "8", "nëntë": "9", "dhjetë": "10"}
+
+
 def words(s):
-    return re.findall(r"[a-zçë]+", s.lower())
+    s = s.lower().replace("%", " për qind")
+    return [NUM.get(w, w) for w in re.findall(r"[a-zçë]+|\d+", s)]
+
+
+def found(w, heard):
+    """Fuzzy: Whisper spells Albanian loosely, so accept close spellings (not for numbers)."""
+    import difflib
+    if w.isdigit():
+        return w in heard
+    return w in heard or bool(difflib.get_close_matches(w, heard, n=1, cutoff=0.72))
 
 
 def main(job_path, video):
     from faster_whisper import WhisperModel
     job = json.loads(Path(job_path).read_text(encoding="utf-8"))
     script = [b["say"] for b in job["beats"]] + [job.get("closing_say", "")]
-    model = WhisperModel("small", device="cpu", compute_type="int8")
+    model = WhisperModel("medium", device="cpu", compute_type="int8")
     segs, _ = model.transcribe(audio16k(video), language="sq", word_timestamps=False)
     heard = [dict(start=round(s.start, 1), end=round(s.end, 1), text=s.text.strip()) for s in segs]
-    want, got = words(" ".join(script)), set(words(" ".join(h["text"] for h in heard)))
-    missing = [w for w in dict.fromkeys(want) if w not in got]
+    want, got = words(" ".join(script)), list(set(words(" ".join(h["text"] for h in heard))))
+    missing = [w for w in dict.fromkeys(want) if not found(w, got)]
+    nums_script = [w for w in want if w.isdigit()]
+    nums_heard = [w for w in words(" ".join(h["text"] for h in heard)) if w.isdigit()]
     rep = dict(video=str(video), word_match=round(1 - len(missing) / max(1, len(set(want))), 2),
-               missing_words=missing, heard=heard)
+               missing_words=missing, numbers_script=nums_script, numbers_heard=nums_heard, heard=heard)
     out = Path(video).with_name(Path(job_path).stem + "-voicecheck.json")
     out.write_text(json.dumps(rep, indent=2, ensure_ascii=False))
     print(json.dumps(rep, indent=2, ensure_ascii=False))
