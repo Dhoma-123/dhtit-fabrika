@@ -3,7 +3,7 @@ name: Voice check
 on:
   push:
     branches: [main]
-    paths: ["out/reels/*.mp4", "fabrika/voicecheck.py"]
+    paths: ["fabrika/voicecheck.py", ".github/workflows/voicecheck.yml"]
   workflow_dispatch:
 
 concurrency:
@@ -28,7 +28,7 @@ jobs:
           for v in out/reels/*-A.mp4; do
             n=$(basename "$v" -A.mp4)
             [ -f "out/reels/$n-voicecheck.json" ] && [ "out/reels/$n-voicecheck.json" -nt "$v" ] && continue
-            python fabrika/voicecheck.py "jobs/reels/$n.json" "$v" 2>&1 | tee -a out/reels/log.txt
+            python fabrika/voicecheck.py "jobs/reels/$n.json" "$v" 2>&1 | tee -a out/reels/voicecheck-log.txt
           done
       - name: Commit
         if: always()

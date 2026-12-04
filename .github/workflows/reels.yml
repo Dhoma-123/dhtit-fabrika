@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: sudo apt-get install -y -qq ffmpeg > /dev/null
-      - run: pip install pillow requests faster-whisper
+      - run: pip install pillow requests numpy faster-whisper
       - name: Render reels
         env:
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
@@ -31,6 +31,9 @@ jobs:
           mkdir -p out/reels
           set -o pipefail
           for f in jobs/reels/*.json; do python fabrika/reel.py "$f" 2>&1 | tee -a out/reels/log.txt; done
+      - name: Voice check
+        run: |
+          for f in jobs/reels/*.json; do n=$(basename "$f" .json); [ -f "out/reels/$n-A.mp4" ] && python fabrika/voicecheck.py "$f" "out/reels/$n-A.mp4" 2>&1 | tee -a out/reels/voicecheck-log.txt; done
       - name: Commit
         if: always()
         run: |
