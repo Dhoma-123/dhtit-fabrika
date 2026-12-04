@@ -1,0 +1,110 @@
+{
+  "video": "out/reels/2026-12-04-inflacioni-A.mp4",
+  "word_match": 0.26,
+  "missing_words": [
+    "tetor",
+    "arriti",
+    "tre",
+    "pesë",
+    "qind",
+    "rritjen",
+    "shtynë",
+    "ushqimet",
+    "katër",
+    "shtrenjta",
+    "një",
+    "vit",
+    "parë",
+    "rritën",
+    "dy",
+    "restorantet",
+    "furrat",
+    "dyqanet",
+    "ushqimeve",
+    "blejnë",
+    "lëndën",
+    "shtrenjt",
+    "ndërkohë",
+    "çmimet",
+    "restorante",
+    "ranë",
+    "zero",
+    "kosto",
+    "lartë",
+    "çmime",
+    "ulëta",
+    "marzhet",
+    "ngushtohen",
+    "shqipërisë",
+    "mban",
+    "por",
+    "mund",
+    "ta",
+    "rrisë",
+    "nëse",
+    "vazhdojnë",
+    "kjo",
+    "do",
+    "shtrenjtonte",
+    "ndiqni",
+    "dhomën",
+    "tregtisë",
+    "çdo",
+    "ndryshim",
+    "prek",
+    "biznesin",
+    "tuaj"
+  ],
+  "heard": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Inflacioni në tëtor arit i në 3 presje 5%."
+    },
+    {
+      "start": 4.0,
+      "end": 9.0,
+      "text": "Rit i në eštu në shqimet, 4 presje 4% më të shtrenta se njëvit më par."
+    },
+    {
+      "start": 9.0,
+      "end": 13.0,
+      "text": "Vetëm në tëtor u shqimet u ritën me 2 presje 9%."
+    },
+    {
+      "start": 13.0,
+      "end": 19.0,
+      "text": "Restaurante të hotelet furat dhe duqjane të u shqimetve e blen lëndene par më shtrent."
+    },
+    {
+      "start": 19.0,
+      "end": 24.0,
+      "text": "Durko të shmimet në restaurante eran me 0 presje 5%."
+    },
+    {
+      "start": 24.0,
+      "end": 28.0,
+      "text": "Kostomë e lar të dhe të shmime më të ulta marjët në guštohen."
+    },
+    {
+      "start": 28.0,
+      "end": 32.0,
+      "text": "Banka e shqipri se mba normën bazë në 2 presje 5%"
+    },
+    {
+      "start": 32.0,
+      "end": 35.0,
+      "text": "për muntaris në se të shmime dë vašdojnë."
+    },
+    {
+      "start": 35.0,
+      "end": 37.0,
+      "text": "Që odotashtrejn të të kredinë."
+    },
+    {
+      "start": 37.0,
+      "end": 42.0,
+      "text": "Ndjeknë i domën e të rektis për të të të të rëshim që preg biznesiën të uëjë."
+    }
+  ]
+}
