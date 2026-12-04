@@ -1,0 +1,42 @@
+name: Voice check
+
+on:
+  push:
+    branches: [main]
+    paths: ["out/reels/*.mp4", "fabrika/voicecheck.py"]
+  workflow_dispatch:
+
+concurrency:
+  group: fabrika
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get install -y -qq ffmpeg > /dev/null
+      - run: pip install faster-whisper numpy
+      - name: Check every reel that has no check yet
+        run: |
+          for v in out/reels/*-A.mp4; do
+            n=$(basename "$v" -A.mp4)
+            [ -f "out/reels/$n-voicecheck.json" ] && [ "out/reels/$n-voicecheck.json" -nt "$v" ] && continue
+            python fabrika/voicecheck.py "jobs/reels/$n.json" "$v" 2>&1 | tee -a out/reels/log.txt
+          done
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "fabrika-bot"
+          git config user.email "fabrika-bot@users.noreply.github.com"
+          git add out
+          git diff --cached --quiet && exit 0
+          git commit -m "Voice check"
+          git pull --rebase
+          git push

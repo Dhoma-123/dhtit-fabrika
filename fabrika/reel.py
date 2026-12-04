@@ -403,11 +403,7 @@ def main(path):
         out = ROOT / "out/reels" / f"{stem}-{style}.mp4"
         render(job, style, out, clips, durs)
         print("rendered", out, round(sum(durs), 1), "s")
-    rep = check_voice(job, clips)
-    if rep is not None:
-        (ROOT / "out/reels" / f"{stem}-voicecheck.json").write_text(json.dumps(rep, indent=2, ensure_ascii=False))
-        print(json.dumps(rep, indent=2, ensure_ascii=False))
-
+    # the voice check runs separately (fabrika/voicecheck.py) on the finished video
 
 if __name__ == "__main__":
     main(sys.argv[1])
