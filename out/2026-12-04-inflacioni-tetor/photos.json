@@ -1,0 +1,26 @@
+[
+  {
+    "variant": "v1",
+    "query": "supermarket shelves",
+    "pixabay_id": 6594694,
+    "page": "https://pixabay.com/photos/supermarket-woman-shopping-colombia-6594694/",
+    "author": "jsylatorre95",
+    "text_zone_luminance": 25.4
+  },
+  {
+    "variant": "v2",
+    "query": "vegetable market",
+    "pixabay_id": 9793306,
+    "page": "https://pixabay.com/photos/gourd-pumpkin-fall-9793306/",
+    "author": "Couleur",
+    "text_zone_luminance": 30.8
+  },
+  {
+    "variant": "v3",
+    "query": "grocery shopping",
+    "pixabay_id": 4527427,
+    "page": "https://pixabay.com/photos/shop-products-purchase-4527427/",
+    "author": "Sunriseforever",
+    "text_zone_luminance": 32.6
+  }
+]
