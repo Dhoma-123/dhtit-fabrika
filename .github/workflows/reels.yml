@@ -22,10 +22,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: sudo apt-get install -y -qq ffmpeg > /dev/null
-      - run: pip install pillow requests
+      - run: pip install pillow requests faster-whisper
       - name: Render reels
         env:
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: for f in jobs/reels/*.json; do python fabrika/reel.py "$f"; done
       - name: Commit
         run: |

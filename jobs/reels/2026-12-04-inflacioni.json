@@ -1,15 +1,35 @@
 {
-  "styles": ["A", "AB"],
-  "source_short": "INSTAT, IHÇK tetor 2026",
-  "beats": [
-    {"photo": 71776, "tag": "Inflacioni · tetor 2026", "big": "Ushqimet +4,4% në një vit", "small": "Inflacioni në total: 3,5%"},
-    {"photo": 4282016, "big": "Restorantet dhe tregtia blejnë më shtrenjt", "small": "Ushqimet: +2,1% vetëm në tetor"},
-    {"photo": 7782610, "big": "Por çmimet në restorante ranë 0,5%", "small": "Kosto më e lartë, çmime më të ulëta: presion mbi marzhet"},
-    {"photo": 4556565, "big": "Kush preket më shumë", "small": "Tregtia e ushqimeve, restorantet dhe hotelet"}
+  "styles": [
+    "A"
   ],
-  "cards": [
-    {"tag": "1 · Kostoja e lëndës së parë", "number": "+2,1%", "lines": ["Ushqimet dhe pijet joalkoolike, vetëm në tetor"], "note": "+4,4% krahasuar me një vit më parë."},
-    {"tag": "2 · Çmimet në gastronomi", "number": "−0,5%", "down": true, "lines": ["Restorante dhe shërbime akomodimi, në tetor"], "note": "Kosto më e lartë, çmime më të ulëta: presion mbi marzhet."},
-    {"tag": "3 · Kush preket më shumë", "lines": ["Tregtia e ushqimeve, restorantet dhe hotelet"], "note": "Inflacioni në total: 3,5%."}
+  "music": "uplifting-1.mp3",
+  "source_short": "INSTAT, IHÇK tetor 2026",
+  "closing_say": "Ndiqni Dhomën e Tregtisë për çdo ndryshim që prek biznesin tuaj.",
+  "beats": [
+    {
+      "photo": 71776,
+      "tag": "Inflacioni · tetor 2026",
+      "big": "Ushqimet +4,4% në një vit",
+      "small": "Inflacioni në total: 3,5%",
+      "say": "Inflacioni në tetor arriti në tre presje pesë për qind. Rritjen e shtynë ushqimet, katër presje katër për qind më të shtrenjta se një vit më parë."
+    },
+    {
+      "photo": 4282016,
+      "big": "Restorantet dhe tregtia blejnë më shtrenjt",
+      "small": "Ushqimet: +2,1% vetëm në tetor",
+      "say": "Vetëm në tetor ushqimet u rritën me dy presje një për qind. Restorantet, hotelet, furrat dhe dyqanet e ushqimeve e blejnë lëndën e parë më shtrenjt."
+    },
+    {
+      "photo": 7782610,
+      "big": "Por çmimet në restorante ranë 0,5%",
+      "small": "Kosto më e lartë, çmime më të ulëta: presion mbi marzhet",
+      "say": "Ndërkohë, çmimet në restorante ranë me zero presje pesë për qind. Kosto më e lartë dhe çmime më të ulëta: marzhet ngushtohen."
+    },
+    {
+      "photo": 4556565,
+      "big": "Çfarë të ndiqni",
+      "small": "Norma bazë e Bankës së Shqipërisë: 2,5%",
+      "say": "Banka e Shqipërisë e mban normën bazë në dy presje pesë për qind, por mund ta rrisë nëse çmimet vazhdojnë. Kjo do ta shtrenjtonte kredinë."
+    }
   ]
 }

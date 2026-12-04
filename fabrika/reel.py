@@ -214,18 +214,71 @@ def end_layer(source):
     return lay
 
 
+# ---------------- voice + music ----------------
+GEMINI_MODEL = "gemini-3.8-flash-tts"
+VOICE = "Despina"
+VOICE_STYLE = ("Read in standard Albanian, calm, clear and professional, like a presenter of business news "
+               "on a serious channel. Normal pace, warm but not excited. Pronounce numbers exactly as written.")
+MUSIC = ROOT / "fabrika/music"
+
+
+def run(cmd):
+    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+def duration(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
+                         capture_output=True, text=True).stdout
+    return float(out.strip())
+
+
+def gemini_tts(text, out_wav):
+    import base64, time, requests
+    key = os.environ["GEMINI_API_KEY"]
+    bodies = [
+        {"contents": [{"role": "user", "parts": [{"text": text, "speech_metadata": {"style": VOICE_STYLE}}]}],
+         "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"voice": VOICE}}}},
+        {"contents": [{"role": "user", "parts": [{"text": f"{VOICE_STYLE}\n{text}"}]}],
+         "generationConfig": {"responseModalities": ["AUDIO"],
+                              "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE}}}}},
+    ]
+    last = ""
+    for attempt in range(3):
+        for body in bodies:
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent",
+                              headers={"x-goog-api-key": key}, json=body, timeout=180)
+            if r.status_code == 200:
+                part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
+                raw = base64.b64decode(part["data"])
+                src = out_wav.with_suffix(".raw")
+                src.write_bytes(raw)
+                inp = ["-i", str(src)] if raw[:4] == b"RIFF" else ["-f", "s16le", "-ar", "24000", "-ac", "1", "-i", str(src)]
+                # trim leading/trailing silence so beats start on the voice
+                run(["ffmpeg", "-y", *inp, "-af",
+                     "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                     "silenceremove=start_periods=1:start_threshold=-45dB,areverse",
+                     "-ar", "44100", "-ac", "1", str(out_wav)])
+                return
+            last = f"{r.status_code} {r.text[:200]}"
+            if r.status_code == 429:
+                break
+        time.sleep(65)
+    raise RuntimeError("gemini tts failed: " + last)
+
+
 # ---------------- timeline ----------------
-def build(job, style):
+LEAD, TAIL = 0.35, 0.55   # silence before / after the voice in each beat
+
+
+def build(job, style, durs):
     beats = job["beats"]
     photos = [prep_photo(pixabay_by_id(b["photo"])) if (style == "A" or i == 0) else None
               for i, b in enumerate(beats)]
     segs, t = [], 0.0
-    for i in range(len(beats)):
-        d = HOOK if i == 0 else BEAT
+    for d in durs[:-1]:
         segs.append((t, t + d))
         t += d
-    end = (t, t + ENDLEN)
-    total = end[1]
+    end = (t, t + durs[-1])
     cards = [card(c) for c in job.get("cards", [])]
     text_layers = [text_block(b) for b in beats]
     endl = end_layer(job["source_short"])
@@ -239,14 +292,13 @@ def build(job, style):
     def frame(tt):
         if tt >= end[0]:
             a = ease((tt - end[0]) / TR)
-            last = scene_bg(len(beats) - 1, end[0])
-            return Image.blend(last, endl, a).convert("RGB")
+            return Image.blend(scene_bg(len(beats) - 1, end[0]), endl, a).convert("RGB")
         i = next(k for k, (a, b) in enumerate(segs) if a <= tt < b)
         a, b = segs[i]
         bg = scene_bg(i, tt)
-        if i > 0 and tt - a < TR:  # crossfade from previous scene
+        if i > 0 and tt - a < TR:
             bg = Image.blend(scene_bg(i - 1, a), bg, ease((tt - a) / TR))
-        ain = ease((tt - a - 0.15) / TR)
+        ain = ease((tt - a - 0.1) / TR)
         aout = ease((b - tt) / 0.3) if i < len(beats) - 1 else ease((end[0] + TR - tt) / TR)
         al = max(0.0, min(ain, aout))
         dy = int((1 - ain) * 70)
@@ -258,29 +310,101 @@ def build(job, style):
         bg.alpha_composite(header(tt, segs))
         return bg.convert("RGB")
 
-    return frame, total
+    return frame, end[1]
 
 
-def render(job, style, out):
-    frame, total = build(job, style)
+def voice_track(job, tmp):
+    """One TTS clip per beat (+ closing line). Returns clip paths and beat durations."""
+    lines = [b["say"] for b in job["beats"]] + [job.get("closing_say", "")]
+    clips, durs = [], []
+    for k, text in enumerate(lines):
+        if not text:
+            clips.append(None)
+            durs.append(ENDLEN)
+            continue
+        wav = tmp / f"v{k}.wav"
+        gemini_tts(text, wav)
+        clips.append(wav)
+        d = LEAD + duration(wav) + TAIL
+        durs.append(max(d, HOOK if k == 0 else 3.0))
+    return clips, durs
+
+
+def check_voice(job, clips):
+    """Transcribe each clip and compare with the script (word overlap)."""
+    import re
+    try:
+        from faster_whisper import WhisperModel
+    except ImportError:
+        return None
+    model = WhisperModel("small", device="cpu", compute_type="int8")
+    norm = lambda s: re.findall(r"[a-zçë]+", s.lower())
+    report = []
+    lines = [b["say"] for b in job["beats"]] + [job.get("closing_say", "")]
+    for text, clip in zip(lines, clips):
+        if not clip:
+            continue
+        segs, _ = model.transcribe(str(clip), language="sq")
+        heard = " ".join(s.text for s in segs)
+        a, b = norm(text), norm(heard)
+        overlap = len(set(a) & set(b)) / max(1, len(set(a)))
+        report.append({"script": text, "heard": heard.strip(), "word_match": round(overlap, 2)})
+    return report
+
+
+def render(job, style, out, clips, durs):
+    frame, total = build(job, style, durs)
     out.parent.mkdir(parents=True, exist_ok=True)
+    silent = out.with_suffix(".silent.mp4")
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
-                          "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                          "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-shortest",
-                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
-                          "-c:a", "aac", "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
+                          "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
+                          "-crf", "20", "-pix_fmt", "yuv420p", str(silent)], stdin=subprocess.PIPE)
     for k in range(int(total * FPS)):
         p.stdin.write(frame(k / FPS).tobytes())
     p.stdin.close()
     p.wait()
+    # voice: each clip placed at its beat start + LEAD
+    starts, t = [], 0.0
+    for d in durs:
+        starts.append(t + LEAD)
+        t += d
+    inputs, parts, labels = [], [], []
+    for k, (clip, st) in enumerate(zip(clips, starts)):
+        if clip:
+            inputs += ["-i", str(clip)]
+            n = len(labels) + 1
+            parts.append(f"[{n}:a]adelay={int(st * 1000)}|{int(st * 1000)},aresample=44100[a{n}]")
+            labels.append(f"[a{n}]")
+    music = MUSIC / job.get("music", "uplifting-1.mp3")
+    mi = len(labels) + 1
+    flt = (";".join(parts) + f";{''.join(labels)}amix=inputs={len(labels)}:normalize=0,apad,atrim=0:{total},"
+           f"loudnorm=I=-16:TP=-2,asplit=2[vo][sc];"
+           f"[{mi}:a]atrim=0:{total},volume=0.10,afade=t=out:st={total - 2}:d=2[m];"
+           f"[m][sc]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=400[md];"
+           f"[vo][md]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[out]")
+    run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"anullsrc=r=44100:cl=stereo:d={total}", *inputs,
+         "-stream_loop", "-1", "-i", str(music), "-filter_complex", flt, "-map", "[out]",
+         "-ac", "2", "-ar", "44100", str(out.with_suffix(".m4a"))])
+    run(["ffmpeg", "-y", "-i", str(silent), "-i", str(out.with_suffix(".m4a")), "-map", "0:v", "-map", "1:a",
+         "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(out)])
+    silent.unlink()
+    out.with_suffix(".m4a").unlink()
 
 
 def main(path):
+    import tempfile
     job = json.loads(Path(path).read_text(encoding="utf-8"))
+    stem = Path(path).stem
+    tmp = Path(tempfile.mkdtemp())
+    clips, durs = voice_track(job, tmp)
     for style in job.get("styles", ["A"]):
-        out = ROOT / "out/reels" / f"{Path(path).stem}-{style}.mp4"
-        render(job, style, out)
-        print("rendered", out)
+        out = ROOT / "out/reels" / f"{stem}-{style}.mp4"
+        render(job, style, out, clips, durs)
+        print("rendered", out, round(sum(durs), 1), "s")
+    rep = check_voice(job, clips)
+    if rep is not None:
+        (ROOT / "out/reels" / f"{stem}-voicecheck.json").write_text(json.dumps(rep, indent=2, ensure_ascii=False))
+        print(json.dumps(rep, indent=2, ensure_ascii=False))
 
 
 if __name__ == "__main__":
