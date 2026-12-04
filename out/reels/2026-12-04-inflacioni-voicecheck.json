@@ -1,110 +1,95 @@
 {
   "video": "out/reels/2026-12-04-inflacioni-A.mp4",
-  "word_match": 0.26,
+  "word_match": 0.83,
   "missing_words": [
-    "tetor",
-    "arriti",
-    "tre",
-    "pesë",
-    "qind",
     "rritjen",
     "shtynë",
-    "ushqimet",
-    "katër",
-    "shtrenjta",
-    "një",
-    "vit",
-    "parë",
-    "rritën",
-    "dy",
-    "restorantet",
-    "furrat",
-    "dyqanet",
-    "ushqimeve",
-    "blejnë",
-    "lëndën",
-    "shtrenjt",
-    "ndërkohë",
-    "çmimet",
-    "restorante",
-    "ranë",
-    "zero",
-    "kosto",
-    "lartë",
-    "çmime",
-    "ulëta",
-    "marzhet",
-    "ngushtohen",
-    "shqipërisë",
-    "mban",
-    "por",
+    "u",
+    "me",
     "mund",
     "ta",
     "rrisë",
     "nëse",
     "vazhdojnë",
-    "kjo",
     "do",
-    "shtrenjtonte",
     "ndiqni",
-    "dhomën",
-    "tregtisë",
-    "çdo",
-    "ndryshim",
-    "prek",
-    "biznesin",
-    "tuaj"
+    "çdo"
+  ],
+  "numbers_script": [
+    "3",
+    "5",
+    "4",
+    "4",
+    "1",
+    "2",
+    "1",
+    "0",
+    "5",
+    "2",
+    "5"
+  ],
+  "numbers_heard": [
+    "3",
+    "5",
+    "4",
+    "4",
+    "2",
+    "1",
+    "0",
+    "5",
+    "2",
+    "5"
   ],
   "heard": [
     {
       "start": 0.0,
       "end": 4.0,
-      "text": "Inflacioni në tëtor arit i në 3 presje 5%."
+      "text": "Inflacjun i në tëtor, arriti në tre presje 5%."
     },
     {
       "start": 4.0,
       "end": 9.0,
-      "text": "Rit i në eštu në shqimet, 4 presje 4% më të shtrenta se njëvit më par."
+      "text": "Ritja në ashtun ushqimet, 4%-4% më të shtrenda se nje vitë më par."
     },
     {
       "start": 9.0,
       "end": 13.0,
-      "text": "Vetëm në tëtor u shqimet u ritën me 2 presje 9%."
+      "text": "Vetëm në tëtor, ushqimet urritën më 2%-1%."
     },
     {
       "start": 13.0,
       "end": 19.0,
-      "text": "Restaurante të hotelet furat dhe duqjane të u shqimetve e blen lëndene par më shtrent."
+      "text": "Restorantët, hoteleët, furat dhe duqane të ushqimeve e blenë lëndën e par më shtrend."
     },
     {
-      "start": 19.0,
+      "start": 20.0,
       "end": 24.0,
-      "text": "Durko të shmimet në restaurante eran me 0 presje 5%."
+      "text": "Dërko të shmimet në restorantë eran më 0%-5%."
     },
     {
       "start": 24.0,
       "end": 28.0,
-      "text": "Kostomë e lar të dhe të shmime më të ulta marjët në guštohen."
+      "text": "Kosto më e larët dhe shmime më të ulta, marget në gushtohen."
     },
     {
-      "start": 28.0,
-      "end": 32.0,
-      "text": "Banka e shqipri se mba normën bazë në 2 presje 5%"
+      "start": 29.0,
+      "end": 33.0,
+      "text": "Banka e Shqipris emba normën bazë në 2%-5%,"
     },
     {
-      "start": 32.0,
-      "end": 35.0,
-      "text": "për muntaris në se të shmime dë vašdojnë."
+      "start": 33.0,
+      "end": 36.0,
+      "text": "por muntaris në se qmimet važdojnë."
     },
     {
-      "start": 35.0,
-      "end": 37.0,
-      "text": "Që odotashtrejn të të kredinë."
+      "start": 36.0,
+      "end": 38.0,
+      "text": "Kjo dhe të ashtrendon të kredin."
     },
     {
-      "start": 37.0,
+      "start": 38.0,
       "end": 42.0,
-      "text": "Ndjeknë i domën e të rektis për të të të të rëshim që preg biznesiën të uëjë."
+      "text": "Ndjekn idhomën e trektis për qëdhë ndryshim që prek bisnesin të uaj."
     }
   ]
 }

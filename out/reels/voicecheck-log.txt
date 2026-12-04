@@ -109,3 +109,99 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
     }
   ]
 }
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{
+  "video": "out/reels/2026-12-04-inflacioni-A.mp4",
+  "word_match": 0.83,
+  "missing_words": [
+    "rritjen",
+    "shtynë",
+    "u",
+    "me",
+    "mund",
+    "ta",
+    "rrisë",
+    "nëse",
+    "vazhdojnë",
+    "do",
+    "ndiqni",
+    "çdo"
+  ],
+  "numbers_script": [
+    "3",
+    "5",
+    "4",
+    "4",
+    "1",
+    "2",
+    "1",
+    "0",
+    "5",
+    "2",
+    "5"
+  ],
+  "numbers_heard": [
+    "3",
+    "5",
+    "4",
+    "4",
+    "2",
+    "1",
+    "0",
+    "5",
+    "2",
+    "5"
+  ],
+  "heard": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "Inflacjun i në tëtor, arriti në tre presje 5%."
+    },
+    {
+      "start": 4.0,
+      "end": 9.0,
+      "text": "Ritja në ashtun ushqimet, 4%-4% më të shtrenda se nje vitë më par."
+    },
+    {
+      "start": 9.0,
+      "end": 13.0,
+      "text": "Vetëm në tëtor, ushqimet urritën më 2%-1%."
+    },
+    {
+      "start": 13.0,
+      "end": 19.0,
+      "text": "Restorantët, hoteleët, furat dhe duqane të ushqimeve e blenë lëndën e par më shtrend."
+    },
+    {
+      "start": 20.0,
+      "end": 24.0,
+      "text": "Dërko të shmimet në restorantë eran më 0%-5%."
+    },
+    {
+      "start": 24.0,
+      "end": 28.0,
+      "text": "Kosto më e larët dhe shmime më të ulta, marget në gushtohen."
+    },
+    {
+      "start": 29.0,
+      "end": 33.0,
+      "text": "Banka e Shqipris emba normën bazë në 2%-5%,"
+    },
+    {
+      "start": 33.0,
+      "end": 36.0,
+      "text": "por muntaris në se qmimet važdojnë."
+    },
+    {
+      "start": 36.0,
+      "end": 38.0,
+      "text": "Kjo dhe të ashtrendon të kredin."
+    },
+    {
+      "start": 38.0,
+      "end": 42.0,
+      "text": "Ndjekn idhomën e trektis për qëdhë ndryshim që prek bisnesin të uaj."
+    }
+  ]
+}
