@@ -30,6 +30,9 @@ Renderer: `fabrika/carousel.py`, job in `jobs/<name>.json`.
 - Voice: **Gemini "Despina"**, normal pace (not Riko, not hyped). Quiet, serious background music, very low.
 - **The voice explains more than the screen shows**: the screen carries the key line of each beat; the voice adds the context, who is affected, from when, and what to do. Real added value for the viewer, not a read-out of the screen.
 - No sound effect per movement.
+- **Numbers in the voice script are written in words, the way people say them: decimals with "pikë", never "presje"** (2,3% → "dy pikë tre për qind"; on screen it stays 2,3%). Acronyms written as spoken ("TVSH" → "tëvëshë").
+- **"Ndiqni", never "Ndjekni"** (closing line). The voice must read the script word for word; the voice check flags "ndjek" and "presje".
+- Keep every Reel under 40 s: about 110–140 characters of script per beat, 4 beats + the closing line.
 - Before Mario sees it: facts checked against the official source; audio transcribed and compared to the script; timing of text vs voice; pronunciation of numbers and acronyms (3,5%, TVSH, DHTIT).
 Renderer: `fabrika/reel.py`, job in `jobs/reels/<name>.json`.
 

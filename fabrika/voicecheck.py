@@ -43,7 +43,7 @@ def main(job_path, video):
     nums_script = [w for w in want if w.isdigit()]
     nums_heard = [w for w in words(" ".join(h["text"] for h in heard)) if w.isdigit()]
     rep = dict(video=str(video), word_match=round(1 - len(missing) / max(1, len(set(want))), 2),
-               missing_words=missing, numbers_script=nums_script, numbers_heard=nums_heard, heard=heard)
+               missing_words=missing, forbidden_heard=[w for w in ("ndjekni", "ndjek", "presje") if w in " ".join(h["text"] for h in heard).lower()], numbers_script=nums_script, numbers_heard=nums_heard, heard=heard)
     out = Path(video).with_name(Path(job_path).stem + "-voicecheck.json")
     out.write_text(json.dumps(rep, indent=2, ensure_ascii=False))
     print(json.dumps(rep, indent=2, ensure_ascii=False))

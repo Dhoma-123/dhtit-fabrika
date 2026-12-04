@@ -218,7 +218,9 @@ def end_layer(source):
 GEMINI_MODEL = "gemini-3.8-flash-tts"
 VOICE = "Despina"
 VOICE_STYLE = ("Read in standard Albanian, calm, clear and professional, like a presenter of business news "
-               "on a serious channel. Normal pace, warm but not excited. Pronounce numbers exactly as written.")
+               "on a serious channel. Normal pace, warm but not excited. Read the text exactly as written, word for word: "
+               "never replace a word with a synonym or another form (for example 'Ndiqni' stays 'Ndiqni', never 'Ndiqni' -> 'Ndjekni'). "
+               "Pronounce numbers exactly as written.")
 MUSIC = ROOT / "fabrika/music"
 
 

@@ -3,7 +3,7 @@ name: Render reels
 on:
   push:
     branches: [main]
-    paths: ["jobs/reels/*.json", "fabrika/reel.py"]
+    paths: ["jobs/reels/*.json"]
   workflow_dispatch:
 
 concurrency:
@@ -18,6 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -30,10 +32,13 @@ jobs:
         run: |
           mkdir -p out/reels
           set -o pipefail
-          for f in jobs/reels/*.json; do python fabrika/reel.py "$f" 2>&1 | tee -a out/reels/log.txt; done
+          # only the job files added or changed in this push (each render costs a voice request)
+          files=$(git diff --name-only --diff-filter=AM ${{ github.event.before }} ${{ github.sha }} -- 'jobs/reels/*.json' 2>/dev/null)
+          for f in $files; do python fabrika/reel.py "$f" 2>&1 | tee -a out/reels/log.txt; done
       - name: Voice check
         run: |
-          for f in jobs/reels/*.json; do n=$(basename "$f" .json); [ -f "out/reels/$n-A.mp4" ] && python fabrika/voicecheck.py "$f" "out/reels/$n-A.mp4" 2>&1 | tee -a out/reels/voicecheck-log.txt; done
+          files=$(git diff --name-only --diff-filter=AM ${{ github.event.before }} ${{ github.sha }} -- 'jobs/reels/*.json' 2>/dev/null)
+          for f in $files; do n=$(basename "$f" .json); [ -f "out/reels/$n-A.mp4" ] && python fabrika/voicecheck.py "$f" "out/reels/$n-A.mp4" 2>&1 | tee -a out/reels/voicecheck-log.txt; done
       - name: Commit
         if: always()
         run: |
