@@ -1,0 +1,16 @@
+{
+  "styles": ["A"],
+  "music": "uplifting-1.mp3",
+  "source_short": "VKM nr. 822, datë 28.10.2026",
+  "closing_say": "Ndiqni Dhomën e Tregtisë për çdo ndryshim që prek biznesin tuaj.",
+  "beats": [
+    {"photo": 992643, "tag": "TVSH · nga 1 janari 2027", "big": "Regjistrimi në TVSH nga 5 milionë lekë xhiro", "small": "Kufiri deri tani: 10 milionë lekë",
+     "say": "Nga një janari, çdo biznes me xhiro vjetore mbi pesë milionë lekë duhet të regjistrohet në tëvëshë. Deri tani kufiri ishte dhjetë milionë."},
+    {"photo": 8388244, "big": "Kë prek", "small": "Bizneset me xhiro 5 deri 10 milionë lekë në vit",
+     "say": "Preken bizneset e vogla me xhiro mes pesë dhe dhjetë milionë lekë: dyqane, bar-kafe, servise dhe profesionistë të lirë."},
+    {"photo": 7574111, "big": "Çfarë ndryshon", "small": "TVSH në çmim, fatura me TVSH, deklarim i rregullt",
+     "say": "Këto biznese do të shtojnë tëvëshë-në në shitje, do të lëshojnë fatura me tëvëshë dhe do ta deklarojnë rregullisht. Por mund të zbresin edhe tëvëshë-në e blerjeve."},
+    {"photo": 582976, "big": "Çfarë të bëni tani", "small": "Llogaritni xhiron e 2026 dhe flisni me kontabilistin",
+     "say": "Nëse xhiroja juaj e këtij viti i kalon pesë milionë lekë, rishikoni çmimet dhe faturimin që tani, dhe flisni me kontabilistin para fundit të vitit."}
+  ]
+}
