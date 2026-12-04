@@ -27,7 +27,6 @@ jobs:
         run: |
           for v in out/reels/*-A.mp4; do
             n=$(basename "$v" -A.mp4)
-            [ -f "out/reels/$n-voicecheck.json" ] && [ "out/reels/$n-voicecheck.json" -nt "$v" ] && continue
             python fabrika/voicecheck.py "jobs/reels/$n.json" "$v" 2>&1 | tee -a out/reels/voicecheck-log.txt
           done
       - name: Commit
