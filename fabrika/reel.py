@@ -223,7 +223,9 @@ MUSIC = ROOT / "fabrika/music"
 
 
 def run(cmd):
-    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    if r.returncode:
+        raise RuntimeError(' '.join(cmd[:3]) + ' ... failed:\n' + r.stderr[-1500:])
 
 
 def duration(path):
