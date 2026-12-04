@@ -1,0 +1,38 @@
+name: Render reels
+
+on:
+  push:
+    branches: [main]
+    paths: ["jobs/reels/*.json", "fabrika/reel.py"]
+  workflow_dispatch:
+
+concurrency:
+  group: fabrika
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get install -y -qq ffmpeg > /dev/null
+      - run: pip install pillow requests
+      - name: Render reels
+        env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+        run: for f in jobs/reels/*.json; do python fabrika/reel.py "$f"; done
+      - name: Commit
+        run: |
+          git config user.name "fabrika-bot"
+          git config user.email "fabrika-bot@users.noreply.github.com"
+          git add out
+          git diff --cached --quiet && exit 0
+          git commit -m "Render reels"
+          git pull --rebase
+          git push
