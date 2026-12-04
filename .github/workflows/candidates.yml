@@ -1,0 +1,36 @@
+name: Photo candidates
+
+on:
+  push:
+    branches: [main]
+    paths: ["requests/*.json"]
+
+concurrency:
+  group: fabrika
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sheet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow requests
+      - name: Contact sheets
+        env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+        run: for f in requests/*.json; do python fabrika/candidates.py "$f"; done
+      - name: Commit
+        run: |
+          git config user.name "fabrika-bot"
+          git config user.email "fabrika-bot@users.noreply.github.com"
+          git add out
+          git diff --cached --quiet && exit 0
+          git commit -m "Photo candidates"
+          git pull --rebase
+          git push
