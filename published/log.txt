@@ -1,3 +1,0 @@
-Buffer channels: {'facebook': 'Dhoma e Tregtisë dhe Industrisë Tiranë', 'instagram': 'cci_tirana'}
-instagram FAILED: Invalid post: Video could not be read from its URL.
-facebook FAILED: Invalid post: Video could not be read from its URL.
