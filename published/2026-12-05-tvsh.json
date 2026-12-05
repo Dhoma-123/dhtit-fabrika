@@ -1,0 +1,8 @@
+{
+  "instagram": {
+    "error": "Invalid post: Video could not be read from its URL."
+  },
+  "facebook": {
+    "error": "Invalid post: Video could not be read from its URL."
+  }
+}
