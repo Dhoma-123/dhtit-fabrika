@@ -55,3 +55,19 @@ Blue #1F5DA6 (from the logo), navy #0E203C, Montserrat. Name: "Dhoma e Tregtisë
 
 ## Secrets (GitHub → Settings → Secrets → Actions)
 PIXABAY_KEY (set), GEMINI_API_KEY, BUFFER_API_KEY (the Chamber's own Buffer account, connected to its Instagram and Facebook).
+
+## Daily routine (scheduled task, every morning ~06:45 Tirana; second check ~13:45 on weekdays)
+1. `git pull`. Read this guide, `planned/` (notes for upcoming days) and the pending drafts: any `jobs/**.json` from earlier days that has no `publish/<name>.json` and no `rejected/<name>.txt`. Offer pending drafts again (rule: carry over), flagging anything stale or superseded.
+2. Research the sources above for what was published since the last run (WebSearch / WebFetch). Verify every figure against the official document (Fletorja Zyrtare, VKM, institution page). If the final official text is not available, say so in the draft and do not present proposals as law.
+3. Pick at most what deserves posting: usually 2 items (11:00 and 17:00), more only when there is more, none when nothing is important. Weekends: only something very important. Every item needs a visible business angle.
+4. Photos: push a `requests/<date>-<slug>.json` to get a contact sheet, look at it, choose ids that follow the photo rules.
+5. Build: Reel → `jobs/reels/<date>-<slug>.json` (renders + voice check run in GitHub Actions; output `out/reels/<name>-A.mp4` and `-voicecheck.json`). Carousel → `jobs/<date>-<slug>.json` (output `out/<name>/v1/NN.jpg`, one variant per photo query: use ONE query). Push, wait for the bot commit, pull.
+   - Each Reel render spends Gemini voice quota (shared limits): render once, fix the script before pushing, never re-push a reel job just to retry visuals. At most 2 Reels a day.
+   - Check every Reel before showing it: frames (start, each beat, ending), duration (< 40 s), voice check (all numbers heard as in the script, `forbidden_heard` empty). Fix and re-render only if something is wrong.
+6. Send Mario the drafts in Albanian: the files (SendUserFile), the caption, the official source, and the proposed slot (11:00 / 17:00). Ask for "po", "jo" or changes.
+7. On "po": write `publish/<name>.json` with `"when": "<date>T11:00"` (or 17:00; if the slot has passed, the next free slot, or `"now"` if Mario says so), push, check `published/log.txt` for OK on instagram and facebook. On "jo": write `rejected/<name>.txt` with his reason. On changes: edit, re-render (carousels freely; reels only if the change needs it), show again.
+
+### Job formats
+Carousel `jobs/<name>.json`: tag, title, subtitle, source, source_short, photo_queries [one], slides [{heading, rows [{value, label, down?}], note}].
+Reel `jobs/reels/<name>.json`: styles ["A"], music, source_short, closing_say, beats [{photo (Pixabay id), tag?, big, small, say}].
+Publish `publish/<name>.json`: video or images (repo paths), caption, targets ["instagram","facebook"], when.
