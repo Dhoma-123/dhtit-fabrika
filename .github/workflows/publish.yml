@@ -1,0 +1,42 @@
+name: Publish approved posts
+
+on:
+  push:
+    branches: [main]
+    paths: ["publish/*.json"]
+
+concurrency:
+  group: fabrika
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Publish the approved files in this push
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          mkdir -p published
+          files=$(git diff --name-only --diff-filter=AM ${{ github.event.before }} ${{ github.sha }} -- 'publish/*.json')
+          for f in $files; do python fabrika/publish.py "$f" 2>&1 | tee -a published/log.txt; done
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "fabrika-bot"
+          git config user.email "fabrika-bot@users.noreply.github.com"
+          git add published
+          git diff --cached --quiet && exit 0
+          git commit -m "Published"
+          git pull --rebase
+          git push
