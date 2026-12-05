@@ -1,1 +1,15 @@
 rendered /home/runner/work/dhtit-fabrika/dhtit-fabrika/out/reels/2026-12-04-inflacioni-A.mp4 42.6 s
+Traceback (most recent call last):
+  File "/home/runner/work/dhtit-fabrika/dhtit-fabrika/fabrika/reel.py", line 411, in <module>
+    main(sys.argv[1])
+  File "/home/runner/work/dhtit-fabrika/dhtit-fabrika/fabrika/reel.py", line 403, in main
+    clips, durs = voice_track(job, tmp)
+                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/dhtit-fabrika/dhtit-fabrika/fabrika/reel.py", line 330, in voice_track
+    gemini_tts(text, wav)
+  File "/home/runner/work/dhtit-fabrika/dhtit-fabrika/fabrika/reel.py", line 270, in gemini_tts
+    raise RuntimeError("gemini tts failed: " + last)
+RuntimeError: gemini tts failed: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
