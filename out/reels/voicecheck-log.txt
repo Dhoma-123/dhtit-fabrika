@@ -305,3 +305,103 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
     }
   ]
 }
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{
+  "video": "out/reels/2026-12-05-tvsh-A.mp4",
+  "word_match": 0.88,
+  "missing_words": [
+    "xhiro",
+    "mbi",
+    "deri",
+    "ta",
+    "xhiroja",
+    "këtij",
+    "para",
+    "ndiqni",
+    "ndryshim"
+  ],
+  "forbidden_heard": [],
+  "numbers_script": [
+    "1",
+    "5",
+    "10",
+    "5",
+    "10",
+    "5"
+  ],
+  "numbers_heard": [
+    "1",
+    "5",
+    "10",
+    "5",
+    "10",
+    "5"
+  ],
+  "heard": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "Nga një janari, chto biznes me gjiro vjetorembi 5 miljon lek duhet regjistrohet në të vëshë."
+    },
+    {
+      "start": 7.0,
+      "end": 10.0,
+      "text": "Deritani, kufiri ishte 10 miljon."
+    },
+    {
+      "start": 10.0,
+      "end": 14.0,
+      "text": "Preken biznesete vogla me gjiro mes 5 dhe 10 miljon lek."
+    },
+    {
+      "start": 14.0,
+      "end": 19.0,
+      "text": "Duqane, bar kafe, serdise dhe profesjonist dhe lir."
+    },
+    {
+      "start": 19.0,
+      "end": 22.0,
+      "text": "Këto biznese do të shtojnë të vëshë në shitje,"
+    },
+    {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "do të lëshojnë fatura me të vëshë"
+    },
+    {
+      "start": 24.0,
+      "end": 26.0,
+      "text": "dhe do të deklaroinë regullisht,"
+    },
+    {
+      "start": 26.0,
+      "end": 29.0,
+      "text": "por munt të zbresin edhe të vëshë në blerjeve."
+    },
+    {
+      "start": 30.0,
+      "end": 33.0,
+      "text": "Nëse gjiroja jua i ektivitji i kalonë 5 miljon lek,"
+    },
+    {
+      "start": 33.0,
+      "end": 36.0,
+      "text": "rishikon i qmimet dhe faturimin që tani"
+    },
+    {
+      "start": 36.0,
+      "end": 39.0,
+      "text": "dhe flistni me kontabilistin parafundit të vitit."
+    },
+    {
+      "start": 39.0,
+      "end": 41.0,
+      "text": "Dishni domën e trektis"
+    },
+    {
+      "start": 41.0,
+      "end": 44.0,
+      "text": "për gjëdondrëshim që pregë biznesin tuaj."
+    }
+  ]
+}
