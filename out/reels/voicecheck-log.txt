@@ -405,3 +405,82 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
     }
   ]
 }
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{
+  "video": "out/reels/2026-12-07-paketa-fiskale-A.mp4",
+  "word_match": 0.81,
+  "missing_words": [
+    "tëvëshë",
+    "ja",
+    "njëzet",
+    "qind",
+    "pesëdhjetë",
+    "6",
+    "ta",
+    "8",
+    "pesëmbëdhjetë",
+    "ndryshim"
+  ],
+  "forbidden_heard": [],
+  "numbers_script": [
+    "1",
+    "1",
+    "4",
+    "6",
+    "6",
+    "10",
+    "8",
+    "1"
+  ],
+  "numbers_heard": [
+    "1",
+    "1",
+    "10",
+    "4",
+    "10",
+    "50",
+    "1"
+  ],
+  "heard": [
+    {
+      "start": 0.0,
+      "end": 7.0,
+      "text": "Nga nje janari, të vësheja për shumicën e malrave dhe shërbimeve rritet nga një zetë në një zetënjë përçindë."
+    },
+    {
+      "start": 7.0,
+      "end": 12.0,
+      "text": "Per pëse dhjetë e katër ushqime bazë, të vësheja zbret në djashtë përçindë."
+    },
+    {
+      "start": 12.0,
+      "end": 16.0,
+      "text": "Duqane të duhet aulin të shmimin dhe do të monitorohen."
+    },
+    {
+      "start": 16.0,
+      "end": 21.0,
+      "text": "Hotelet dhe struktura të akomodimit kaloj nga djashtë në 10 përçindë të vëshe,"
+    },
+    {
+      "start": 21.0,
+      "end": 24.0,
+      "text": "rishikoni të shmimet për sezone në artshëm."
+    },
+    {
+      "start": 25.0,
+      "end": 29.0,
+      "text": "Tatimin bi dividendin rritet nga të të të në 50 përçindë,"
+    },
+    {
+      "start": 29.0,
+      "end": 32.0,
+      "text": "përfitimet që shprndahen nga një janari."
+    },
+    {
+      "start": 32.0,
+      "end": 36.0,
+      "text": "Në diqnit domën e trektis për cëdondru shimë që preg biznesin tuaj."
+    }
+  ]
+}
