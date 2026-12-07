@@ -1,3 +1,9 @@
 Buffer channels: {'facebook': 'Dhoma e Tregtisë dhe Industrisë Tiranë', 'instagram': 'cci_tirana'}
 instagram OK, due 2026-12-05T12:57:40.666Z
 facebook OK, due 2026-12-05T12:57:51.428Z
+Buffer channels: {'facebook': 'Dhoma e Tregtisë dhe Industrisë Tiranë', 'instagram': 'cci_tirana'}
+instagram OK, due 2026-12-07T16:00:00.000Z
+facebook OK, due 2026-12-07T16:00:00.000Z
+Buffer channels: {'facebook': 'Dhoma e Tregtisë dhe Industrisë Tiranë', 'instagram': 'cci_tirana'}
+instagram OK, due 2026-12-07T10:00:00.000Z
+facebook OK, due 2026-12-07T10:00:00.000Z
