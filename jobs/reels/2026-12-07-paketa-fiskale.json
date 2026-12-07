@@ -1,0 +1,33 @@
+{
+  "styles": ["A"],
+  "music": "uplifting-1.mp3",
+  "source_short": "Kuvendi, Paketa fiskale 2027 (27.11.2026)",
+  "closing_say": "Ndiqni Dhomën e Tregtisë për çdo ndryshim që prek biznesin tuaj.",
+  "beats": [
+    {
+      "photo": 913162,
+      "tag": "Paketa fiskale · nga 1 janari 2027",
+      "big": "TVSH standarde: nga 20% në 21%",
+      "small": "Miratuar nga Kuvendi më 27 nëntor 2026",
+      "say": "Nga një janari, tëvëshë-ja për shumicën e mallrave dhe shërbimeve rritet nga njëzet në njëzet e një për qind."
+    },
+    {
+      "photo": 5290444,
+      "big": "54 ushqime bazë: TVSH 6%",
+      "small": "Lista përcaktohet me vendim të qeverisë",
+      "say": "Për pesëdhjetë e katër ushqime bazë, tëvëshë-ja zbret në gjashtë për qind. Dyqanet duhet ta ulin çmimin dhe do të monitorohen."
+    },
+    {
+      "photo": 9583727,
+      "big": "Akomodimi: TVSH nga 6% në 10%",
+      "small": "Hotele dhe struktura akomodimi",
+      "say": "Hotelet dhe strukturat e akomodimit kalojnë nga gjashtë në dhjetë për qind tëvëshë. Rishikoni çmimet për sezonin e ardhshëm."
+    },
+    {
+      "photo": 886410,
+      "big": "Tatimi mbi dividendin: nga 8% në 15%",
+      "small": "Për fitimet e shpërndara nga 1 janari 2027",
+      "say": "Tatimi mbi dividendin rritet nga tetë në pesëmbëdhjetë për qind, për fitimet që shpërndahen nga një janari."
+    }
+  ]
+}
