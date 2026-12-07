@@ -1,19 +1,10 @@
 {
   "video": "out/reels/2026-12-04-inflacioni-A.mp4",
-  "word_match": 0.83,
+  "word_match": 0.96,
   "missing_words": [
-    "rritjen",
-    "shtynë",
-    "u",
-    "me",
-    "mund",
+    "marzhet",
     "ta",
-    "rrisë",
-    "nëse",
-    "vazhdojnë",
-    "do",
-    "ndiqni",
-    "çdo"
+    "ndiqni"
   ],
   "forbidden_heard": [
     "ndjek",
@@ -37,63 +28,60 @@
     "5",
     "4",
     "4",
+    "1",
     "2",
     "1",
     "0",
     "5",
     "2",
-    "5"
+    "5",
+    "1"
   ],
   "heard": [
     {
       "start": 0.0,
-      "end": 4.0,
-      "text": "Inflacjun i në tëtor, arriti në tre presje 5%."
+      "end": 3.7,
+      "text": "Inflacioni në tëtor arriti në 3 presje 5%."
     },
     {
-      "start": 4.0,
-      "end": 9.0,
-      "text": "Ritja në ashtun ushqimet, 4%-4% më të shtrenda se nje vitë më par."
+      "start": 3.7,
+      "end": 8.9,
+      "text": "Rritjen është ty në ushqimet, 4 presje 4% më të shtrejnëta se një vit më parë."
     },
     {
-      "start": 9.0,
-      "end": 13.0,
-      "text": "Vetëm në tëtor, ushqimet urritën më 2%-1%."
+      "start": 9.7,
+      "end": 13.1,
+      "text": "Vetëm në tëtor, ushqimet u rritën me 2 presje 1%."
     },
     {
-      "start": 13.0,
-      "end": 19.0,
-      "text": "Restorantët, hoteleët, furat dhe duqane të ushqimeve e blenë lëndën e par më shtrend."
+      "start": 13.1,
+      "end": 19.1,
+      "text": "Restaurantet, hotelet, furat dhe dyqanet e ushqimeve e blejnë lëndën e parë më shtrejnët."
     },
     {
       "start": 20.0,
-      "end": 24.0,
-      "text": "Dërko të shmimet në restorantë eran më 0%-5%."
+      "end": 23.9,
+      "text": "Ndërkot, qmimet në restorante ranë me 0 presje 5%."
     },
     {
-      "start": 24.0,
+      "start": 23.9,
       "end": 28.0,
-      "text": "Kosto më e larët dhe shmime më të ulta, marget në gushtohen."
+      "text": "Kosto më e lartë dhe qmime më të ulta, margjet ngushtohen."
     },
     {
-      "start": 29.0,
-      "end": 33.0,
-      "text": "Banka e Shqipris emba normën bazë në 2%-5%,"
+      "start": 28.0,
+      "end": 35.0,
+      "text": "Banka e Shqipërisë e mba normën bazë në 2 presje 5%, por mund të arrisë nëse qmimet vazhdojnë."
     },
     {
-      "start": 33.0,
-      "end": 36.0,
-      "text": "por muntaris në se qmimet važdojnë."
+      "start": 35.8,
+      "end": 37.0,
+      "text": "Kjo do të shtrejnëton të kredinë."
     },
     {
-      "start": 36.0,
-      "end": 38.0,
-      "text": "Kjo dhe të ashtrendon të kredin."
-    },
-    {
-      "start": 38.0,
+      "start": 38.2,
       "end": 42.0,
-      "text": "Ndjekn idhomën e trektis për qëdhë ndryshim që prek bisnesin të uaj."
+      "text": "Ndjek një dhomën e trektisë për qdo ndryshim që prekë biznesin tuaj."
     }
   ]
 }

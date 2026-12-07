@@ -1,78 +1,75 @@
 {
   "video": "out/reels/2026-12-07-paketa-fiskale-A.mp4",
-  "word_match": 0.81,
+  "word_match": 0.96,
   "missing_words": [
-    "tëvëshë",
     "ja",
-    "njëzet",
-    "qind",
-    "pesëdhjetë",
-    "6",
-    "ta",
-    "8",
-    "pesëmbëdhjetë",
-    "ndryshim"
+    "ta"
   ],
   "forbidden_heard": [],
   "numbers_script": [
     "1",
-    "1",
-    "4",
+    "20",
+    "21",
+    "54",
     "6",
     "6",
     "10",
     "8",
+    "15",
     "1"
   ],
   "numbers_heard": [
     "1",
-    "1",
+    "20",
+    "21",
+    "54",
+    "6",
+    "6",
     "10",
-    "4",
-    "10",
-    "50",
+    "8",
+    "15",
     "1"
   ],
   "heard": [
     {
       "start": 0.0,
-      "end": 7.0,
-      "text": "Nga nje janari, të vësheja për shumicën e malrave dhe shërbimeve rritet nga një zetë në një zetënjë përçindë."
+      "end": 6.9,
+      "text": "Nga 1 janari, të vëshëja për shumicën e madrave dhe shërbimeve rritet nga 20 në 21%."
     },
     {
-      "start": 7.0,
-      "end": 12.0,
-      "text": "Per pëse dhjetë e katër ushqime bazë, të vësheja zbret në djashtë përçindë."
+      "start": 6.9,
+      "end": 11.9,
+      "text": "Për 54 ushqime bazë, të vëshëja zbret në 6%."
     },
     {
-      "start": 12.0,
-      "end": 16.0,
-      "text": "Duqane të duhet aulin të shmimin dhe do të monitorohen."
+      "start": 11.9,
+      "end": 15.4,
+      "text": "Dyqanet duhet aullin shmimin dhe do të monitorohen."
     },
     {
-      "start": 16.0,
-      "end": 21.0,
-      "text": "Hotelet dhe struktura të akomodimit kaloj nga djashtë në 10 përçindë të vëshe,"
+      "start": 16.3,
+      "end": 21.1,
+      "text": "Hotelet dhe strukturat e akomodimit kalojnë nga 6 në 10% të vëshë."
     },
     {
-      "start": 21.0,
-      "end": 24.0,
-      "text": "rishikoni të shmimet për sezone në artshëm."
+      "start": 21.5,
+      "end": 23.9,
+      "text": "Rishikoni të shmimet për sezonin e ardhëshëm."
     },
     {
-      "start": 25.0,
-      "end": 29.0,
-      "text": "Tatimin bi dividendin rritet nga të të të në 50 përçindë,"
+      "start": 24.7,
+      "end": 28.7,
+      "text": "Tatimin bi dividendin rritet nga 8 në 15%."
     },
     {
-      "start": 29.0,
-      "end": 32.0,
-      "text": "përfitimet që shprndahen nga një janari."
+      "start": 28.7,
+      "end": 31.1,
+      "text": "Përfitimet që shpërndahen nga 1 janari."
     },
     {
-      "start": 32.0,
-      "end": 36.0,
-      "text": "Në diqnit domën e trektis për cëdondru shimë që preg biznesin tuaj."
+      "start": 32.3,
+      "end": 36.1,
+      "text": "Ndiqni dhomën e trektis për qdo ndryshim që prekë biznesin tuaj."
     }
   ]
 }

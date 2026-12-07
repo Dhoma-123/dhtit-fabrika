@@ -1,16 +1,10 @@
 {
   "video": "out/reels/2026-12-05-tvsh-A.mp4",
-  "word_match": 0.88,
+  "word_match": 0.96,
   "missing_words": [
     "xhiro",
-    "mbi",
-    "deri",
     "ta",
-    "xhiroja",
-    "këtij",
-    "para",
-    "ndiqni",
-    "ndryshim"
+    "xhiroja"
   ],
   "forbidden_heard": [],
   "numbers_script": [
@@ -32,68 +26,48 @@
   "heard": [
     {
       "start": 0.0,
-      "end": 7.0,
-      "text": "Nga një janari, chto biznes me gjiro vjetorembi 5 miljon lek duhet regjistrohet në të vëshë."
+      "end": 6.6,
+      "text": "Nga një janari, qdo biznes me gjiro vjetore mbi 5 milion lek, duhet të regjistrohet në të vëshë."
     },
     {
-      "start": 7.0,
-      "end": 10.0,
-      "text": "Deritani, kufiri ishte 10 miljon."
+      "start": 7.2,
+      "end": 9.3,
+      "text": "Deri tani, kufiri ishte 10 milion."
     },
     {
-      "start": 10.0,
+      "start": 10.1,
       "end": 14.0,
-      "text": "Preken biznesete vogla me gjiro mes 5 dhe 10 miljon lek."
+      "text": "Preken bizneset e vogla me gjiro mes 5 dhe 10 milion lek,"
     },
     {
-      "start": 14.0,
-      "end": 19.0,
-      "text": "Duqane, bar kafe, serdise dhe profesjonist dhe lir."
+      "start": 14.5,
+      "end": 18.7,
+      "text": "dyqane, bar-kafe, servise dhe profesionist të lirë."
     },
     {
-      "start": 19.0,
-      "end": 22.0,
-      "text": "Këto biznese do të shtojnë të vëshë në shitje,"
+      "start": 19.5,
+      "end": 25.7,
+      "text": "Këto biznese do të shtojnë të vëshë në shqytje, do të lëshojnë fatura me të vëshë dhe do të deklarojnë regullisht,"
     },
     {
-      "start": 22.0,
-      "end": 24.0,
-      "text": "do të lëshojnë fatura me të vëshë"
+      "start": 26.3,
+      "end": 28.6,
+      "text": "por mund të zbresin edhe të vëshën e blerjeve."
     },
     {
-      "start": 24.0,
-      "end": 26.0,
-      "text": "dhe do të deklaroinë regullisht,"
+      "start": 28.6,
+      "end": 32.8,
+      "text": "Nëse gjiroja juaj e këti viti i kalon 5 milion lek,"
     },
     {
-      "start": 26.0,
-      "end": 29.0,
-      "text": "por munt të zbresin edhe të vëshë në blerjeve."
+      "start": 33.3,
+      "end": 38.5,
+      "text": "rishikoni qmimet dhe faturimin që tani dhe flisni me kontabilistin para fundit të vitit."
     },
     {
-      "start": 30.0,
-      "end": 33.0,
-      "text": "Nëse gjiroja jua i ektivitji i kalonë 5 miljon lek,"
-    },
-    {
-      "start": 33.0,
-      "end": 36.0,
-      "text": "rishikon i qmimet dhe faturimin që tani"
-    },
-    {
-      "start": 36.0,
-      "end": 39.0,
-      "text": "dhe flistni me kontabilistin parafundit të vitit."
-    },
-    {
-      "start": 39.0,
-      "end": 41.0,
-      "text": "Dishni domën e trektis"
-    },
-    {
-      "start": 41.0,
-      "end": 44.0,
-      "text": "për gjëdondrëshim që pregë biznesin tuaj."
+      "start": 39.5,
+      "end": 43.3,
+      "text": "Ndishni dhomën e trektis për gjdo ndryshim që prekë biznesin tuaj."
     }
   ]
 }

@@ -484,3 +484,239 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
     }
   ]
 }
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{
+  "video": "out/reels/2026-12-04-inflacioni-A.mp4",
+  "word_match": 0.96,
+  "missing_words": [
+    "marzhet",
+    "ta",
+    "ndiqni"
+  ],
+  "forbidden_heard": [
+    "ndjek",
+    "presje"
+  ],
+  "numbers_script": [
+    "3",
+    "5",
+    "4",
+    "4",
+    "1",
+    "2",
+    "1",
+    "0",
+    "5",
+    "2",
+    "5"
+  ],
+  "numbers_heard": [
+    "3",
+    "5",
+    "4",
+    "4",
+    "1",
+    "2",
+    "1",
+    "0",
+    "5",
+    "2",
+    "5",
+    "1"
+  ],
+  "heard": [
+    {
+      "start": 0.0,
+      "end": 3.7,
+      "text": "Inflacioni në tëtor arriti në 3 presje 5%."
+    },
+    {
+      "start": 3.7,
+      "end": 8.9,
+      "text": "Rritjen është ty në ushqimet, 4 presje 4% më të shtrejnëta se një vit më parë."
+    },
+    {
+      "start": 9.7,
+      "end": 13.1,
+      "text": "Vetëm në tëtor, ushqimet u rritën me 2 presje 1%."
+    },
+    {
+      "start": 13.1,
+      "end": 19.1,
+      "text": "Restaurantet, hotelet, furat dhe dyqanet e ushqimeve e blejnë lëndën e parë më shtrejnët."
+    },
+    {
+      "start": 20.0,
+      "end": 23.9,
+      "text": "Ndërkot, qmimet në restorante ranë me 0 presje 5%."
+    },
+    {
+      "start": 23.9,
+      "end": 28.0,
+      "text": "Kosto më e lartë dhe qmime më të ulta, margjet ngushtohen."
+    },
+    {
+      "start": 28.0,
+      "end": 35.0,
+      "text": "Banka e Shqipërisë e mba normën bazë në 2 presje 5%, por mund të arrisë nëse qmimet vazhdojnë."
+    },
+    {
+      "start": 35.8,
+      "end": 37.0,
+      "text": "Kjo do të shtrejnëton të kredinë."
+    },
+    {
+      "start": 38.2,
+      "end": 42.0,
+      "text": "Ndjek një dhomën e trektisë për qdo ndryshim që prekë biznesin tuaj."
+    }
+  ]
+}
+{
+  "video": "out/reels/2026-12-05-tvsh-A.mp4",
+  "word_match": 0.96,
+  "missing_words": [
+    "xhiro",
+    "ta",
+    "xhiroja"
+  ],
+  "forbidden_heard": [],
+  "numbers_script": [
+    "1",
+    "5",
+    "10",
+    "5",
+    "10",
+    "5"
+  ],
+  "numbers_heard": [
+    "1",
+    "5",
+    "10",
+    "5",
+    "10",
+    "5"
+  ],
+  "heard": [
+    {
+      "start": 0.0,
+      "end": 6.6,
+      "text": "Nga një janari, qdo biznes me gjiro vjetore mbi 5 milion lek, duhet të regjistrohet në të vëshë."
+    },
+    {
+      "start": 7.2,
+      "end": 9.3,
+      "text": "Deri tani, kufiri ishte 10 milion."
+    },
+    {
+      "start": 10.1,
+      "end": 14.0,
+      "text": "Preken bizneset e vogla me gjiro mes 5 dhe 10 milion lek,"
+    },
+    {
+      "start": 14.5,
+      "end": 18.7,
+      "text": "dyqane, bar-kafe, servise dhe profesionist të lirë."
+    },
+    {
+      "start": 19.5,
+      "end": 25.7,
+      "text": "Këto biznese do të shtojnë të vëshë në shqytje, do të lëshojnë fatura me të vëshë dhe do të deklarojnë regullisht,"
+    },
+    {
+      "start": 26.3,
+      "end": 28.6,
+      "text": "por mund të zbresin edhe të vëshën e blerjeve."
+    },
+    {
+      "start": 28.6,
+      "end": 32.8,
+      "text": "Nëse gjiroja juaj e këti viti i kalon 5 milion lek,"
+    },
+    {
+      "start": 33.3,
+      "end": 38.5,
+      "text": "rishikoni qmimet dhe faturimin që tani dhe flisni me kontabilistin para fundit të vitit."
+    },
+    {
+      "start": 39.5,
+      "end": 43.3,
+      "text": "Ndishni dhomën e trektis për gjdo ndryshim që prekë biznesin tuaj."
+    }
+  ]
+}
+{
+  "video": "out/reels/2026-12-07-paketa-fiskale-A.mp4",
+  "word_match": 0.96,
+  "missing_words": [
+    "ja",
+    "ta"
+  ],
+  "forbidden_heard": [],
+  "numbers_script": [
+    "1",
+    "20",
+    "21",
+    "54",
+    "6",
+    "6",
+    "10",
+    "8",
+    "15",
+    "1"
+  ],
+  "numbers_heard": [
+    "1",
+    "20",
+    "21",
+    "54",
+    "6",
+    "6",
+    "10",
+    "8",
+    "15",
+    "1"
+  ],
+  "heard": [
+    {
+      "start": 0.0,
+      "end": 6.9,
+      "text": "Nga 1 janari, të vëshëja për shumicën e madrave dhe shërbimeve rritet nga 20 në 21%."
+    },
+    {
+      "start": 6.9,
+      "end": 11.9,
+      "text": "Për 54 ushqime bazë, të vëshëja zbret në 6%."
+    },
+    {
+      "start": 11.9,
+      "end": 15.4,
+      "text": "Dyqanet duhet aullin shmimin dhe do të monitorohen."
+    },
+    {
+      "start": 16.3,
+      "end": 21.1,
+      "text": "Hotelet dhe strukturat e akomodimit kalojnë nga 6 në 10% të vëshë."
+    },
+    {
+      "start": 21.5,
+      "end": 23.9,
+      "text": "Rishikoni të shmimet për sezonin e ardhëshëm."
+    },
+    {
+      "start": 24.7,
+      "end": 28.7,
+      "text": "Tatimin bi dividendin rritet nga 8 në 15%."
+    },
+    {
+      "start": 28.7,
+      "end": 31.1,
+      "text": "Përfitimet që shpërndahen nga 1 janari."
+    },
+    {
+      "start": 32.3,
+      "end": 36.1,
+      "text": "Ndiqni dhomën e trektis për qdo ndryshim që prekë biznesin tuaj."
+    }
+  ]
+}
