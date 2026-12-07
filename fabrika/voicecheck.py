@@ -14,13 +14,32 @@ def audio16k(path):
     return np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768
 
 
-NUM = {"zero": "0", "një": "1", "dy": "2", "tre": "3", "katër": "4", "pesë": "5", "gjashtë": "6",
-       "shtatë": "7", "tetë": "8", "nëntë": "9", "dhjetë": "10"}
+NUM = {"zero": 0, "një": 1, "dy": 2, "tre": 3, "katër": 4, "pesë": 5, "gjashtë": 6,
+       "shtatë": 7, "tetë": 8, "nëntë": 9, "dhjetë": 10, "njëmbëdhjetë": 11, "dymbëdhjetë": 12,
+       "trembëdhjetë": 13, "katërmbëdhjetë": 14, "pesëmbëdhjetë": 15, "gjashtëmbëdhjetë": 16,
+       "shtatëmbëdhjetë": 17, "tetëmbëdhjetë": 18, "nëntëmbëdhjetë": 19, "njëzet": 20, "tridhjetë": 30,
+       "dyzet": 40, "pesëdhjetë": 50, "gjashtëdhjetë": 60, "shtatëdhjetë": 70, "tetëdhjetë": 80,
+       "nëntëdhjetë": 90, "njëqind": 100}
+TENS = {20, 30, 40, 50, 60, 70, 80, 90}
 
 
 def words(s):
+    """Lower-case words; number words become digits, compounds joined ("njëzet e një" -> "21")."""
     s = s.lower().replace("%", " për qind")
-    return [NUM.get(w, w) for w in re.findall(r"[a-zçë]+|\d+", s)]
+    toks = re.findall(r"[a-zçë]+|\d+", s)
+    out, i = [], 0
+    while i < len(toks):
+        w = toks[i]
+        if w in NUM:
+            v = NUM[w]
+            if v in TENS and i + 2 < len(toks) and toks[i + 1] == "e" and NUM.get(toks[i + 2], 99) < 10:
+                v += NUM[toks[i + 2]]
+                i += 2
+            out.append(str(v))
+        else:
+            out.append(w)
+        i += 1
+    return out
 
 
 def found(w, heard):
@@ -35,7 +54,7 @@ def main(job_path, video):
     from faster_whisper import WhisperModel
     job = json.loads(Path(job_path).read_text(encoding="utf-8"))
     script = [b["say"] for b in job["beats"]] + [job.get("closing_say", "")]
-    model = WhisperModel("medium", device="cpu", compute_type="int8")
+    model = WhisperModel("large-v3", device="cpu", compute_type="int8")
     segs, _ = model.transcribe(audio16k(video), language="sq", word_timestamps=False)
     heard = [dict(start=round(s.start, 1), end=round(s.end, 1), text=s.text.strip()) for s in segs]
     want, got = words(" ".join(script)), list(set(words(" ".join(h["text"] for h in heard))))
