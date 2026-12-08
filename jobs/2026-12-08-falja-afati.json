@@ -4,29 +4,51 @@
   "subtitle": "Çfarë duhet paguar sipas ligjit nr. 86/2025",
   "source": "Ligji nr. 86/2025 · Administrata Tatimore",
   "source_short": "Ligji nr. 86/2025",
-  "photo_queries": ["accountant calculator documents"],
+  "photo_queries": [
+    "accountant calculator documents"
+  ],
   "slides": [
     {
       "heading": "Detyrimet 2015–2019",
       "rows": [
-        {"value": "75%", "label": "e tatimit paguhet deri më 31.12.2026 dhe 25% e mbetur shuhet"},
-        {"value": "100%", "label": "e gjobave dhe kamatëvonesave falen", "down": true}
+        {
+          "value": "75%",
+          "label": "e tatimit paguhet deri më 31.12.2026 dhe 25% e mbetur shuhet"
+        },
+        {
+          "value": "100%",
+          "label": "e gjobave dhe kamatëvonesave falen",
+          "down": true
+        }
       ],
       "note": "E njëjta skemë vlen për taksat vendore dhe për detyrimet doganore të këtyre viteve."
     },
     {
       "heading": "Detyrimet 2020–2024",
       "rows": [
-        {"value": "100%", "label": "e tatimit ose e detyrimit doganor paguhet deri më 31.12.2026"},
-        {"value": "0", "label": "gjoba dhe kamatëvonesa mbeten për t'u paguar", "down": true}
+        {
+          "value": "100%",
+          "label": "e tatimit ose e detyrimit doganor paguhet deri më 31.12.2026"
+        },
+        {
+          "value": "100%",
+          "label": "e gjobave dhe kamatëvonesave fshihen",
+          "down": true
+        }
       ],
       "note": "Për sigurimet shoqërore dhe shëndetësore 2015–2024: gjobat dhe kamatëvonesat falen nëse paguhet i gjithë kontributi deri më 31.12.2026."
     },
     {
       "heading": "Kujdes",
       "rows": [
-        {"value": "31.12", "label": "pas kësaj date ligji nuk zbatohet më; kush nuk paguan, nuk përfiton"},
-        {"value": "Pa kthim", "label": "detyrimet e paguara më parë nuk kthehen"}
+        {
+          "value": "31.12",
+          "label": "pas kësaj date ligji nuk zbatohet më; kush nuk paguan, nuk përfiton"
+        },
+        {
+          "value": "Pa kthim",
+          "label": "detyrimet e paguara më parë nuk kthehen"
+        }
       ],
       "note": "Kontrolloni me kontabilistin detyrimet e papaguara dhe planifikoni pagesën para fundit të vitit."
     }
