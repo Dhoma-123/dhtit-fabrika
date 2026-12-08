@@ -1,0 +1,33 @@
+{
+  "styles": ["A"],
+  "music": "uplifting-1.mp3",
+  "source_short": "Ligji nr. 9920/2008, neni 59/3 (ndryshuar me ligjin nr. 79/2025)",
+  "closing_say": "Ndiqni Dhomën e Tregtisë për çdo ndryshim që prek biznesin tuaj.",
+  "beats": [
+    {
+      "photo": 4720871,
+      "tag": "AFAT · 31 dhjetor 2026",
+      "big": "POS në çdo pikë shitjeje deri më 31 dhjetor",
+      "small": "Për bizneset që shesin me para në dorë",
+      "say": "Deri më tridhjetë e një dhjetor, çdo biznes që shet me para në dorë duhet të ketë terminal pos për pagesat me kartë."
+    },
+    {
+      "photo": 7454951,
+      "big": "Një terminal në çdo pikë shitjeje",
+      "small": "Dyqane, bar-kafe, restorante, servise e të tjera",
+      "say": "Detyrimi vlen për çdo pikë shitjeje. Kush ka disa dyqane ose lokale, duhet të ketë terminal në secilin prej tyre."
+    },
+    {
+      "photo": 6828341,
+      "big": "Kush përjashtohet",
+      "small": "Zonat pa internet · i vetëpunësuar i vetëm, pa TVSH, me një pikë",
+      "say": "Përjashtohen zonat pa internet, kush nuk detyrohet të lëshojë fatura, dhe i vetëpunësuari i vetëm, pa tëvëshë, me vetëm një pikë aktiviteti."
+    },
+    {
+      "photo": 15721,
+      "big": "Çfarë të bëni tani",
+      "small": "Kërkoni terminalin te banka para festave",
+      "say": "Hotelet dhe transporti e kishin afatin në maj. Tani u vjen radha të gjithë të tjerëve, ndaj kërkojeni terminalin te banka që tani."
+    }
+  ]
+}
