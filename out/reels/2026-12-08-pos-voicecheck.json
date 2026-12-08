@@ -1,0 +1,50 @@
+{
+  "video": "out/reels/2026-12-08-pos-A.mp4",
+  "word_match": 0.89,
+  "missing_words": [
+    "dhjetor",
+    "çdo",
+    "prej",
+    "tyre",
+    "vetëpunësuari",
+    "ndaj",
+    "te",
+    "ndiqni"
+  ],
+  "forbidden_heard": [],
+  "numbers_script": [
+    "31",
+    "1"
+  ],
+  "numbers_heard": [
+    "31",
+    "1"
+  ],
+  "heard": [
+    {
+      "start": 0.0,
+      "end": 8.1,
+      "text": "Deri më 31-ër, gjdo biznes që shqet me para në dorë duhet të ketë terminal posë për pagesat me kartë."
+    },
+    {
+      "start": 8.2,
+      "end": 15.7,
+      "text": "Detyrimi vlen për gjdo pikë shqitjeje, kush ka disa dyqane ose lokale duhet të ketë terminal në se cilin prejtyre."
+    },
+    {
+      "start": 16.6,
+      "end": 25.5,
+      "text": "Përjashtohen zonat pa internet, kush nuk detyrohet të lëshoj fatura dhe i vetë punsuar i vetëm, pa të vëshë, me vetëm një pikë aktiviteti."
+    },
+    {
+      "start": 25.5,
+      "end": 33.8,
+      "text": "Hotelet dhe transporti e kishen a fatin në maj, tani u vjenë radha të gjithë të tjerve, da i kërkojen i terminalin të banka që tani."
+    },
+    {
+      "start": 34.8,
+      "end": 38.4,
+      "text": "Dishni dhomën e trektis për gjdo ndryshim që prekë biznesin tuaj."
+    }
+  ]
+}
