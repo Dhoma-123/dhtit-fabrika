@@ -16,3 +16,17 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://pixabay.com/get/g935bdbe567bce051c4d38282f6cb8dfc37ef1c8ca8701e2370742ef54615743d7defb48b903b3da5df8363e3949a74a555906bc33ff3d96b1a41681e5688280b_1280.jpg
+Traceback (most recent call last):
+  File "/home/runner/work/dhtit-fabrika/dhtit-fabrika/fabrika/promo.py", line 360, in <module>
+    main(sys.argv[1])
+  File "/home/runner/work/dhtit-fabrika/dhtit-fabrika/fabrika/promo.py", line 344, in main
+    clips, durs = voice(job, Path(tempfile.mkdtemp()))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/dhtit-fabrika/dhtit-fabrika/fabrika/promo.py", line 260, in voice
+    gemini_tts(text, saved)
+  File "/home/runner/work/dhtit-fabrika/dhtit-fabrika/fabrika/reel.py", line 270, in gemini_tts
+    raise RuntimeError("gemini tts failed: " + last)
+RuntimeError: gemini tts failed: 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
