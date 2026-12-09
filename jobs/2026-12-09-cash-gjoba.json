@@ -1,0 +1,54 @@
+{
+  "tag": "LIGJ I RI",
+  "title": "Nga 1 janari: gjobë 10% për pagesat cash mbi kufi",
+  "subtitle": "Ndryshimet në procedurat tatimore, miratuar nga Kuvendi më 27.11.2026",
+  "source": "Ligji nr. 127/2026 · Kuvendi i Shqipërisë",
+  "source_short": "Ligji nr. 127/2026",
+  "photo_queries": [
+    "cash money counting"
+  ],
+  "slides": [
+    {
+      "heading": "Kufijtë e pagesave me para në dorë",
+      "rows": [
+        {
+          "value": "100 000",
+          "label": "lekë: kufiri për një shitje ose blerje cash mes dy bizneseve"
+        },
+        {
+          "value": "500 000",
+          "label": "lekë: kufiri për një shitje ose blerje cash me një individ"
+        }
+      ],
+      "note": "Kufijtë janë në fuqi që nga 1 janari 2026. Mbi to, pagesa bëhet përmes bankës."
+    },
+    {
+      "heading": "Çfarë ndryshon nga 1 janari 2027",
+      "rows": [
+        {
+          "value": "10%",
+          "label": "gjobë mbi vlerën e çdo transaksioni cash mbi kufi, edhe në shitjet te individët"
+        },
+        {
+          "value": "60 000",
+          "label": "lekë gjobë për një shitje cash prej 600 000 lekësh te një individ"
+        }
+      ],
+      "note": "Gjoba llogaritet mbi të gjithë vlerën e transaksionit."
+    },
+    {
+      "heading": "Edhe dy ndryshime të tjera",
+      "rows": [
+        {
+          "value": "Parapagimet",
+          "label": "e papaguara të tatimit trajtohen si detyrim tatimor, me procedurat e mbledhjes me forcë"
+        },
+        {
+          "value": "100 000",
+          "label": "lekë gjobë për mosdorëzimin në afat të dokumentacionit të çmimeve të transferimit"
+        }
+      ],
+      "note": "Ligji hyn në fuqi pas botimit në Fletoren Zyrtare, me efekt nga 1 janari 2027."
+    }
+  ]
+}
