@@ -1,11 +1,11 @@
 {
   "tag": "LIGJ I RI",
   "title": "Nga 1 janari: gjobë 10% për pagesat cash mbi kufi",
-  "subtitle": "Ndryshimet në procedurat tatimore, miratuar nga Kuvendi më 27.11.2026",
+  "subtitle": "Ndryshim në procedurat tatimore, miratuar nga Kuvendi",
   "source": "Ligji nr. 127/2026 · Kuvendi i Shqipërisë",
   "source_short": "Ligji nr. 127/2026",
   "photo_queries": [
-    "cash money counting"
+    "euro banknotes"
   ],
   "slides": [
     {
@@ -31,7 +31,7 @@
         },
         {
           "value": "60 000",
-          "label": "lekë gjobë për një shitje cash prej 600 000 lekësh te një individ"
+          "label": "lekë gjobë për një shitje cash prej 600 mijë lekësh te një individ"
         }
       ],
       "note": "Gjoba llogaritet mbi të gjithë vlerën e transaksionit."
