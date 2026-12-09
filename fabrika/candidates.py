@@ -21,7 +21,11 @@ def main(path):
         hits = requests.get("https://pixabay.com/api/", params=params, timeout=30).json().get("hits", [])[:PER]
         thumbs = []
         for h in hits:
-            im = Image.open(io.BytesIO(requests.get(h["webformatURL"], timeout=60).content)).convert("RGB")
+            try:
+                im = Image.open(io.BytesIO(requests.get(h["webformatURL"], timeout=60).content)).convert("RGB")
+            except Exception as e:  # one bad thumbnail must not stop the sheet
+                print("skip", h.get("id"), e)
+                continue
             r = max(TW / im.width, TH / im.height)
             im = im.resize((int(im.width * r + 1), int(im.height * r + 1)))
             thumbs.append((im.crop((0, 0, TW, TH)), h["id"]))

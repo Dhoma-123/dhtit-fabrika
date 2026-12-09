@@ -3,7 +3,7 @@ name: Photo candidates
 on:
   push:
     branches: [main]
-    paths: ["requests/*.json"]
+    paths: ["requests/*.json", "fabrika/candidates.py"]
 
 concurrency:
   group: fabrika
