@@ -1,0 +1,17 @@
+{
+  "models": ["P1", "P2", "P3"],
+  "music": "piano-2.mp3",
+  "title": "Të bësh biznes me partnerë ndërkombëtarë",
+  "dates": "10–11 dhjetor 2026",
+  "cta": "Rezervoni vendin tuaj",
+  "cta_small": "[kontakti / linku i regjistrimit]",
+  "hook": {"photo": 733239, "big": "Keni klientë ose furnitorë jashtë vendit?", "small": "5 gabime që mund t'ju kushtojnë shtrenjtë"},
+  "facts": [
+    {"photo": 2654081, "q": "Kontrata me partnerin e huaj nuk thotë cili ligj zbatohet?", "a": "Nuk mbetet bosh: shpesh zbatohet ligji i vendit të partnerit tuaj, jo ai shqiptar."},
+    {"photo": 8113195, "q": "Fituat gjyqin në Gjermani kundër klientit që nuk pagoi?", "a": "Vendimi nuk zbatohet automatikisht në Shqipëri: duhet një procedurë e veçantë njohjeje. Një vendim arbitrazhi njihet shumë më lehtë."},
+    {"photo": 15287, "q": "Shisni mallra në Itali apo Gjermani?", "a": "Konventa e Vjenës për shitjen e mallrave zbatohet automatikisht në kontratën tuaj, nëse nuk e përjashtoni."},
+    {"photo": 2098116, "q": "Malli erdhi me defekt?", "a": "Nëse nuk e kontrolloni dhe nuk ankoheni me shkrim në kohë, mund ta humbni të drejtën për të kërkuar dëmin."},
+    {"photo": 1577035, "q": "Dërgoni kopje pasaportash apo të dhëna klientësh me WhatsApp te partneri jashtë vendit?", "a": "Me ligjin e ri për të dhënat personale, kjo mund t'ju kushtojë shtrenjtë."}
+  ],
+  "end_photo": 10343410
+}
