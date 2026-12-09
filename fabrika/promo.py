@@ -65,8 +65,17 @@ def photo(pid, cache):
     if pid in cache: return cache[pid]
     import requests
     key = os.environ.get("PIXABAY_KEY") or os.environ["PIXABAY_API_KEY"]
-    h = requests.get("https://pixabay.com/api/", params=dict(key=key, id=pid), timeout=30).json()["hits"][0]
-    r = requests.get(h["largeImageURL"], timeout=60); r.raise_for_status()
+    import time
+    for attempt in range(6):
+        q = requests.get("https://pixabay.com/api/", params=dict(key=key, id=pid), timeout=30)
+        if q.status_code != 429: break
+        time.sleep(30)
+    h = q.json()["hits"][0]
+    for attempt in range(6):   # Pixabay rate limit (429): wait and retry
+        r = requests.get(h["largeImageURL"], timeout=60)
+        if r.status_code != 429: break
+        time.sleep(30)
+    r.raise_for_status()
     cache[pid] = Image.open(io.BytesIO(r.content)).convert("RGB")
     return cache[pid]
 
@@ -240,10 +249,16 @@ def voice(job, tmp):
     Returns clips and segment durations; speeds the voice up slightly (max 12%) if over MAXLEN."""
     sys.path.insert(0, str(ROOT / "fabrika"))
     from reel import gemini_tts, duration, run
+    import hashlib, shutil
     lines = [job["hook"]["say"]] + [f["say"] for f in job["facts"]] + [job["closing_say"]]
+    keep = ROOT / "out/promo/voice" / job["_stem"]; keep.mkdir(parents=True, exist_ok=True)
     clips = []
     for k, text in enumerate(lines):
-        wav = tmp / f"p{k}.wav"; gemini_tts(text, wav); clips.append(wav)
+        # each clip is kept in the repo by text hash: a re-run never asks Gemini again for the same line
+        saved = keep / (hashlib.sha1(text.encode()).hexdigest()[:12] + ".wav")
+        if not saved.exists():
+            gemini_tts(text, saved)
+        wav = tmp / f"p{k}.wav"; shutil.copy(saved, wav); clips.append(wav)
     raw = [duration(c) for c in clips]
     pad = (VLEAD + VTAIL) * len(clips)
     tempo = max(1.0, (sum(raw) + pad + 1.5) / MAXLEN)
@@ -315,14 +330,20 @@ def main(path):
     job = json.loads(Path(path).read_text(encoding="utf-8"))
     stem = Path(path).stem; cache = {}
     outdir = ROOT / "out/promo"; outdir.mkdir(parents=True, exist_ok=True)
-    clips = durs = None
-    if job.get("closing_say"):   # voiced promo: one Gemini voice request per segment
-        clips, durs = voice(job, Path(tempfile.mkdtemp()))
+    job["_stem"] = stem
+    # photos first: if Pixabay fails, no voice quota has been spent
+    allcvs = {}
     for m in job.get("models", ["P1"]):
         ph = 1000 if m == "P2" else H
         cvs = {(m, "hook"): canvas(photo(job["hook"]["photo"], cache), W, 1060 if m == "P2" else H),
                (m, "end"): canvas(photo(job["end_photo"], cache), W, H)}
         for k, f in enumerate(job["facts"]): cvs[(m, k)] = canvas(photo(f["photo"], cache), W, ph)
+        allcvs[m] = cvs
+    clips = durs = None
+    if job.get("closing_say"):   # voiced promo: one Gemini voice request per new line
+        clips, durs = voice(job, Path(tempfile.mkdtemp()))
+    for m in job.get("models", ["P1"]):
+        cvs = allcvs[m]
         out = outdir / f"{stem}-{m}.mp4"
         target = render(job, m, out, cvs, durs)
         if clips: mix(job, target, clips, durs, out)
