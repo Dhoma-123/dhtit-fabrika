@@ -190,7 +190,7 @@ def fact_frame(m, job, k, cv, lt):
         img.alpha_composite(lay); return img
     # P3: photo + white card
     img = zoomed(cv, p, W, H).convert("RGBA")
-    img = Image.composite(Image.new("RGBA", (W, H), DARK + (255,)), img, vgrad(0, 420, 0, 150))
+    img = Image.composite(Image.new("RGBA", (W, H), DARK + (255,)), img, vgrad(0, 460, 0, 200))
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); header(lay, k, n, lt)
     d = ImageDraw.Draw(lay)
     qf = F(58 if len(q) < 60 else 50, 800); af = F(40, 500)
