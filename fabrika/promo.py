@@ -3,7 +3,7 @@
 Job: jobs/promo/<name>.json
   {"models": ["P1","P2","P3"], "music": "piano-2.mp3",
    "title": "...", "dates": "...", "cta": "...", "cta_small": "...",
-   "hook": {"photo": id, "big": "...", "small": "..."},
+   "contact": "...", "hook": {"photo": id, "big": "...", "small": "..."},
    "facts": [{"photo": id, "q": "...", "a": "..."}, ...],
    "end_photo": id}
 Output: out/promo/<name>-<model>.mp4
@@ -224,7 +224,9 @@ def end_frame(m, job, cv, lt):
     fd = F(52, 800); dw = d.textlength(job["dates"], font=fd)
     d.rounded_rectangle((90, y, 90 + dw + 70, y + 100), radius=50, fill=SKY)
     d.text((125, y + 20), job["dates"], font=fd, fill=NAVY); y += 170
-    d.text((90, y), job["cta"], font=F(50, 700), fill=WHITE); y += 70
+    d.text((90, y), job["cta"], font=F(46, 600), fill=SOFT); y += 72
+    if job.get("contact"):
+        d.text((90, y), job["contact"], font=F(60, 800), fill=WHITE); y += 80
     for l in wrap(d, job.get("cta_small", ""), F(40, 500), W - 180): d.text((90, y), l, font=F(40, 500), fill=SOFT); y += 54
     img.alpha_composite(fade_layer(lay, ease(lt / 0.6))); return img
 
