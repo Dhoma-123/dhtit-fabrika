@@ -6,7 +6,8 @@ Job: jobs/promo/<name>.json
    "contact": "...", "hook": {"photo": id, "big": "...", "small": "..."},
    "facts": [{"photo": id, "q": "...", "a": "..."}, ...],
    "end_photo": id}
-Output: out/promo/<name>-<model>.mp4
+Optional voice: hook.say, facts[].say, closing_say -> Despina voice (Gemini quota) + voice check.
+Output: out/promo/<name>-<model>.mp4 (+ <name>-voicecheck.json)
 
 P1  full photo + bottom shadow (like the news), sky-blue number and TRAJNIM tag
 P2  photo on top, blue panel with the text below
@@ -231,37 +232,107 @@ def end_frame(m, job, cv, lt):
     img.alpha_composite(fade_layer(lay, ease(lt / 0.6))); return img
 
 
-def render(job, m, out, cvs):
-    n = len(job["facts"]); total = HOOK + FACT * n + END
+VLEAD, VTAIL, MAXLEN = 0.30, 0.45, 39.5
+
+
+def voice(job, tmp):
+    """Despina voice (same as the news Reels), one clip per segment: hook, each fact, closing.
+    Returns clips and segment durations; speeds the voice up slightly (max 12%) if over MAXLEN."""
+    sys.path.insert(0, str(ROOT / "fabrika"))
+    from reel import gemini_tts, duration, run
+    lines = [job["hook"]["say"]] + [f["say"] for f in job["facts"]] + [job["closing_say"]]
+    clips = []
+    for k, text in enumerate(lines):
+        wav = tmp / f"p{k}.wav"; gemini_tts(text, wav); clips.append(wav)
+    raw = [duration(c) for c in clips]
+    pad = (VLEAD + VTAIL) * len(clips)
+    tempo = max(1.0, (sum(raw) + pad + 1.5) / MAXLEN)
+    if tempo > 1.15:   # the voice is already paid for: render anyway, slightly over, and say so
+        print(f"WARNING voice long: {sum(raw) + pad + 1.5:.1f}s, capped speed-up 1.15")
+        tempo = 1.15
+    if tempo > 1.0:
+        for k, c in enumerate(clips):
+            fast = c.with_name(c.stem + "f.wav"); run(["ffmpeg", "-y", "-i", str(c), "-af", f"atempo={tempo:.3f}", str(fast)])
+            clips[k] = fast
+        raw = [duration(c) for c in clips]
+    durs = [VLEAD + d + VTAIL for d in raw]
+    durs[0] = max(durs[0], 3.0); durs[-1] = max(durs[-1] + 1.5, 4.5)   # closing card stays a moment
+    print("voice tempo", round(tempo, 3), "segments", [round(d, 2) for d in durs], "total", round(sum(durs), 2))
+    return clips, durs
+
+
+def mix(job, video_silent, clips, durs, out):
+    from reel import run
+    total = sum(durs); starts, t = [], 0.0
+    for d in durs: starts.append(t + VLEAD); t += d
+    inputs, parts, labels = [], [], []
+    for k, (clip, st) in enumerate(zip(clips, starts)):
+        inputs += ["-i", str(clip)]; n = k + 1
+        parts.append(f"[{n}:a]adelay={int(st * 1000)}|{int(st * 1000)},aresample=44100[a{n}]"); labels.append(f"[a{n}]")
+    music = ROOT / "fabrika/music" / job.get("music", "piano-2.mp3"); mi = len(labels) + 1
+    flt = (";".join(parts) + f";{''.join(labels)}amix=inputs={len(labels)}:normalize=0,apad,atrim=0:{total + 4},"
+           f"loudnorm=I=-16:TP=-2,asplit=2[vo][sc];"
+           f"[{mi}:a]atrim=0:{total + 4},volume=0.10,afade=t=out:st={total - 2}:d=2[m];"
+           f"[m][sc]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=400[md];"
+           f"[vo][md]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11,atrim=0:{total}[out]")   # pad +4 s: loudnorm eats ~3 s at the end
+    m4a = out.with_suffix(".m4a")
+    run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"anullsrc=r=44100:cl=stereo:d={total}", *inputs,
+         "-stream_loop", "-1", "-i", str(music), "-filter_complex", flt, "-map", "[out]", "-ac", "2", "-ar", "44100", str(m4a)])
+    run(["ffmpeg", "-y", "-i", str(video_silent), "-i", str(m4a), "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+         "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(out)])
+    m4a.unlink(); Path(video_silent).unlink()
+
+
+def render(job, m, out, cvs, durs=None):
+    global HOOK, FACT, END
+    n = len(job["facts"])
+    if durs is None: durs = [HOOK] + [FACT] * n + [END]
+    total = sum(durs)
+    bounds, t = [], 0.0
+    for d in durs: bounds.append((t, t + d)); t += d
     music = ROOT / "fabrika/music" / job.get("music", "piano-2.mp3")
+    target = out.with_suffix(".silent.mp4") if job.get("closing_say") else out
+    audio = [] if job.get("closing_say") else ["-i", str(music), "-filter_complex",
+             f"[1:a]volume=0.22,afade=t=out:st={total - 1.5}:d=1.5[a]", "-map", "0:v", "-map", "[a]", "-shortest",
+             "-c:a", "aac", "-b:a", "128k"]
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
-                          "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", str(music),
-                          "-filter_complex", f"[1:a]volume=0.22,afade=t=out:st={total - 1.5}:d=1.5[a]",
-                          "-map", "0:v", "-map", "[a]", "-shortest", "-c:v", "libx264", "-preset", "veryfast",
-                          "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k",
-                          "-movflags", "+faststart", str(out)], stdin=subprocess.PIPE)
+                          "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", *audio, "-c:v", "libx264", "-preset", "veryfast",
+                          "-crf", "20", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(target)], stdin=subprocess.PIPE)
     for i in range(int(total * FPS)):
         t = i / FPS
-        if t < HOOK: fr = hook_frame(m, job, cvs[(m, "hook")], t)
-        elif t < HOOK + FACT * n:
-            k = int((t - HOOK) // FACT); fr = fact_frame(m, job, k, cvs[(m, k)], t - HOOK - k * FACT)
-        else: fr = end_frame(m, job, cvs[(m, "end")], t - HOOK - FACT * n)
+        s = next((j for j, (a, b) in enumerate(bounds) if a <= t < b), len(bounds) - 1)
+        a, b = bounds[s]; lt = t - a
+        if s == 0: HOOK = b - a; fr = hook_frame(m, job, cvs[(m, "hook")], lt)
+        elif s <= n: FACT = b - a; fr = fact_frame(m, job, s - 1, cvs[(m, s - 1)], lt)
+        else: END = b - a; fr = end_frame(m, job, cvs[(m, "end")], lt)
         p.stdin.write(fr.convert("RGB").tobytes())
     p.stdin.close(); p.wait()
+    return target
 
 
 def main(path):
+    import tempfile
     job = json.loads(Path(path).read_text(encoding="utf-8"))
     stem = Path(path).stem; cache = {}
     outdir = ROOT / "out/promo"; outdir.mkdir(parents=True, exist_ok=True)
+    clips = durs = None
+    if job.get("closing_say"):   # voiced promo: one Gemini voice request per segment
+        clips, durs = voice(job, Path(tempfile.mkdtemp()))
     for m in job.get("models", ["P1"]):
         ph = 1000 if m == "P2" else H
         cvs = {(m, "hook"): canvas(photo(job["hook"]["photo"], cache), W, 1060 if m == "P2" else H),
                (m, "end"): canvas(photo(job["end_photo"], cache), W, H)}
         for k, f in enumerate(job["facts"]): cvs[(m, k)] = canvas(photo(f["photo"], cache), W, ph)
         out = outdir / f"{stem}-{m}.mp4"
-        render(job, m, out, cvs)
+        target = render(job, m, out, cvs, durs)
+        if clips: mix(job, target, clips, durs, out)
         print("rendered", out)
+    if clips:   # voice check, same as the news Reels
+        script = {"beats": [{"say": job["hook"]["say"]}] + [{"say": f["say"]} for f in job["facts"]],
+                  "closing_say": job["closing_say"]}
+        sj = Path(tempfile.mkdtemp()) / f"{stem}.json"; sj.write_text(json.dumps(script, ensure_ascii=False))
+        from voicecheck import main as vcheck
+        vcheck(str(sj), str(outdir / f"{stem}-{job['models'][0]}.mp4"))
 
 
 if __name__ == "__main__":

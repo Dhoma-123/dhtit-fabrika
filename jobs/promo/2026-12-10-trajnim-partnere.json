@@ -9,35 +9,42 @@
   "hook": {
     "photo": 733239,
     "big": "Keni klientë ose furnitorë jashtë vendit?",
-    "small": "5 rreziqe ligjore që mund t'ju kushtojnë shtrenjtë"
+    "small": "5 rreziqe ligjore që mund t'ju kushtojnë shtrenjtë",
+    "say": "Partnerë jashtë vendit? Kujdes nga këto pesë rreziqe."
   },
   "facts": [
     {
       "photo": 2654081,
       "q": "Kontrata me partnerin e huaj nuk thotë cili ligj zbatohet?",
-      "a": "Nuk mbetet bosh: shpesh zbatohet ligji i vendit të partnerit tuaj, jo ai shqiptar."
+      "a": "Nuk mbetet bosh: shpesh zbatohet ligji i vendit të partnerit tuaj, jo ai shqiptar.",
+      "say": "Kontrata pa klauzolë për ligjin? Shpesh zbatohet ligji i partnerit."
     },
     {
       "photo": 8113195,
       "q": "Fituat gjyqin në Gjermani kundër klientit që nuk pagoi?",
-      "a": "Vendimi nuk zbatohet automatikisht në Shqipëri: duhet një procedurë e veçantë njohjeje. Një vendim arbitrazhi njihet shumë më lehtë."
+      "a": "Vendimi nuk zbatohet automatikisht në Shqipëri: duhet një procedurë e veçantë njohjeje. Një vendim arbitrazhi njihet shumë më lehtë.",
+      "say": "Vendimi i huaj nuk zbatohet vetvetiu këtu. Arbitrazhi njihet më lehtë."
     },
     {
       "photo": 6010169,
       "q": "Shisni mallra në Itali apo Gjermani?",
-      "a": "Konventa e Vjenës për shitjen ndërkombëtare të mallrave zbatohet automatikisht në kontratën tuaj, nëse nuk e përjashtoni."
+      "a": "Konventa e Vjenës për shitjen ndërkombëtare të mallrave zbatohet automatikisht në kontratën tuaj, nëse nuk e përjashtoni.",
+      "say": "Konventa e Vjenës vlen vetvetiu, nëse nuk e përjashtoni në kontratë."
     },
     {
       "photo": 2098116,
       "q": "Malli erdhi me defekt?",
-      "a": "Nëse nuk e kontrolloni dhe nuk ankoheni me shkrim në kohë, mund ta humbni të drejtën për të kërkuar dëmin."
+      "a": "Nëse nuk e kontrolloni dhe nuk ankoheni me shkrim në kohë, mund ta humbni të drejtën për të kërkuar dëmin.",
+      "say": "Malli me defekt? Ankohuni me shkrim dhe në kohë."
     },
     {
       "photo": 1577035,
       "q": "Dërgoni kopje pasaportash apo të dhëna klientësh me WhatsApp te partneri jashtë vendit?",
-      "a": "Me ligjin e ri për të dhënat personale, kjo mund t'ju kushtojë shtrenjtë."
+      "a": "Me ligjin e ri për të dhënat personale, kjo mund t'ju kushtojë shtrenjtë.",
+      "say": "Të dhëna klientësh me uatsap jashtë? Me ligjin e ri, kushton shtrenjtë."
     }
   ],
   "end_photo": 10343410,
-  "contact": "trajnime@cci.al"
+  "contact": "trajnime@cci.al",
+  "closing_say": "Mësoni më shumë në trajnim, dhjetë dhe njëmbëdhjetë dhjetor."
 }

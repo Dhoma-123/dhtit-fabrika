@@ -1,4 +1,4 @@
-name: Render training promos (silent, no voice)
+name: Render training promos (voice only when the job has closing_say)
 
 on:
   push:
@@ -23,10 +23,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: sudo apt-get install -y -qq ffmpeg > /dev/null
-      - run: pip install pillow requests
+      - run: pip install pillow requests numpy faster-whisper
       - name: Render promos changed in this push
         env:
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           mkdir -p out/promo
           set -o pipefail
