@@ -165,7 +165,7 @@ def hook_frame(m, job, cv, lt):
 
 def fact_frame(m, job, k, cv, lt):
     n = len(job["facts"]); q, ans = job["facts"][k]["q"], job["facts"][k]["a"]
-    p = lt / FACT; a_in = ease(lt / TR); b = ease((lt - 1.2) / 0.6)
+    p = lt / FACT; a_in = ease(lt / TR); b = ease((lt - 0.8) / 0.5)
     num = f"{k + 1}/{n}"
     if m == "P1":
         img = shade_full(zoomed(cv, p, W, H))
@@ -272,6 +272,10 @@ def voice(job, tmp):
         raw = [duration(c) for c in clips]
     durs = [VLEAD + d + VTAIL for d in raw]
     durs[0] = max(durs[0], 3.0); durs[-1] = max(durs[-1] + 1.5, 4.5)   # closing card stays a moment
+    # the screen carries more text than the voice: give each fact time to be read, within MAXLEN
+    room = MAXLEN - durs[0] - durs[-1]
+    fmin = min(5.8, room / max(1, len(durs) - 2))
+    durs[1:-1] = [max(d, fmin) for d in durs[1:-1]]
     print("voice tempo", round(tempo, 3), "segments", [round(d, 2) for d in durs], "total", round(sum(durs), 2))
     return clips, durs
 
