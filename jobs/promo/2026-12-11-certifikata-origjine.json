@@ -17,8 +17,8 @@
     {
       "photo": 4847730,
       "q": "Çfarë është certifikata e origjinës?",
-      "a": "Dokumenti që vërteton se malli juaj është me origjinë shqiptare. Shpesh e kërkon blerësi, banka ose dogana e vendit ku eksportoni.",
-      "say": "Vërteton që malli është me origjinë shqiptare. E kërkon shpesh blerësi, banka ose dogana jashtë."
+      "a": "Dokumenti që vërteton se malli juaj është me origjinë shqiptare. Shpesh e kërkon blerësi ose dogana e vendit ku eksportoni.",
+      "say": "Vërteton që malli është me origjinë shqiptare. E kërkon shpesh blerësi ose dogana jashtë."
     },
     {
       "photo": 1669023,
@@ -41,5 +41,5 @@
   ],
   "end_photo": 4807161,
   "closing_say": "Kontaktoni Dhomën e Tregtisë dhe Industrisë Tiranë për t'u pajisur me çertifikatë origjine.",
-  "rev": 3
+  "rev": 4
 }
