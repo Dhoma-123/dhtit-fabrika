@@ -1,0 +1,35 @@
+{
+  "tag": "BE",
+  "title": "BE njeh taksën shqiptare të karbonit në CBAM",
+  "subtitle": "Çfarë do të thotë për eksportuesit drejt BE-së",
+  "source": "Rregullorja Zbatuese (BE) 2026/2498, Gazeta Zyrtare e BE-së, 16.11.2026",
+  "source_short": "Rregullorja (BE) 2026/2498",
+  "photo_queries": ["steel mill"],
+  "slides": [
+    {
+      "heading": "Çfarë vendosi BE",
+      "rows": [
+        {"value": "2026/2498", "label": "rregullorja zbatuese e Komisionit Evropian, e zbatueshme nga 1 janari 2026"},
+        {"value": "Shqipëria", "label": "\"taksa shqiptare e karbonit\" (taksë mbi karburantet) është në listën e çmimeve të karbonit që njihen jashtë BE-së"}
+      ],
+      "note": "CBAM është detyrimi që BE vendos në kufi për karbonin e përfshirë në disa mallra të importuara."
+    },
+    {
+      "heading": "Kë prek",
+      "rows": [
+        {"value": "Mallrat CBAM", "label": "hekur dhe çelik, alumin, çimento, plehra kimike, energji elektrike, hidrogjen"},
+        {"value": "Eksportuesit", "label": "që i shesin këto mallra te klientë në BE"}
+      ],
+      "note": "Detyrimin CBAM e paguan importuesi në BE, por ai i kërkon prodhuesit shqiptar të dhënat për emetimet."
+    },
+    {
+      "heading": "Çfarë ndryshon dhe çfarë duhet bërë",
+      "rows": [
+        {"value": "Zbritje", "label": "importuesi mund të zbresë nga detyrimi CBAM taksën e karbonit të paguar në Shqipëri"},
+        {"value": "Prova", "label": "raport për çmimin e karbonit, i certifikuar nga një person i pavarur i akredituar"},
+        {"value": "30.09.2027", "label": "afati i deklaratës së parë vjetore CBAM, për importet e vitit 2026"}
+      ],
+      "note": "Sipas analizave, zbritja pritet të jetë e vogël, sepse taksa shqiptare është mbi karburantet. Mbani dokumentet e taksës së paguar."
+    }
+  ]
+}
