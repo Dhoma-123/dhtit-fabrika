@@ -1,10 +1,10 @@
 [
   {
     "variant": "v1",
-    "query": "highway traffic aerial",
-    "pixabay_id": 8585214,
-    "page": "https://pixabay.com/photos/tower-dubai-uae-road-night-8585214/",
-    "author": "BlueEarthPhotography",
-    "text_zone_luminance": 22.0
+    "query": "car traffic road",
+    "pixabay_id": 9175030,
+    "page": "https://pixabay.com/photos/japancontest-japan-osaka-urban-9175030/",
+    "author": "devinedsel",
+    "text_zone_luminance": 14.0
   }
 ]
