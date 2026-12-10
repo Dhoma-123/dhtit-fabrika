@@ -379,3 +379,86 @@ rendered /home/runner/work/dhtit-fabrika/dhtit-fabrika/out/promo/2026-12-11-cert
     }
   ]
 }
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+voice tempo 1.0 segments [4.69, 6.05, 7.29, 5.8, 6.39, 7.03] total 37.25
+rendered /home/runner/work/dhtit-fabrika/dhtit-fabrika/out/promo/2026-12-11-certifikata-origjine-P3.mp4
+{
+  "video": "/home/runner/work/dhtit-fabrika/dhtit-fabrika/out/promo/2026-12-11-certifikata-origjine-P3.mp4",
+  "word_match": 0.81,
+  "missing_words": [
+    "mund",
+    "ta",
+    "marrë",
+    "i",
+    "së",
+    "ngatërroni",
+    "u",
+    "r",
+    "ajo",
+    "t"
+  ],
+  "forbidden_heard": [],
+  "numbers_script": [
+    "1"
+  ],
+  "numbers_heard": [
+    "1"
+  ],
+  "heard": [
+    {
+      "start": 0.0,
+      "end": 1.8,
+      "text": "Certifikata e originës"
+    },
+    {
+      "start": 1.8,
+      "end": 4.2,
+      "text": "Kush e lëshon dhe kush min të amar"
+    },
+    {
+      "start": 4.2,
+      "end": 7.3,
+      "text": "Vërteton që mali është me originë shqiptare"
+    },
+    {
+      "start": 7.3,
+      "end": 11.0,
+      "text": "E kërkon shpesh blersi, ka ose dogana jashtë"
+    },
+    {
+      "start": 11.0,
+      "end": 14.1,
+      "text": "Nuk e lëshon dogana, por dhoma e trektis"
+    },
+    {
+      "start": 14.1,
+      "end": 17.5,
+      "text": "Në Tiran, dhoma e trektis dhe industris Tiran"
+    },
+    {
+      "start": 17.5,
+      "end": 23.2,
+      "text": "Mënyra më shpejt për të amar, të jeni antari dhomas e trektis dhe industris Tiran"
+    },
+    {
+      "start": 23.2,
+      "end": 26.3,
+      "text": "Mosë nga troni me eurë një"
+    },
+    {
+      "start": 26.3,
+      "end": 29.7,
+      "text": "Alosh për tarifat preferenciale dhe lëshon dogana"
+    },
+    {
+      "start": 29.7,
+      "end": 33.1,
+      "text": "Kontaktoni dhomën e trektis dhe industris Tiran"
+    },
+    {
+      "start": 33.1,
+      "end": 35.2,
+      "text": "Për të pajisur me certifikat originë"
+    }
+  ]
+}
