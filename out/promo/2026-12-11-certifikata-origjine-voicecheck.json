@@ -1,12 +1,11 @@
 {
   "video": "/home/runner/work/dhtit-fabrika/dhtit-fabrika/out/promo/2026-12-11-certifikata-origjine-P3.mp4",
-  "word_match": 0.81,
+  "word_match": 0.83,
   "missing_words": [
     "mund",
     "ta",
     "marrë",
     "i",
-    "së",
     "ngatërroni",
     "u",
     "r",
@@ -38,42 +37,47 @@
     },
     {
       "start": 7.3,
-      "end": 11.0,
-      "text": "E kërkon shpesh blersi, ka ose dogana jashtë"
+      "end": 10.9,
+      "text": "E kërkon shpesh blersi ose dogana jashtë"
     },
     {
-      "start": 11.0,
-      "end": 14.1,
+      "start": 10.9,
+      "end": 13.9,
       "text": "Nuk e lëshon dogana, por dhoma e trektis"
     },
     {
-      "start": 14.1,
-      "end": 17.5,
+      "start": 13.9,
+      "end": 17.4,
       "text": "Në Tiran, dhoma e trektis dhe industris Tiran"
     },
     {
-      "start": 17.5,
-      "end": 23.2,
-      "text": "Mënyra më shpejt për të amar, të jeni antari dhomas e trektis dhe industris Tiran"
+      "start": 17.4,
+      "end": 19.8,
+      "text": "Mënyra më shpejt për të amar"
     },
     {
-      "start": 23.2,
-      "end": 26.3,
+      "start": 19.8,
+      "end": 23.0,
+      "text": "Të jeni antari dhoma së trektis dhe industris Tiran"
+    },
+    {
+      "start": 23.0,
+      "end": 26.4,
       "text": "Mosë nga troni me eurë një"
     },
     {
-      "start": 26.3,
+      "start": 26.4,
       "end": 29.7,
       "text": "Alosh për tarifat preferenciale dhe lëshon dogana"
     },
     {
       "start": 29.7,
-      "end": 33.1,
+      "end": 33.0,
       "text": "Kontaktoni dhomën e trektis dhe industris Tiran"
     },
     {
-      "start": 33.1,
-      "end": 35.2,
+      "start": 33.0,
+      "end": 35.1,
       "text": "Për të pajisur me certifikat originë"
     }
   ]
