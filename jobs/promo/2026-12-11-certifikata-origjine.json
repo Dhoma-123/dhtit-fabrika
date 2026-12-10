@@ -1,5 +1,7 @@
 {
-  "models": ["P3"],
+  "models": [
+    "P3"
+  ],
   "music": "piano-2.mp3",
   "tag": "SHËRBIM",
   "label": "Shërbim",
@@ -9,7 +11,7 @@
     "photo": 4490852,
     "big": "Certifikata e origjinës: kush e lëshon?",
     "small": "Çfarë duhet të dinë bizneset eksportuese",
-    "say": "Certifikata e origjinës: kush e lëshon dhe kush mund ta marrë."
+    "say": "Çertifikata e origjinës: kush e lëshon dhe kush mund ta marrë."
   },
   "facts": [
     {
@@ -27,16 +29,17 @@
     {
       "photo": 6874912,
       "q": "Kush mund ta marrë?",
-      "a": "Certifikata u lëshohet bizneseve anëtare të Dhomës.",
-      "say": "Certifikata u lëshohet bizneseve anëtare të Dhomës."
+      "a": "Certifikata u lëshohet vetëm bizneseve që janë anëtare të Dhomës.",
+      "say": "Çertifikata u lëshohet vetëm bizneseve që janë anëtare të Dhomës së Tregtisë dhe Industrisë Tiranë."
     },
     {
       "photo": 2683872,
       "q": "Mos e ngatërroni me EUR.1",
       "a": "EUR.1 vërteton origjinën preferenciale, për tarifa doganore të ulëta sipas marrëveshjeve tregtare, dhe e lëshon dogana.",
-      "say": "Mos e ngatërroni me eur një: ajo është për tarifat preferenciale dhe e lëshon dogana."
+      "say": "Mos e ngatërroni me E, U, R, një: ajo është për tarifat preferenciale dhe e lëshon dogana."
     }
   ],
   "end_photo": 4807161,
-  "closing_say": "Kontaktoni Dhomën e Tregtisë dhe Industrisë Tiranë për t'u pajisur me certifikatë origjine."
+  "closing_say": "Kontaktoni Dhomën e Tregtisë dhe Industrisë Tiranë për t'u pajisur me çertifikatë origjine.",
+  "rev": 2
 }
