@@ -28,9 +28,9 @@
     },
     {
       "photo": 6874912,
-      "q": "Kush mund ta marrë?",
-      "a": "Certifikata u lëshohet vetëm bizneseve që janë anëtare të Dhomës.",
-      "say": "Çertifikata u lëshohet vetëm bizneseve që janë anëtare të Dhomës së Tregtisë dhe Industrisë Tiranë."
+      "q": "Si merret më shpejt?",
+      "a": "Certifikatën e lëshon çdo Dhomë e Tregtisë. Mënyra më e shpejtë për ta marrë është të jeni anëtar i Dhomës së Tregtisë dhe Industrisë Tiranë.",
+      "say": "Mënyra më e shpejtë për ta marrë: të jeni anëtar i Dhomës së Tregtisë dhe Industrisë Tiranë."
     },
     {
       "photo": 2683872,
@@ -41,5 +41,5 @@
   ],
   "end_photo": 4807161,
   "closing_say": "Kontaktoni Dhomën e Tregtisë dhe Industrisë Tiranë për t'u pajisur me çertifikatë origjine.",
-  "rev": 2
+  "rev": 3
 }
