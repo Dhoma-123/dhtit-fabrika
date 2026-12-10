@@ -1,10 +1,10 @@
 [
   {
     "variant": "v1",
-    "query": "trucks highway",
-    "pixabay_id": 5698898,
-    "page": "https://pixabay.com/photos/truck-transport-vehicle-road-5698898/",
-    "author": "rauschenberger",
-    "text_zone_luminance": 26.9
+    "query": "highway traffic aerial",
+    "pixabay_id": 8585214,
+    "page": "https://pixabay.com/photos/tower-dubai-uae-road-night-8585214/",
+    "author": "BlueEarthPhotography",
+    "text_zone_luminance": 22.0
   }
 ]
