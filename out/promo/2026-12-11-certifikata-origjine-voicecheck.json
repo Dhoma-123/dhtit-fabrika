@@ -1,0 +1,63 @@
+{
+  "video": "/home/runner/work/dhtit-fabrika/dhtit-fabrika/out/promo/2026-12-11-certifikata-origjine-P3.mp4",
+  "word_match": 0.94,
+  "missing_words": [
+    "ta",
+    "ngatërroni",
+    "t"
+  ],
+  "forbidden_heard": [],
+  "numbers_script": [
+    "1"
+  ],
+  "numbers_heard": [
+    "1"
+  ],
+  "heard": [
+    {
+      "start": 0.0,
+      "end": 4.7,
+      "text": "Certifikata e originës, kush e lëshonë dhe kush mund të marë."
+    },
+    {
+      "start": 5.3,
+      "end": 7.7,
+      "text": "Vërteton që mali është me originë shqiptare."
+    },
+    {
+      "start": 8.1,
+      "end": 11.3,
+      "text": "E kërkon shpesh blersi, banka ose dogana jashtë."
+    },
+    {
+      "start": 12.0,
+      "end": 15.0,
+      "text": "Nuk e lëshonë dogana, por dhoma e trektis."
+    },
+    {
+      "start": 15.5,
+      "end": 18.4,
+      "text": "Në Tiran, dhoma e trektis dhe industris Tiran."
+    },
+    {
+      "start": 19.2,
+      "end": 22.4,
+      "text": "Certifikata u lëshohet bizneseve antare të dhomës."
+    },
+    {
+      "start": 24.6,
+      "end": 26.8,
+      "text": "Mos e nga troni me eur një."
+    },
+    {
+      "start": 26.8,
+      "end": 30.6,
+      "text": "Ajo është për tarifat preferenciale dhe e lëshonë dogana."
+    },
+    {
+      "start": 31.3,
+      "end": 36.5,
+      "text": "Kontaktoni dhomën e trektis dhe industris Tiran për të pajisur me certifikata originë."
+    }
+  ]
+}
