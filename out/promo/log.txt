@@ -216,3 +216,79 @@ rendered /home/runner/work/dhtit-fabrika/dhtit-fabrika/out/promo/2026-12-11-cert
     }
   ]
 }
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+voice tempo 1.0 segments [4.69, 6.64, 7.29, 6.36, 6.39, 7.03] total 38.41
+rendered /home/runner/work/dhtit-fabrika/dhtit-fabrika/out/promo/2026-12-11-certifikata-origjine-P3.mp4
+{
+  "video": "/home/runner/work/dhtit-fabrika/dhtit-fabrika/out/promo/2026-12-11-certifikata-origjine-P3.mp4",
+  "word_match": 0.85,
+  "missing_words": [
+    "mund",
+    "ta",
+    "marrë",
+    "së",
+    "ngatërroni",
+    "r",
+    "ajo",
+    "t"
+  ],
+  "forbidden_heard": [],
+  "numbers_script": [
+    "1"
+  ],
+  "numbers_heard": [
+    "1"
+  ],
+  "heard": [
+    {
+      "start": 0.3,
+      "end": 1.8,
+      "text": "Certifikata e originës"
+    },
+    {
+      "start": 1.8,
+      "end": 4.2,
+      "text": "Kush e lëshon dhe kush min të amar"
+    },
+    {
+      "start": 4.2,
+      "end": 7.3,
+      "text": "Vërteton që mali është me originë shqiptare"
+    },
+    {
+      "start": 7.3,
+      "end": 11.0,
+      "text": "E kërkon shpesh blersi, banka ose dogana jashtë"
+    },
+    {
+      "start": 11.6,
+      "end": 14.7,
+      "text": "Nuk e lëshon dogana, por dhoma e trektis"
+    },
+    {
+      "start": 14.7,
+      "end": 18.1,
+      "text": "Në Tiran, dhoma e trektis dhe industris Tiran"
+    },
+    {
+      "start": 18.1,
+      "end": 24.5,
+      "text": "Certifikata u lëshojt vetëm bizneseve që janë antare të dhomas e trektis dhe industris Tiran"
+    },
+    {
+      "start": 24.5,
+      "end": 27.9,
+      "text": "Mosë nga troni me euro një"
+    },
+    {
+      "start": 27.9,
+      "end": 30.9,
+      "text": "Alojsh për tarifat preferenciale dhe lëshon dogana"
+    },
+    {
+      "start": 30.9,
+      "end": 36.4,
+      "text": "Kontaktoni dhomën e trektis dhe industris Tiran për të pajisur me certifikat originë"
+    }
+  ]
+}
