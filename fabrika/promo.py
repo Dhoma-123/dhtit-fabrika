@@ -115,11 +115,14 @@ def shade_full(img):
     return Image.composite(dark, base, SHADE_TOP)
 
 
+TAG = "TRAJNIM"
+
+
 def header(lay, k, n, t_in_beat):
     """Logo, TRAJNIM tag, and n step bars (sky blue)."""
     lay.alpha_composite(with_shadow(LOGO), (70, 130))
     d = ImageDraw.Draw(lay)
-    f = F(30, 800); txt = "TRAJNIM"; tw = d.textlength(txt, font=f)
+    f = F(30, 800); txt = TAG; tw = d.textlength(txt, font=f)
     x1 = W - 70; x0 = x1 - tw - 52
     d.rounded_rectangle((x0, 146, x1, 204), radius=29, fill=SKY + (255,))
     d.text((x0 + 26, 158), txt, font=f, fill=NAVY)
@@ -228,13 +231,15 @@ def end_frame(m, job, cv, lt):
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
     lay.alpha_composite(BIGLOGO, ((W - BIGLOGO.width) // 2, 330))
     y = 330 + BIGLOGO.height + 150
-    d.text((90, y), "Trajnim", font=F(46, 700), fill=SKY); y += 80
+    d.text((90, y), job.get("label", "Trajnim"), font=F(46, 700), fill=SKY); y += 80
     for l in wrap(d, job["title"], F(80, 900), W - 180): d.text((90, y), l, font=F(80, 900), fill=WHITE); y += 98
     y += 40
-    fd = F(52, 800); dw = d.textlength(job["dates"], font=fd)
-    d.rounded_rectangle((90, y, 90 + dw + 70, y + 100), radius=50, fill=SKY)
-    d.text((125, y + 20), job["dates"], font=fd, fill=NAVY); y += 170
-    d.text((90, y), job["cta"], font=F(46, 600), fill=SOFT); y += 72
+    if job.get("dates"):
+        fd = F(52, 800); dw = d.textlength(job["dates"], font=fd)
+        d.rounded_rectangle((90, y, 90 + dw + 70, y + 100), radius=50, fill=SKY)
+        d.text((125, y + 20), job["dates"], font=fd, fill=NAVY); y += 170
+    for l in wrap(d, job.get("cta", ""), F(46, 600), W - 180): d.text((90, y), l, font=F(46, 600), fill=SOFT); y += 62
+    y += 10
     if job.get("contact"):
         d.text((90, y), job["contact"], font=F(60, 800), fill=WHITE); y += 80
     for l in wrap(d, job.get("cta_small", ""), F(40, 500), W - 180): d.text((90, y), l, font=F(40, 500), fill=SOFT); y += 54
@@ -335,6 +340,8 @@ def main(path):
     stem = Path(path).stem; cache = {}
     outdir = ROOT / "out/promo"; outdir.mkdir(parents=True, exist_ok=True)
     job["_stem"] = stem
+    global TAG
+    TAG = job.get("tag", "TRAJNIM")
     # photos first: if Pixabay fails, no voice quota has been spent
     allcvs = {}
     for m in job.get("models", ["P1"]):
