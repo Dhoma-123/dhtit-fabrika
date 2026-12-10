@@ -1,0 +1,34 @@
+{
+  "tag": "TË DHËNA",
+  "title": "Inflacioni në nëntor arrin 3,5%: transporti +9,6%, ushqimet +4,2%",
+  "subtitle": "Çfarë do të thotë për kostot e biznesit",
+  "source": "INSTAT · Indeksi i Çmimeve të Konsumit, nëntor 2026",
+  "source_short": "INSTAT, IÇK nëntor 2026",
+  "photo_queries": ["vegetable market"],
+  "slides": [
+    {
+      "heading": "Shifrat kryesore",
+      "rows": [
+        {"value": "3,5%", "label": "inflacioni vjetor në nëntor 2026, nga 3,4% në tetor"},
+        {"value": "2,1%", "label": "ishte inflacioni në nëntor 2025"}
+      ],
+      "note": "Brenda muajit nëntor, çmimet në total ranë lehtë, me 0,1%."
+    },
+    {
+      "heading": "Ku u rritën më shumë në një vit",
+      "rows": [
+        {"value": "+9,6%", "label": "transporti"},
+        {"value": "+4,2%", "label": "ushqimet dhe pijet joalkoolike"}
+      ],
+      "note": "Qiraja, uji, energjia dhe gazi: +3,6%. Ushqimet dhanë pjesën më të madhe të rritjes: 1,44 pikë nga 3,5."
+    },
+    {
+      "heading": "Çfarë do të thotë për biznesin",
+      "rows": [
+        {"value": "Kostot", "label": "e transportit, lëndës së parë ushqimore dhe qirasë rriten më shpejt se mesatarja"},
+        {"value": "1 janari", "label": "TVSH 6% për ushqimet bazë dhe 21% për mallrat e tjera"}
+      ],
+      "note": "Kontratat e indeksuara me inflacionin rregullohen sipas këtij treguesi zyrtar të INSTAT."
+    }
+  ]
+}

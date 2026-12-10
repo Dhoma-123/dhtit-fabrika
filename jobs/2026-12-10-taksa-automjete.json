@@ -1,0 +1,34 @@
+{
+  "tag": "LIGJ I RI",
+  "title": "Nga 1 janari: hiqet taksa në karburant, dyfishohet taksa vjetore e automjeteve",
+  "subtitle": "Miratuar nga Kuvendi më 27.11.2026",
+  "source": "Ligji nr. 128/2026 për taksat kombëtare · Kuvendi i Shqipërisë",
+  "source_short": "Ligji nr. 128/2026",
+  "photo_queries": ["trucks highway"],
+  "slides": [
+    {
+      "heading": "Karburanti",
+      "rows": [
+        {"value": "27 lekë", "label": "për litër: taksa e qarkullimit në naftë dhe benzinë hiqet", "down": true},
+        {"value": "0–3 vjeç", "label": "automjetet e reja, deri tani të përjashtuara, hyjnë në taksën vjetore"}
+      ],
+      "note": "Efekti në pompë varet edhe nga çmimet e tregut ndërkombëtar."
+    },
+    {
+      "heading": "Taksa vjetore e automjetit",
+      "rows": [
+        {"value": "25 lekë", "label": "për cm³ për naftën (nga 12,5); 26 lekë mbi 2000 cm³"},
+        {"value": "20 lekë", "label": "për cm³ për benzinën (nga 10); 21 lekë mbi 2000 cm³"}
+      ],
+      "note": "Cilindrata × koeficienti i vjetërsisë × taksa fikse. Naftë 2000 cm³, 15 vjeç: nga 11 000 në 22 000 lekë në vit."
+    },
+    {
+      "heading": "Edhe dy ndryshime",
+      "rows": [
+        {"value": "15 000", "label": "lekë në vit, taksë fikse për automjetet elektrike"},
+        {"value": "1 lekë/kg", "label": "për rimorkiot deri në 50 tonë; mbi 50 tonë, 60 000 lekë"}
+      ],
+      "note": "Automjetet luksoze: taksa shtesë vjetore nga 21 000 në 40 000 lekë. Taksa e paguar para 1 janarit vlen deri në fund të 365 ditëve."
+    }
+  ]
+}
