@@ -292,3 +292,90 @@ rendered /home/runner/work/dhtit-fabrika/dhtit-fabrika/out/promo/2026-12-11-cert
     }
   ]
 }
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+voice tempo 1.0 segments [4.69, 6.64, 7.29, 5.8, 6.39, 7.03] total 37.84
+rendered /home/runner/work/dhtit-fabrika/dhtit-fabrika/out/promo/2026-12-11-certifikata-origjine-P3.mp4
+{
+  "video": "/home/runner/work/dhtit-fabrika/dhtit-fabrika/out/promo/2026-12-11-certifikata-origjine-P3.mp4",
+  "word_match": 0.83,
+  "missing_words": [
+    "mund",
+    "ta",
+    "marrë",
+    "i",
+    "ngatërroni",
+    "u",
+    "r",
+    "ajo",
+    "t"
+  ],
+  "forbidden_heard": [],
+  "numbers_script": [
+    "1"
+  ],
+  "numbers_heard": [
+    "1"
+  ],
+  "heard": [
+    {
+      "start": 0.0,
+      "end": 1.8,
+      "text": "Certifikata e originës"
+    },
+    {
+      "start": 1.8,
+      "end": 4.2,
+      "text": "Kush e lëshon dhe kush min të amar"
+    },
+    {
+      "start": 4.2,
+      "end": 7.3,
+      "text": "Vërteton që mali është me originë shqiptare"
+    },
+    {
+      "start": 7.3,
+      "end": 11.6,
+      "text": "E kërkon shpesh blersi, banka ose dogana jashtë"
+    },
+    {
+      "start": 11.6,
+      "end": 14.7,
+      "text": "Nuk e lëshon dogana, por dhoma e trektis"
+    },
+    {
+      "start": 14.7,
+      "end": 18.1,
+      "text": "Në Tiran, dhoma e trektis dhe industris Tiran"
+    },
+    {
+      "start": 18.1,
+      "end": 20.5,
+      "text": "Mënyra më shpejt për të amar"
+    },
+    {
+      "start": 20.5,
+      "end": 23.7,
+      "text": "Të jeni antari dhoma së trektis dhe industris Tiran"
+    },
+    {
+      "start": 23.7,
+      "end": 26.9,
+      "text": "Mosë nga troni me eurë një"
+    },
+    {
+      "start": 26.9,
+      "end": 30.4,
+      "text": "Alojsh për tarifat preferenciale dhe lëshon dogana"
+    },
+    {
+      "start": 30.4,
+      "end": 33.7,
+      "text": "Kontaktoni dhoma e trektis dhe industris Tiran"
+    },
+    {
+      "start": 33.7,
+      "end": 35.8,
+      "text": "Për të pajisur me certifikat originë"
+    }
+  ]
+}
