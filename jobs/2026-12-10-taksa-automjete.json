@@ -4,7 +4,7 @@
   "subtitle": "Miratuar nga Kuvendi më 27.11.2026",
   "source": "Ligji nr. 128/2026 për taksat kombëtare · Kuvendi i Shqipërisë",
   "source_short": "Ligji nr. 128/2026",
-  "photo_queries": ["trucks highway"],
+  "photo_queries": ["highway traffic aerial"],
   "slides": [
     {
       "heading": "Karburanti",
@@ -28,7 +28,7 @@
         {"value": "15 000", "label": "lekë në vit, taksë fikse për automjetet elektrike"},
         {"value": "1 lekë/kg", "label": "për rimorkiot deri në 50 tonë; mbi 50 tonë, 60 000 lekë"}
       ],
-      "note": "Automjetet luksoze: taksa shtesë vjetore nga 21 000 në 40 000 lekë. Taksa e paguar para 1 janarit vlen deri në fund të 365 ditëve."
+      "note": "Automjetet luksoze: taksa shtesë vjetore nga 21 mijë në 40 mijë lekë. Taksa e paguar para 1 janarit vlen deri në fund të 365 ditëve."
     }
   ]
 }
