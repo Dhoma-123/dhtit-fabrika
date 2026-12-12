@@ -13,6 +13,7 @@ Social media of Dhoma e Tregtisë dhe Industrisë Tiranë (DHTIT), Instagram + F
 
 ## What gets posted
 - **Every item must have a visible link to business**: say which businesses it touches and how. Pure macro news without a business angle is not posted as such; find the angle or skip it.
+- **Practical first** (Mario, 2026-12-12, after the POS Reel got very many views): businesses and economists want practical, specific information that touches their daily activity and that the media often miss, more than general economic news. Prefer obligations, deadlines, exemptions, procedures and "what to do now" items (model: `jobs/reels/2026-12-08-pos.json`: deadline, who it applies to, who is exempt, what to do). When researching, look also in the less visible places: Tatimet and Dogana notices/instructions, VKM and ministerial instructions, implementing deadlines of laws already adopted. A general macro or news item comes after these.
 - Very important items, directly tied to the Chamber's mission (taxes, VAT, minimum wage, customs, deadlines, EU funds, rules that change how a business operates) → **Reel**. Everything else → **carousel**.
 - About 2 posts a day; more when there is more, none when nothing is important.
 - Posts are informative and neutral. No opinions on the government or politicians, no politicians' faces. The Chamber's positions stay in Chairman Jaka's own posts, not here.
