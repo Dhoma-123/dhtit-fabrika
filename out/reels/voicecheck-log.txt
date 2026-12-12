@@ -771,3 +771,74 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
     }
   ]
 }
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{
+  "video": "out/reels/2026-12-12-tvsh-hapat-A.mp4",
+  "word_match": 0.89,
+  "missing_words": [
+    "këtij",
+    "viti",
+    "31",
+    "15",
+    "selfcare",
+    "te",
+    "çdo",
+    "14"
+  ],
+  "forbidden_heard": [],
+  "numbers_script": [
+    "5",
+    "1",
+    "31",
+    "15",
+    "1",
+    "14",
+    "20"
+  ],
+  "numbers_heard": [
+    "5",
+    "1",
+    "30",
+    "5",
+    "1",
+    "4",
+    "20"
+  ],
+  "heard": [
+    {
+      "start": 0.0,
+      "end": 8.6,
+      "text": "Nëse Giroja Aktiviti kaloj 5 milion lek, tatimet ju registrojnë vet në të vëshën nga një janari, nuk keni nevoj të aplikoni."
+    },
+    {
+      "start": 9.6,
+      "end": 15.5,
+      "text": "Numëroni malrat për ishitje më 30 njëdjetor dhe dorzoni inventarin dheri më 5 mbëdjet shkurt."
+    },
+    {
+      "start": 16.2,
+      "end": 17.5,
+      "text": "Ruani faturat e blerjeve."
+    },
+    {
+      "start": 18.4,
+      "end": 22.3,
+      "text": "Kush paturon nga self-care, duhet të kaloj të një program i certifikuar."
+    },
+    {
+      "start": 22.8,
+      "end": 26.0,
+      "text": "Kush ka program, t'i kërkoj fornitorit për ditësimin që tani."
+    },
+    {
+      "start": 26.0,
+      "end": 34.5,
+      "text": "Deklarata dhe pagesa e të vëshës bëhen qdo muaj dheri më 4 mbëdjet, edhe kontributet kalojnë mujore dheri më njëzet."
+    },
+    {
+      "start": 35.5,
+      "end": 39.1,
+      "text": "Ndiqni i dhomën e trektis për qdo ndryshim që prekë biznesin tuaj."
+    }
+  ]
+}
