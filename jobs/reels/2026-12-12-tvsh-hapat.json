@@ -1,0 +1,33 @@
+{
+  "styles": ["A"],
+  "music": "uplifting-1.mp3",
+  "source_short": "Administrata Tatimore, Pyetje dhe përgjigje, 06.12.2026 · VKM nr. 822/2026",
+  "closing_say": "Ndiqni Dhomën e Tregtisë për çdo ndryshim që prek biznesin tuaj.",
+  "beats": [
+    {
+      "photo": 2583442,
+      "tag": "TVSH · 1 janar 2027",
+      "big": "Hyni në TVSH? Regjistrimi bëhet automatikisht",
+      "small": "Për xhiro 2026 mbi 5 milionë lekë",
+      "say": "Nëse xhiroja e këtij viti kaloi pesë milionë lekë, Tatimet ju regjistrojnë vetë në tëvëshë nga një janari. Nuk keni nevojë të aplikoni."
+    },
+    {
+      "photo": 15287,
+      "big": "Inventari i mallrave më 31 dhjetor",
+      "small": "Dorëzohet në e-Filing deri më 15 shkurt 2027",
+      "say": "Numëroni mallrat për rishitje më tridhjetë e një dhjetor dhe dorëzoni inventarin deri më pesëmbëdhjetë shkurt. Ruani faturat e blerjeve."
+    },
+    {
+      "photo": 4222025,
+      "big": "Programi i faturimit gati para 1 janarit",
+      "small": "Nga SelfCare te një program i certifikuar",
+      "say": "Kush faturon nga SelfCare duhet të kalojë te një program i certifikuar. Kush ka program, t'i kërkojë furnitorit përditësimin që tani."
+    },
+    {
+      "photo": 660669,
+      "big": "Çdo muaj: TVSH deri më 14, kontributet deri më 20",
+      "small": "Deklarata dorëzohet edhe pa aktivitet",
+      "say": "Deklarata dhe pagesa e tëvëshës bëhen çdo muaj, deri më katërmbëdhjetë. Edhe kontributet kalojnë mujore, deri më njëzet."
+    }
+  ]
+}
