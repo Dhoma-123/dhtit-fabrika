@@ -1,6 +1,6 @@
 # DHTIT fabrika: rules for the daily posts
 
-Social media of Dhoma e Tregtisë dhe Industrisë Tiranë (DHTIT), Instagram + Facebook, run as a "semi-media" for business: newly published laws, decisions, deadlines and economic data, in Albania, the region and the EU. Owner: Mario Bineri (Head of Communications). All rules below were decided by Mario on 2026-12-04.
+Social media of Dhoma e Tregtisë dhe Industrisë Tiranë (DHTIT), Instagram + Facebook + LinkedIn (LinkedIn added by Mario on 2026-12-14), run as a "semi-media" for business: newly published laws, decisions, deadlines and economic data, in Albania, the region and the EU. Owner: Mario Bineri (Head of Communications). All rules below were decided by Mario on 2026-12-04.
 
 ## The one rule above all
 **Nothing is published without Mario's explicit approval.** Every post and Reel is sent to him as a draft; only an approved draft goes to Buffer.
@@ -73,9 +73,9 @@ PIXABAY_KEY (set), GEMINI_API_KEY, BUFFER_API_KEY (the Chamber's own Buffer acco
    - Each Reel render spends Gemini voice quota (shared limits): render once, fix the script before pushing, never re-push a reel job just to retry visuals. At most 2 Reels a day.
    - Check every Reel before showing it: frames (start, each beat, ending), duration (< 40 s), voice check (all numbers heard as in the script, `forbidden_heard` empty). Fix and re-render only if something is wrong.
 6. Send Mario the drafts in Albanian: the files (SendUserFile), the caption, the official source, and the proposed slot (11:00 / 17:00). Ask for "po", "jo" or changes.
-7. On "po": write `publish/<name>.json` with `"when": "<date>T11:00"` (or 17:00; if the slot has passed, the next free slot, or `"now"` if Mario says so), push, check `published/log.txt` for OK on instagram and facebook. On "jo": write `rejected/<name>.txt` with his reason. On changes: edit, re-render (carousels freely; reels only if the change needs it), show again.
+7. On "po": write `publish/<name>.json` with `"when": "<date>T11:00"` (or 17:00; if the slot has passed, the next free slot, or `"now"` if Mario says so), push, check `published/log.txt` for OK on instagram, facebook and linkedin. On "jo": write `rejected/<name>.txt` with his reason. On changes: edit, re-render (carousels freely; reels only if the change needs it), show again.
 
 ### Job formats
 Carousel `jobs/<name>.json`: tag, title, subtitle, source, source_short, photo_queries [one], photo_ids? [pixabay id to pin the photo], cover_style? ("duotone" for FINANCIM BE), title_highlight?, slides [{heading, rows [{value, label, down?}], note}].
 Reel `jobs/reels/<name>.json`: styles ["A"], music, source_short, closing_say, beats [{photo (Pixabay id), tag?, big, small, say}].
-Publish `publish/<name>.json`: video or images (repo paths), caption, targets ["instagram","facebook"], when.
+Publish `publish/<name>.json`: video or images (repo paths), caption, targets ["instagram","facebook","linkedin"], when, facebook_link? (official source link, added on Facebook and LinkedIn).

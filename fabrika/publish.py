@@ -70,7 +70,7 @@ def main(path):
         due = datetime.fromisoformat(job["when"]).replace(tzinfo=TZ).astimezone(timezone.utc)
         when = {"mode": "customScheduled", "dueAt": due.strftime("%Y-%m-%dT%H:%M:%S.000Z")}
     failed = False
-    for svc in job.get("targets", ["instagram", "facebook"]):
+    for svc in job.get("targets", ["instagram", "facebook", "linkedin"]):
         if done.get(svc, {}).get("buffer_id"):
             print(svc, "already published, skipping")
             continue
