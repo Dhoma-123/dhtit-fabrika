@@ -17,6 +17,7 @@ SOFT = (210, 222, 238)
 MUTED = (150, 168, 192)
 WHITE = (255, 255, 255)
 GREEN = (120, 210, 160)
+GOLD = (244, 200, 66)
 FONT = str(ROOT / "assets/fonts/Montserrat.ttf")
 CLOSING = "Ndiqni DHTIT për çdo ndryshim që prek biznesin tuaj"
 _fc = {}
@@ -106,7 +107,20 @@ def gradient_mask(y0, y1, a0, a1):
 
 
 # ---------------- slides ----------------
-def cover(photo, job):
+def stars(d, cx, cy, r, sr, fill):
+    import math
+    for k in range(12):
+        a = math.pi / 2 - k * math.pi / 6
+        x, y = cx + r * math.cos(a), cy - r * math.sin(a)
+        pts = []
+        for j in range(10):
+            b = math.pi / 2 + j * math.pi / 5
+            rr = sr if j % 2 == 0 else sr * 0.42
+            pts.append((x + rr * math.cos(b), y - rr * math.sin(b)))
+        d.polygon(pts, fill=fill)
+
+
+def cover(photo, job, style=None):
     base = cover_crop(photo).convert("RGBA")
     dark = Image.new("RGBA", (W, H), (6, 14, 28, 255))
     # bottom gradient: transparent around the middle, ~88% dark at the bottom
@@ -133,10 +147,42 @@ def cover(photo, job):
     tag = job["tag"].upper()
     tw = d.textlength(tag, font=F(30, 700))
     y_tag = y - 86
-    d.rounded_rectangle([72, y_tag, 72 + tw + 44, y_tag + 56], radius=8, fill=BLUE)
-    d.text((94, y_tag + 10), tag, font=F(30, 700), fill=WHITE)
+    y_title = y
+    if style == "gold_tag":
+        # gold pill with a small ring of stars before the label
+        d.rounded_rectangle([72, y_tag, 72 + tw + 44 + 58, y_tag + 56], radius=8, fill=GOLD)
+        stars(d, 72 + 36, y_tag + 28, 16, 4.5, NAVY)
+        d.text((72 + 66, y_tag + 10), tag, font=F(30, 800), fill=NAVY)
+    elif style == "side_bar":
+        d.rounded_rectangle([72, y_tag, 72 + tw + 44, y_tag + 56], radius=8, fill=BLUE)
+        d.text((94, y_tag + 10), tag, font=F(30, 700), fill=WHITE)
+        d.rectangle([0, y_tag - 10, 14, H - 130], fill=GOLD)
+    elif style == "corner_badge":
+        d.rounded_rectangle([72, y_tag, 72 + tw + 44, y_tag + 56], radius=8, fill=BLUE)
+        d.text((94, y_tag + 10), tag, font=F(30, 700), fill=WHITE)
+        cx, cy = W - 150, 150
+        d.ellipse([cx - 92, cy - 92, cx + 92, cy + 92], fill=(14, 32, 60, 215), outline=GOLD, width=4)
+        stars(d, cx, cy - 10, 44, 8, GOLD)
+        for i, t in enumerate(["FINANCIM", "BE"]):
+            f = F(22, 800)
+            d.text((cx - d.textlength(t, font=f) / 2, cy + 50 + i * 0 - (10 if i == 0 else -16)), t, font=f, fill=WHITE)
+    elif style == "kicker":
+        k = "FINANCIM  BE   ·   GRANTE  &  KREDI"
+        d.text((72, y_tag + 8), k, font=F(30, 800), fill=GOLD)
+        d.line([72, y_tag + 52, 72 + d.textlength(k, font=F(30, 800)), y_tag + 52], fill=GOLD, width=3)
+    else:
+        d.rounded_rectangle([72, y_tag, 72 + tw + 44, y_tag + 56], radius=8, fill=BLUE)
+        d.text((94, y_tag + 10), tag, font=F(30, 700), fill=WHITE)
+    hl = job.get("title_highlight") if style in ("kicker", "gold_tag") else None
     for ln in lines:
-        d.text((72, y), ln, font=F(66, 700), fill=WHITE)
+        x = 72
+        if hl and hl in ln:
+            a, b = ln.split(hl, 1)
+            for part, col in ((a, WHITE), (hl, GOLD), (b, WHITE)):
+                d.text((x, y), part, font=F(66, 700), fill=col)
+                x += d.textlength(part, font=F(66, 700))
+        else:
+            d.text((x, y), ln, font=F(66, 700), fill=WHITE)
         y += 80
     if sub:
         d.text((72, y + 14), sub, font=F(36, 500), fill=SOFT)
@@ -201,8 +247,10 @@ def main(path):
         outdir.mkdir(parents=True, exist_ok=True)
         photo, hit = pixabay(q, used)
         used.add(str(hit["id"]))
-        img, lum = cover(photo, job)
+        img, lum = cover(photo, job, job.get("cover_style"))
         img.save(outdir / "01.jpg", quality=92)
+        for st in job.get("cover_options", []):
+            cover(photo, job, st)[0].save(outdir / f"cover-{st}.jpg", quality=92)
         for k, s in enumerate(job.get("slides", []), 2):
             explainer(s, k, total, job["source"]).save(outdir / f"{k:02d}.jpg", quality=92)
         closing(job["source_short"]).save(outdir / f"{total:02d}.jpg", quality=92)

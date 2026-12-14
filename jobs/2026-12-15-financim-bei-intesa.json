@@ -1,6 +1,6 @@
 {
   "tag": "FINANCIM BE",
-  "title": "Kredi + grant BE deri në 10% për inovacion dhe investime të gjelbra",
+  "title": "Grant BE deri në 10% + kredi për inovacion dhe investime të gjelbra",
   "subtitle": "Për SME dhe kompani të mesme · aplikohet në bankë",
   "source": "BEI, 12.05.2026 · Delegacioni i BE-së në Shqipëri, 26.11.2026",
   "source_short": "BEI · Delegacioni i BE-së",
@@ -13,7 +13,7 @@
       "rows": [
         {
           "value": "20 mln €",
-          "label": "linjë krediti e BEI-së për biznese shqiptare, përmes një banke partnere në Shqipëri"
+          "label": "linjë krediti e BEI-së për biznese shqiptare, përmes Intesa Sanpaolo Bank Albania"
         },
         {
           "value": "deri 10%",
@@ -45,7 +45,7 @@
       "rows": [
         {
           "value": "Në bankë",
-          "label": "kredia dhe granti jepen përmes bankës partnere të BEI-së"
+          "label": "kredia dhe granti jepen përmes Intesa Sanpaolo Bank Albania"
         },
         {
           "value": "Pyesni",
@@ -54,5 +54,12 @@
       ],
       "note": "Më shumë të dhëna te njoftimi zyrtar i Delegacionit të BE-së: linku në përshkrim."
     }
+  ],
+  "title_highlight": "Grant BE deri në 10%",
+  "cover_options": [
+    "gold_tag",
+    "side_bar",
+    "corner_badge",
+    "kicker"
   ]
 }
