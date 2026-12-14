@@ -65,9 +65,16 @@ def shadowed(base, layer, radius=8, strength=150):
 
 
 # ---------------- photos ----------------
-def pixabay(query, used):
+def pixabay(query, used, photo_id=None):
     import requests
     key = os.environ.get("PIXABAY_KEY") or os.environ["PIXABAY_API_KEY"]
+    if photo_id:
+        hits = requests.get("https://pixabay.com/api/", params=dict(key=key, id=photo_id), timeout=30).json().get("hits", [])
+        if hits:
+            h = hits[0]
+            img = requests.get(h["largeImageURL"], timeout=60)
+            img.raise_for_status()
+            return Image.open(io.BytesIO(img.content)).convert("RGB"), h
     params = dict(key=key, q=query, image_type="photo", orientation="vertical", safesearch="true",
                   per_page=40, min_width=1080, min_height=1350, order="popular")
     hits = requests.get("https://pixabay.com/api/", params=params, timeout=30).json().get("hits", [])
@@ -254,22 +261,33 @@ def cover(photo, job, style=None):
     return base.convert("RGB"), lum
 
 
-def navy_slide(page, total):
-    img = Image.new("RGBA", (W, H), NAVY + (255,))
+def themed_bg(photo):
+    """FINANCIM BE theme: the cover's navy/gold duotone photo, blurred and darkened, as slide background."""
+    bg = duotone(cover_crop(photo)).filter(ImageFilter.GaussianBlur(10))
+    return Image.alpha_composite(bg, Image.new("RGBA", (W, H), (8, 20, 42, 200)))
+
+
+def navy_slide(page, total, bg=None, label=None):
+    img = bg.copy() if bg is not None else Image.new("RGBA", (W, H), NAVY + (255,))
     img.alpha_composite(white_logo(420), (72, 64))
     d = ImageDraw.Draw(img)
     s = f"{page}/{total}"
-    d.text((W - 72 - d.textlength(s, font=F(28, 600)), 76), s, font=F(28, 600), fill=MUTED)
+    if label:
+        s = f"{label}  ·  {s}"
+        d.text((W - 72 - d.textlength(s, font=F(28, 700)), 76), s, font=F(28, 700), fill=GOLD)
+    else:
+        d.text((W - 72 - d.textlength(s, font=F(28, 600)), 76), s, font=F(28, 600), fill=MUTED)
     return img, d
 
 
-def explainer(slide, page, total, source):
-    img, d = navy_slide(page, total)
+def explainer(slide, page, total, source, bg=None, label=None):
+    img, d = navy_slide(page, total, bg, label)
+    gold = bg is not None
     y = 250
-    d.text((72, y), slide["heading"].upper(), font=F(34, 700), fill=LIGHT)
+    d.text((72, y), slide["heading"].upper(), font=F(34, 700), fill=GOLD if gold else LIGHT)
     y += 90
     for row in slide["rows"]:
-        color = GREEN if row.get("down") else WHITE
+        color = GREEN if row.get("down") else (GOLD if gold else WHITE)
         d.text((66, y), row["value"], font=F(130, 800), fill=color)
         y += 160
         for ln in wrap(d, row["label"], F(46, 600), W - 144):
@@ -277,7 +295,7 @@ def explainer(slide, page, total, source):
             y += 58
         y += 50
     if slide.get("note"):
-        d.line([72, y, 300, y], fill=BLUE, width=4)
+        d.line([72, y, 300, y], fill=GOLD if gold else BLUE, width=4)
         y += 30
         for ln in wrap(d, slide["note"], F(36, 500), W - 144):
             d.text((72, y), ln, font=F(36, 500), fill=SOFT)
@@ -286,12 +304,14 @@ def explainer(slide, page, total, source):
     return img.convert("RGB")
 
 
-def closing(source):
-    img = Image.new("RGBA", (W, H), NAVY + (255,))
+def closing(source, bg=None):
+    img = bg.copy() if bg is not None else Image.new("RGBA", (W, H), NAVY + (255,))
     logo = white_logo(900)
     img.alpha_composite(logo, ((W - logo.width) // 2, 470))
     d = ImageDraw.Draw(img)
     y = 470 + logo.height + 110
+    if bg is not None:
+        d.line([W / 2 - 90, y - 55, W / 2 + 90, y - 55], fill=GOLD, width=4)
     for ln in wrap(d, CLOSING, F(54, 700), 880):
         d.text(((W - d.textlength(ln, font=F(54, 700))) / 2, y), ln, font=F(54, 700), fill=WHITE)
         y += 72
@@ -308,15 +328,18 @@ def main(path):
     for i, q in enumerate(job["photo_queries"], 1):
         outdir = ROOT / "out" / name / f"v{i}"
         outdir.mkdir(parents=True, exist_ok=True)
-        photo, hit = pixabay(q, used)
+        ids = job.get("photo_ids", [])
+        photo, hit = pixabay(q, used, ids[i - 1] if i <= len(ids) else None)
         used.add(str(hit["id"]))
         img, lum = cover(photo, job, job.get("cover_style"))
         img.save(outdir / "01.jpg", quality=92)
         for st in job.get("cover_options", []):
             cover(photo, job, st)[0].save(outdir / f"cover-{st}.jpg", quality=92)
+        bg = themed_bg(photo) if job.get("cover_style") == "duotone" else None
+        label = job["tag"].upper() if bg is not None else None
         for k, s in enumerate(job.get("slides", []), 2):
-            explainer(s, k, total, job["source"]).save(outdir / f"{k:02d}.jpg", quality=92)
-        closing(job["source_short"]).save(outdir / f"{total:02d}.jpg", quality=92)
+            explainer(s, k, total, job["source"], bg, label).save(outdir / f"{k:02d}.jpg", quality=92)
+        closing(job["source_short"], bg).save(outdir / f"{total:02d}.jpg", quality=92)
         report.append(dict(variant=f"v{i}", query=q, pixabay_id=hit["id"], page=hit.get("pageURL"),
                            author=hit.get("user"), text_zone_luminance=round(lum, 1)))
     (ROOT / "out" / name / "photos.json").write_text(json.dumps(report, indent=2, ensure_ascii=False))

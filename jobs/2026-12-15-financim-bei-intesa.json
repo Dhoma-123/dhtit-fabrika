@@ -3,9 +3,9 @@
   "title": "Grant BE deri në 10% + kredi për inovacion dhe investime të gjelbra",
   "subtitle": "Për SME dhe kompani të mesme · aplikohet në bankë",
   "source": "BEI, 12.05.2026 · Delegacioni i BE-së në Shqipëri, 26.11.2026",
-  "source_short": "BEI · Delegacioni i BE-së",
+  "source_short": "BEI · Delegacioni i BE-së në Shqipëri",
   "photo_queries": [
-    "solar panels farm field"
+    "wheat ear blue sky"
   ],
   "slides": [
     {
@@ -56,12 +56,8 @@
     }
   ],
   "title_highlight": "Grant BE deri në 10%",
-  "cover_options": [
-    "big_number",
-    "gold_frame",
-    "duotone",
-    "stamp"
-  ],
-  "hero": "10%",
-  "hero_label": "GRANT BE"
+  "cover_style": "duotone",
+  "photo_ids": [
+    10370072
+  ]
 }

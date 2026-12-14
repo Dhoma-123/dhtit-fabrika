@@ -26,6 +26,13 @@ Social media of Dhoma e Tregtisë dhe Industrisë Tiranë (DHTIT), Instagram + F
 Last. Logo + "Ndiqni DHTIT për çdo ndryshim që prek biznesin tuaj" + source.
 Renderer: `fabrika/carousel.py`, job in `jobs/<name>.json`.
 
+## "FINANCIM BE" (Mario, 2026-12-14)
+Rubric on EU funding for businesses (grants, credit lines with EU grant/guarantee, calls).
+- Only opportunities that are open now and confirmed by an official source (EU Delegation/EEAS, Commission, EIB, EBRD, WBIF, Albanian agency such as AIDA, or the implementing bank's own page). No media-only items. No figure or condition the official source does not state; when terms (interest, maturity, deadline) are only given by the bank, say "pyesni bankën", never invent them.
+- The bank's name may be stated; never its phone, email or other contacts (must not look like marketing). Put the official source link in the caption ("Më shumë të dhëna... te linku më poshtë") and as facebook_link.
+- Design (chosen option G): `"tag": "FINANCIM BE"`, `"cover_style": "duotone"` (navy/gold duotone cover photo, gold tag, `title_highlight` in gold), the other slides get the same photo blurred and darkened as background, gold headings/values and "FINANCIM BE · n/N" top right. Pin the approved photo with `"photo_ids": [<pixabay id>]`.
+- Slides: 2 Çfarë ofrohet (amount, grant %) · 3 Kush dhe për çfarë · 4 Si të aplikoni (where, what to ask, deadline or "nuk ka afat të shpallur") · closing. Title starts with the money: "Grant BE deri në 10% + kredi për ...".
+
 ## Reel (style A, approved)
 - 9:16, 25–40 s. Every beat has its own photo with slow zoom, big text over the bottom shadow; logo + progress bar on top; closing card as in the carousel.
 - Voice: **Gemini "Despina"**, normal pace (not Riko, not hyped). Quiet, serious background music, very low.
@@ -69,6 +76,6 @@ PIXABAY_KEY (set), GEMINI_API_KEY, BUFFER_API_KEY (the Chamber's own Buffer acco
 7. On "po": write `publish/<name>.json` with `"when": "<date>T11:00"` (or 17:00; if the slot has passed, the next free slot, or `"now"` if Mario says so), push, check `published/log.txt` for OK on instagram and facebook. On "jo": write `rejected/<name>.txt` with his reason. On changes: edit, re-render (carousels freely; reels only if the change needs it), show again.
 
 ### Job formats
-Carousel `jobs/<name>.json`: tag, title, subtitle, source, source_short, photo_queries [one], slides [{heading, rows [{value, label, down?}], note}].
+Carousel `jobs/<name>.json`: tag, title, subtitle, source, source_short, photo_queries [one], photo_ids? [pixabay id to pin the photo], cover_style? ("duotone" for FINANCIM BE), title_highlight?, slides [{heading, rows [{value, label, down?}], note}].
 Reel `jobs/reels/<name>.json`: styles ["A"], music, source_short, closing_say, beats [{photo (Pixabay id), tag?, big, small, say}].
 Publish `publish/<name>.json`: video or images (repo paths), caption, targets ["instagram","facebook"], when.
