@@ -1,0 +1,54 @@
+{
+  "tag": "BE",
+  "title": "Kapitujt 7 dhe 13 me BE-në: çfarë do të thotë për biznesin",
+  "subtitle": "Pronësia intelektuale dhe peshkimi · konferenca ndërqeveritare, 15 dhjetor",
+  "source": "Komisioni Evropian, Raporti për Shqipërinë 2026, SWD(2026) 690 · Këshilli i BE-së",
+  "source_short": "KE, Raporti për Shqipërinë 2026",
+  "photo_queries": [
+    "fishing boats harbor"
+  ],
+  "slides": [
+    {
+      "heading": "Si funksionon mbyllja e një kapitulli",
+      "rows": [
+        {
+          "value": "Ligjet më parë",
+          "label": "mbyllja konfirmon që ligjet janë përafruar me BE-në; nuk sjell vetë ligj të ri"
+        },
+        {
+          "value": "E përkohshme",
+          "label": "asgjë nuk është përfundimtare pa u mbyllur të 33 kapitujt; zbatimi ndiqet deri në anëtarësim"
+        }
+      ],
+      "note": "Me këta dy, Shqipëria arrin 6 kapituj të mbyllur përkohësisht nga 33."
+    },
+    {
+      "heading": "Kapitulli 7: Pronësia intelektuale",
+      "rows": [
+        {
+          "value": "Ligje të reja",
+          "label": "për të drejtën e autorit, dizajnet industriale dhe treguesit gjeografikë për produktet artizanale e industriale"
+        },
+        {
+          "value": "1 705",
+          "label": "marka tregtare të regjistruara në 2025, nga 1 020 në 2024"
+        }
+      ],
+      "note": "Prek prodhuesit me markë, artizanët, tregtarët dhe lokalet që përdorin muzikë. Regjistroni markën dhe dizajnin në Drejtorinë e Përgjithshme të Pronësisë Industriale."
+    },
+    {
+      "heading": "Kapitulli 13: Peshkimi",
+      "rows": [
+        {
+          "value": "24 orë",
+          "label": "sistem monitorimi i anijeve të peshkimit kundër peshkimit të paligjshëm, me inspektim elektronik"
+        },
+        {
+          "value": "Ligje të reja",
+          "label": "për tregun e peshkut, akuakulturën dhe mbledhjen e të dhënave"
+        }
+      ],
+      "note": "Prek peshkatarët, akuakulturën, përpunuesit dhe eksportuesit e peshkut. Mbështetja për sektorin do të duhet të ndjekë rregullat e BE-së për ndihmën shtetërore."
+    }
+  ]
+}
