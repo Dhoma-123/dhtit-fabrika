@@ -1,0 +1,58 @@
+{
+  "tag": "FINANCIM BE",
+  "title": "Kredi + grant BE deri në 10% për inovacion dhe investime të gjelbra",
+  "subtitle": "Për SME dhe kompani të mesme · aplikohet në bankë",
+  "source": "BEI, 12.05.2026 · Delegacioni i BE-së në Shqipëri, 26.11.2026",
+  "source_short": "BEI · Delegacioni i BE-së",
+  "photo_queries": [
+    "solar panels farm field"
+  ],
+  "slides": [
+    {
+      "heading": "Çfarë ofrohet",
+      "rows": [
+        {
+          "value": "20 mln €",
+          "label": "linjë krediti e BEI-së për biznese shqiptare, përmes Intesa Sanpaolo Bank Albania"
+        },
+        {
+          "value": "deri 10%",
+          "label": "e kostos së projektit mbulohet me grant nga BE-ja (fondi i grantit: 2 milionë €)"
+        }
+      ],
+      "note": "Granti shkon së bashku me kredinë: nuk aplikohet veçmas."
+    },
+    {
+      "heading": "Kush dhe për çfarë",
+      "rows": [
+        {
+          "value": "SME",
+          "label": "dhe kompani me kapitalizim të mesëm (mid-caps), në çdo sektor"
+        },
+        {
+          "value": "Inovacion",
+          "label": "digjitalizim, inteligjencë artificiale, robotikë, bioteknologji"
+        },
+        {
+          "value": "E gjelbër",
+          "label": "bujqësi e gjelbër, ekoturizëm, mbrojtje e biodiversitetit"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "heading": "Si të aplikoni",
+      "rows": [
+        {
+          "value": "Në bankë",
+          "label": "në degët e Intesa Sanpaolo Bank Albania: tel. +355 4 2276000, info@intesasanpaolobank.al"
+        },
+        {
+          "value": "Pyesni",
+          "label": "për interesin, afatin e kredisë dhe nëse projekti juaj kualifikohet për grantin"
+        }
+      ],
+      "note": "Burimet zyrtare nuk shpallin afat aplikimi: pyesni bankën."
+    }
+  ]
+}
