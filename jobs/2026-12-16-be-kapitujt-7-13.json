@@ -1,8 +1,8 @@
 {
   "tag": "BE",
   "title": "Kapitujt 7 dhe 13 me BE-në: çfarë do të thotë për biznesin",
-  "subtitle": "Pronësia intelektuale dhe peshkimi · konferenca ndërqeveritare, 15 dhjetor",
-  "source": "Komisioni Evropian, Raporti për Shqipërinë 2026, SWD(2026) 690 · Këshilli i BE-së",
+  "subtitle": "Pronësia intelektuale dhe peshkimi",
+  "source": "Komisioni Evropian, Raporti për Shqipërinë 2026 · Këshilli i BE-së",
   "source_short": "KE, Raporti për Shqipërinë 2026",
   "photo_queries": [
     "fishing boats harbor"
@@ -34,7 +34,7 @@
           "label": "marka tregtare të regjistruara në 2025, nga 1 020 në 2024"
         }
       ],
-      "note": "Prek prodhuesit me markë, artizanët, tregtarët dhe lokalet që përdorin muzikë. Regjistroni markën dhe dizajnin në Drejtorinë e Përgjithshme të Pronësisë Industriale."
+      "note": "Prek markat, artizanët, tregtarët dhe lokalet me muzikë. Regjistroni markën te Pronësia Industriale."
     },
     {
       "heading": "Kapitulli 13: Peshkimi",
@@ -48,7 +48,7 @@
           "label": "për tregun e peshkut, akuakulturën dhe mbledhjen e të dhënave"
         }
       ],
-      "note": "Prek peshkatarët, akuakulturën, përpunuesit dhe eksportuesit e peshkut. Mbështetja për sektorin do të duhet të ndjekë rregullat e BE-së për ndihmën shtetërore."
+      "note": "Prek peshkatarët, akuakulturën, përpunuesit dhe eksportuesit e peshkut."
     }
   ]
 }
