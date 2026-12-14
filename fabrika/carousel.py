@@ -120,8 +120,31 @@ def stars(d, cx, cy, r, sr, fill):
         d.polygon(pts, fill=fill)
 
 
+def duotone(img, dark=(10, 24, 48), light=(244, 214, 130)):
+    from PIL import ImageOps
+    g = ImageOps.autocontrast(img.convert("L"), cutoff=1)
+    return ImageOps.colorize(g, dark, light).convert("RGBA")
+
+
+def circle_text(size, text, font, fill, r):
+    """Text written around a circle (stamp), returned as RGBA image."""
+    import math
+    img = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    c = size / 2
+    n = len(text)
+    for i, ch in enumerate(text):
+        a = -math.pi / 2 + 2 * math.pi * i / n
+        g = Image.new("RGBA", (60, 60), (0, 0, 0, 0))
+        ImageDraw.Draw(g).text((30, 30), ch, font=font, fill=fill, anchor="mm")
+        g = g.rotate(-math.degrees(a) - 90, resample=Image.BICUBIC)
+        img.alpha_composite(g, (int(c + r * math.cos(a) - 30), int(c + r * math.sin(a) - 30)))
+    return img
+
+
 def cover(photo, job, style=None):
     base = cover_crop(photo).convert("RGBA")
+    if style == "duotone":
+        base = duotone(base)
     dark = Image.new("RGBA", (W, H), (6, 14, 28, 255))
     # bottom gradient: transparent around the middle, ~88% dark at the bottom
     base = Image.composite(dark, base, gradient_mask(int(H * 0.30), int(H * 0.78), 0, 230))
@@ -166,6 +189,46 @@ def cover(photo, job, style=None):
         for i, t in enumerate(["FINANCIM", "BE"]):
             f = F(22, 800)
             d.text((cx - d.textlength(t, font=f) / 2, cy + 50 + i * 0 - (10 if i == 0 else -16)), t, font=f, fill=WHITE)
+    elif style == "big_number":
+        hero, hl_ = job.get("hero", "10%"), job.get("hero_label", "GRANT BE")
+        f = F(300, 800)
+        hw = d.textlength(hero, font=f)
+        yh = y_tag - 330
+        d.text((60, yh), hero, font=f, fill=GOLD)
+        d.text((66 + hw + 20, yh + 236), hl_, font=F(40, 800), fill=WHITE)
+        d.rounded_rectangle([72, y_tag, 72 + tw + 44, y_tag + 56], radius=8, fill=BLUE)
+        d.text((94, y_tag + 10), tag, font=F(30, 700), fill=WHITE)
+    elif style == "gold_frame":
+        m = 30
+        f = F(28, 800)
+        t = "  " + tag + "  "
+        tl = d.textlength(t, font=f)
+        cx = W / 2
+        d.line([m, m + 0, cx - tl / 2 - 10, m], fill=GOLD, width=3)
+        d.line([cx + tl / 2 + 10, m, W - m, m], fill=GOLD, width=3)
+        d.line([W - m, m, W - m, H - m], fill=GOLD, width=3)
+        d.line([m, H - m, W - m, H - m], fill=GOLD, width=3)
+        d.line([m, m, m, H - m], fill=GOLD, width=3)
+        d.text((cx - tl / 2, m - 17), t, font=f, fill=GOLD)
+        d.rounded_rectangle([72, y_tag, 72 + tw + 44, y_tag + 56], radius=8, fill=GOLD)
+        d.text((94, y_tag + 10), tag, font=F(30, 800), fill=NAVY)
+    elif style == "duotone":
+        d.rounded_rectangle([72, y_tag, 72 + tw + 44, y_tag + 56], radius=8, fill=GOLD)
+        d.text((94, y_tag + 10), tag, font=F(30, 800), fill=NAVY)
+    elif style == "stamp":
+        d.rounded_rectangle([72, y_tag, 72 + tw + 44, y_tag + 56], radius=8, fill=BLUE)
+        d.text((94, y_tag + 10), tag, font=F(30, 700), fill=WHITE)
+        size = 300
+        st = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+        sd = ImageDraw.Draw(st)
+        sd.ellipse([8, 8, size - 8, size - 8], outline=GOLD, width=5)
+        sd.ellipse([42, 42, size - 42, size - 42], outline=GOLD, width=2)
+        st.alpha_composite(circle_text(size, "FINANCIM BE • GRANTE • KREDI • ", F(26, 800), GOLD, 122))
+        hero = job.get("hero", "10%")
+        sd.text((size / 2, size / 2 - 8), hero, font=F(70, 800), fill=GOLD, anchor="mm")
+        sd.text((size / 2, size / 2 + 46), "GRANT", font=F(24, 800), fill=GOLD, anchor="mm")
+        st = st.rotate(-12, resample=Image.BICUBIC)
+        layer.alpha_composite(st, (W - size - 50, y_tag - size + 30))
     elif style == "kicker":
         k = "FINANCIM  BE   ·   GRANTE  &  KREDI"
         d.text((72, y_tag + 8), k, font=F(30, 800), fill=GOLD)
@@ -173,7 +236,7 @@ def cover(photo, job, style=None):
     else:
         d.rounded_rectangle([72, y_tag, 72 + tw + 44, y_tag + 56], radius=8, fill=BLUE)
         d.text((94, y_tag + 10), tag, font=F(30, 700), fill=WHITE)
-    hl = job.get("title_highlight") if style in ("kicker", "gold_tag") else None
+    hl = job.get("title_highlight") if style in ("kicker", "gold_tag", "gold_frame", "duotone") else None
     for ln in lines:
         x = 72
         if hl and hl in ln:

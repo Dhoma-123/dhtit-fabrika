@@ -57,9 +57,11 @@
   ],
   "title_highlight": "Grant BE deri në 10%",
   "cover_options": [
-    "gold_tag",
-    "side_bar",
-    "corner_badge",
-    "kicker"
-  ]
+    "big_number",
+    "gold_frame",
+    "duotone",
+    "stamp"
+  ],
+  "hero": "10%",
+  "hero_label": "GRANT BE"
 }
