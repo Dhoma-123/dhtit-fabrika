@@ -2,7 +2,7 @@
 
 Usage: python fabrika/publish.py publish/<name>.json
 publish file: {"video": "out/reels/<name>-A.mp4"} or {"images": ["out/.../01.jpg", ...]},
-              "caption": "...", "targets": ["instagram", "facebook"], "when": "now" | "2026-12-08T11:00", "facebook_link": optional (Facebook only)
+              "caption": "...", "targets": ["instagram", "facebook"], "when": "now" | "2026-12-08T11:00", "facebook_link": optional (added on Facebook and LinkedIn, where links are clickable); targets may include "linkedin" once the Chamber's LinkedIn Page is connected in Buffer
 Only files Mario has approved go into publish/. Results land in published/<name>.json;
 targets already published there are skipped, so re-running is safe.
 """
@@ -79,7 +79,8 @@ def main(path):
             done[svc] = {"error": "no channel"}
             failed = True
             continue
-        text = job["caption"] + (("\n" + job["facebook_link"]) if svc == "facebook" and job.get("facebook_link") else "")
+        text = job["caption"] + (("\n" + job["facebook_link"]) if svc in ("facebook", "linkedin") and job.get("facebook_link")
+                                 and job["facebook_link"] not in job["caption"] else "")
         inp = {"text": text + CREDIT, "channelId": chans[svc][0], "schedulingType": "automatic",
                "assets": assets, **when}
         if svc == "instagram":
