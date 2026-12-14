@@ -1,0 +1,54 @@
+{
+  "tag": "AFAT · 31 dhjetor",
+  "title": "Dividendi: 15% për çdo shpërndarje nga 1 janari 2027",
+  "subtitle": "Edhe për fitimet e viteve të kaluara",
+  "source": "Ligji nr. 125/2026 për tatimin mbi të ardhurat · Kuvendi i Shqipërisë",
+  "source_short": "Ligji nr. 125/2026",
+  "photo_queries": [
+    "business meeting documents"
+  ],
+  "slides": [
+    {
+      "heading": "Çfarë ndryshon",
+      "rows": [
+        {
+          "value": "8% → 15%",
+          "label": "tatimi mbi dividendin, nga 1 janari 2027"
+        },
+        {
+          "value": "Pa kalim",
+          "label": "teksti i miratuar nga Kuvendi nuk ka dispozitë kalimtare për fitimet e 2026-s dhe më herët"
+        }
+      ],
+      "note": "Pra, fitimi i shpërndarë nga 1 janari 2027 tatohet me 15%, pavarësisht vitit kur është krijuar."
+    },
+    {
+      "heading": "Kë prek dhe sa",
+      "rows": [
+        {
+          "value": "Ortakët",
+          "label": "dhe aksionarët e shoqërive (sh.p.k., sh.a.) që marrin dividend"
+        },
+        {
+          "value": "27,75%",
+          "label": "tatimi gjithsej mbi fitimin e shpërndarë (15% fitim + 15% dividend), nga 21,8% sot"
+        }
+      ],
+      "note": "Tatimi mbi fitimin e shoqërisë mbetet 15%."
+    },
+    {
+      "heading": "Çfarë të bëni para 31 dhjetorit",
+      "rows": [
+        {
+          "value": "Fitimi i mbartur",
+          "label": "nëse planifikoni ta shpërndani, flisni tani me kontabilistin"
+        },
+        {
+          "value": "Dokumentet",
+          "label": "vendimi i ortakëve, pasqyrat dhe pagesa duhet të jenë në rregull"
+        }
+      ],
+      "note": "Ligji hyn në fuqi 15 ditë pas botimit në Fletoren Zyrtare, me efekt nga 1 janari 2027."
+    }
+  ]
+}
