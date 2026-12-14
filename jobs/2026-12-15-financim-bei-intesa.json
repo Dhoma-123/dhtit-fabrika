@@ -13,7 +13,7 @@
       "rows": [
         {
           "value": "20 mln €",
-          "label": "linjë krediti e BEI-së për biznese shqiptare, përmes Intesa Sanpaolo Bank Albania"
+          "label": "linjë krediti e BEI-së për biznese shqiptare, përmes një banke partnere në Shqipëri"
         },
         {
           "value": "deri 10%",
@@ -45,14 +45,14 @@
       "rows": [
         {
           "value": "Në bankë",
-          "label": "në degët e Intesa Sanpaolo Bank Albania: tel. +355 4 2276000, info@intesasanpaolobank.al"
+          "label": "kredia dhe granti jepen përmes bankës partnere të BEI-së"
         },
         {
           "value": "Pyesni",
           "label": "për interesin, afatin e kredisë dhe nëse projekti juaj kualifikohet për grantin"
         }
       ],
-      "note": "Burimet zyrtare nuk shpallin afat aplikimi: pyesni bankën."
+      "note": "Më shumë të dhëna te njoftimi zyrtar i Delegacionit të BE-së: linku në përshkrim."
     }
   ]
 }
