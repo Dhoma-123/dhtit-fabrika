@@ -1,0 +1,35 @@
+{
+  "styles": [
+    "A"
+  ],
+  "music": "uplifting-1.mp3",
+  "source_short": "Ligji nr. 125/2026 për tatimin mbi të ardhurat · Kuvendi, 27.11.2026",
+  "closing_say": "Ndiqni Dhomën e Tregtisë për çdo ndryshim që prek biznesin tuaj.",
+  "beats": [
+    {
+      "photo": 1822531,
+      "tag": "PAGAT · 1 janar 2027",
+      "big": "Ndryshon tatimi mbi pagat nga janari",
+      "small": "13% deri në 300 000 lekë bruto në muaj (sot 200 000)",
+      "say": "Nga një janari ndryshon tatimi mbi pagat. Norma trembëdhjetë për qind vlen deri në treqind mijë lekë bruto në muaj, nga dyqind mijë sot."
+    },
+    {
+      "photo": 7574111,
+      "big": "23% deri në 700 000 lekë, 30% mbi to",
+      "small": "Norma 30% është e re",
+      "say": "Pjesa e pagës nga treqind deri në shtatëqind mijë lekë tatohet me njëzet e tre për qind. Pjesa mbi shtatëqind mijë, me tridhjetë për qind."
+    },
+    {
+      "photo": 563802,
+      "big": "Deri në 200 000 lekë: asgjë nuk ndryshon",
+      "small": "300 000–700 000 lekë bruto: 10 000 lekë më pak tatim në muaj",
+      "say": "Deri në dyqind mijë lekë, asgjë nuk ndryshon. Më lart, tatimi bie deri në dhjetë mijë lekë në muaj. Rritet vetëm mbi rreth tetëqind e dyzet mijë."
+    },
+    {
+      "photo": 913162,
+      "big": "Listëpagesa e janarit me tabelën e re",
+      "small": "Përditësoni programin e pagave para janarit",
+      "say": "Përditësoni programin e pagave para listëpagesës së janarit. Te kontratat me pagë neto të garantuar, kostoja juaj bruto mund të ulet."
+    }
+  ]
+}
