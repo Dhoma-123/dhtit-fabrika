@@ -1,0 +1,83 @@
+{
+  "video": "out/reels/2026-12-15-tatimi-pagave-A.mp4",
+  "word_match": 0.86,
+  "missing_words": [
+    "13",
+    "mijë",
+    "shtatëqind",
+    "bie",
+    "tetëqind",
+    "40",
+    "së",
+    "ulet",
+    "çdo"
+  ],
+  "forbidden_heard": [],
+  "numbers_script": [
+    "1",
+    "13",
+    "23",
+    "30",
+    "10",
+    "40"
+  ],
+  "numbers_heard": [
+    "1",
+    "30",
+    "300",
+    "000",
+    "200",
+    "000",
+    "300",
+    "000",
+    "700",
+    "000",
+    "23",
+    "700",
+    "000",
+    "30",
+    "200",
+    "000",
+    "10",
+    "000",
+    "820",
+    "000"
+  ],
+  "heard": [
+    {
+      "start": 0.0,
+      "end": 9.0,
+      "text": "Nga një janari ndryshon tatimi mbi pagat. Norma 30% vlem dheri në 300.000 lek bruto në muaj nga 200.000 sot."
+    },
+    {
+      "start": 9.9,
+      "end": 18.8,
+      "text": "Piesa e pagës nga 300.000 dheri në 700.000 lek tatohet me 23%, piesa mbi 700.000 me 30%."
+    },
+    {
+      "start": 18.8,
+      "end": 25.6,
+      "text": "Dheri në 200.000 lek asgjë nuk ndryshon. Më lartë, tatimi bje dheri në 10.000 lek në muaj."
+    },
+    {
+      "start": 25.6,
+      "end": 29.1,
+      "text": "E rritet vetëm bireth 820.000."
+    },
+    {
+      "start": 29.9,
+      "end": 33.5,
+      "text": "Për ditësoni, programin e pagave para listë pagesës e janarit."
+    },
+    {
+      "start": 34.1,
+      "end": 38.4,
+      "text": "Te kontratat me pag neto të garantuar, kostoja juaj bruto mund të ullat."
+    },
+    {
+      "start": 39.3,
+      "end": 42.8,
+      "text": "Ndiqni dhomën e trektis për gjithë dëndryshim që prekë biznesin të uaj."
+    }
+  ]
+}
