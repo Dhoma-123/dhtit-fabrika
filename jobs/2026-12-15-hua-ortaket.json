@@ -4,30 +4,52 @@
   "subtitle": "Me 15%, kur nuk janë transaksione financiare reale",
   "source": "Ligji nr. 125/2026 për tatimin mbi të ardhurat · Kuvendi i Shqipërisë",
   "source_short": "Ligji nr. 125/2026",
-  "photo_queries": ["business handshake contract"],
-  "photo_ids": [733239],
+  "photo_queries": [
+    "business handshake contract"
+  ],
+  "photo_ids": [
+    733239
+  ],
   "slides": [
     {
       "heading": "Çfarë ndryshon",
       "rows": [
-        {"value": "Hua = dividend", "label": "paradhëniet, huatë ose financimet e tjera që shoqëria u jep ortakëve, kur nuk janë transaksione financiare reale ose shlyerje e një detyrimi ekzistues"},
-        {"value": "15%", "label": "tatimi mbi dividendin nga 1 janari 2027, pa zbritur asnjë kosto"}
+        {
+          "value": "Huatë",
+          "label": "paradhëniet, huatë ose financimet e tjera që shoqëria u jep ortakëve tatohen si dividend, kur nuk janë transaksione financiare reale ose shlyerje e një detyrimi ekzistues"
+        },
+        {
+          "value": "15%",
+          "label": "tatimi mbi dividendin nga 1 janari 2027, pa zbritur asnjë kosto"
+        }
       ],
       "note": "Ligji i quan këto shuma shpërndarje të tërthortë të fitimit."
     },
     {
       "heading": "Kë prek",
       "rows": [
-        {"value": "Sh.p.k. dhe sh.a.", "label": "që u japin ortakëve ose aksionarëve paradhënie, hua ose financime të tjera"},
-        {"value": "Ortakët", "label": "që marrin para nga shoqëria jashtë pagës dhe dividendit të deklaruar"}
+        {
+          "value": "Shoqëritë",
+          "label": "sh.p.k. dhe sh.a. që u japin ortakëve ose aksionarëve paradhënie, hua ose financime të tjera"
+        },
+        {
+          "value": "Ortakët",
+          "label": "që marrin para nga shoqëria jashtë pagës dhe dividendit të deklaruar"
+        }
       ],
       "note": "Huatë reale dhe shlyerjet e borxheve ekzistuese nuk përfshihen."
     },
     {
       "heading": "Çfarë të bëni para 31 dhjetorit",
       "rows": [
-        {"value": "Gjendjet", "label": "rishikoni me kontabilistin llogaritë e hapura me ortakët"},
-        {"value": "Dokumentet", "label": "huatë reale duhet të kenë dokumente që e vërtetojnë"}
+        {
+          "value": "Gjendjet",
+          "label": "rishikoni me kontabilistin llogaritë e hapura me ortakët"
+        },
+        {
+          "value": "Dokumentet",
+          "label": "huatë reale duhet të kenë dokumente që e vërtetojnë"
+        }
       ],
       "note": "Ligji hyn në fuqi 15 ditë pas botimit në Fletoren Zyrtare, me efekt nga 1 janari 2027."
     }
