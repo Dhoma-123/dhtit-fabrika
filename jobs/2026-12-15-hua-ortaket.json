@@ -16,14 +16,14 @@
       "rows": [
         {
           "value": "Huatë",
-          "label": "paradhëniet, huatë ose financimet e tjera që shoqëria u jep ortakëve tatohen si dividend, kur nuk janë transaksione financiare reale ose shlyerje e një detyrimi ekzistues"
+          "label": "paradhëniet, huatë ose financimet e tjera për ortakët tatohen si dividend, kur nuk janë transaksione financiare reale ose shlyerje borxhi"
         },
         {
           "value": "15%",
           "label": "tatimi mbi dividendin nga 1 janari 2027, pa zbritur asnjë kosto"
         }
       ],
-      "note": "Ligji i quan këto shuma shpërndarje të tërthortë të fitimit."
+      "note": "Ligji i quan shpërndarje të tërthortë të fitimit."
     },
     {
       "heading": "Kë prek",
