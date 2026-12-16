@@ -1,0 +1,64 @@
+{
+  "video": "out/reels/2026-12-16-tvsh-stoku-A.mp4",
+  "word_match": 0.94,
+  "missing_words": [
+    "ta",
+    "gjashtëqind",
+    "mijë",
+    "çdo"
+  ],
+  "forbidden_heard": [],
+  "numbers_script": [
+    "1",
+    "31",
+    "15",
+    "1",
+    "21",
+    "84",
+    "14"
+  ],
+  "numbers_heard": [
+    "1",
+    "31",
+    "15",
+    "1",
+    "600",
+    "000",
+    "21",
+    "84",
+    "000",
+    "14"
+  ],
+  "heard": [
+    {
+      "start": 0.0,
+      "end": 9.9,
+      "text": "Nëse hyni në të vëshën nga një janari, numëroni malrat për rishitje më 31 djetor dhe dorëzoni inventarin dheri më 15 shkurt."
+    },
+    {
+      "start": 10.8,
+      "end": 18.5,
+      "text": "Të vëshën e stokut mund të azbritni vetëm për malrat e blera me të vëshë gjatë këti viti, me fatur, vendoset në deklaratën e janarit."
+    },
+    {
+      "start": 19.4,
+      "end": 23.1,
+      "text": "Shembul, shisni 1 milion lek dhe blini 600.000."
+    },
+    {
+      "start": 23.6,
+      "end": 28.2,
+      "text": "Me 21%, paguani 84.000 lek të vëshë për ato muaj."
+    },
+    {
+      "start": 28.2,
+      "end": 36.5,
+      "text": "Deklarata dhe pagesa bëhen dheri më 14 muaj të pasardhës, për ditësonit që tani programin e faturimit me normat e reja."
+    },
+    {
+      "start": 37.5,
+      "end": 41.5,
+      "text": "Ndiqni dhomen e trektis për gjithon dryshim që prekë biznesin tuaj."
+    }
+  ]
+}
