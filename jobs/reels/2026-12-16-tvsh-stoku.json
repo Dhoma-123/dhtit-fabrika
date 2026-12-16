@@ -1,7 +1,9 @@
 {
-  "styles": ["A"],
+  "styles": [
+    "A"
+  ],
   "music": "uplifting-1.mp3",
-  "source_short": "Administrata Tatimore, Pyetje dhe përgjigje, 06.12.2026 · Ligji nr. 126/2026",
+  "source_short": "Administrata Tatimore, 06.12.2026 · Ligji nr. 126/2026",
   "closing_say": "Ndiqni Dhomën e Tregtisë për çdo ndryshim që prek biznesin tuaj.",
   "beats": [
     {
@@ -9,25 +11,25 @@
       "tag": "TVSH · 1 janar 2027",
       "big": "Hyni në TVSH? Stoku i 31 dhjetorit ka rëndësi",
       "small": "Inventari në e-Filing deri më 15 shkurt 2027",
-      "say": "Nëse hyni në tëvëshë nga një janari, numëroni mallrat për rishitje më tridhjetë e një dhjetor dhe dorëzoni inventarin deri më pesëmbëdhjetë shkurt."
+      "say": "Hyni në tëvëshë nga një janari? Numëroni mallrat për rishitje më tridhjetë e një dhjetor dhe dorëzoni inventarin deri më pesëmbëdhjetë shkurt."
     },
     {
       "photo": 5073845,
       "big": "TVSH-ja e stokut zbritet vetëm me faturë të 2026",
       "small": "Pa faturë, ose e blerë para 2026: pa zbritje",
-      "say": "Tëvëshë-në e stokut mund ta zbritni vetëm për mallrat e blera me tëvëshë gjatë këtij viti, me faturë. Vendoset në deklaratën e janarit."
+      "say": "Tëvëshë-në e stokut e zbritni vetëm për mallrat e blera me tëvëshë këtë vit, me faturë, te deklarata e janarit."
     },
     {
       "photo": 4966988,
       "big": "Shitje 1 milion, blerje 600 000 lekë (pa TVSH)",
       "small": "TVSH 21%: 210 000 − 126 000 = 84 000 lekë për t'u paguar",
-      "say": "Shembull: shisni një milion lekë dhe blini gjashtëqind mijë. Me njëzet e një për qind, paguani tetëdhjetë e katër mijë lekë tëvëshë për atë muaj."
+      "say": "Shembull: shitje një milion lekë, blerje gjashtëqind mijë. Me njëzet e një për qind, paguani tetëdhjetë e katër mijë lekë tëvëshë."
     },
     {
-      "photo": 5003624,
+      "photo": 3191763,
       "big": "Deklarata dhe pagesa deri më 14 të muajit",
       "small": "Përditësoni programin e faturimit para 1 janarit",
-      "say": "Deklarata dhe pagesa bëhen deri më katërmbëdhjetë të muajit pasardhës. Përditësoni që tani programin e faturimit me normat e reja."
+      "say": "Deklarata dhe pagesa bëhen deri më katërmbëdhjetë të muajit pasardhës. Përditësoni që tani programin e faturimit."
     }
   ]
 }
