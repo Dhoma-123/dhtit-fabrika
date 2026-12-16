@@ -1,0 +1,57 @@
+{
+  "tag": "BE · 30 dhjetor 2026",
+  "title": "Eksport në BE: druri dhe mobiljet duan dokumente të reja nga 30 dhjetori",
+  "subtitle": "Rregullorja e BE-së për produktet pa shpyllëzim (EUDR)",
+  "source": "Rregullorja (BE) 2023/1115, ndryshuar me 2025/2650 · Komisioni Europian",
+  "source_short": "Rregullorja (BE) 2023/1115",
+  "photo_queries": [
+    "lumber sawmill"
+  ],
+  "photo_ids": [
+    3415637
+  ],
+  "slides": [
+    {
+      "heading": "Çfarë ndryshon",
+      "rows": [
+        {
+          "value": "30.12.2026",
+          "label": "importuesit në BE duhet të dorëzojnë një deklaratë në sistemin e BE-së para se ta hedhin produktin në treg"
+        },
+        {
+          "value": "Prova",
+          "label": "që produkti nuk vjen nga toka e shpyllëzuar pas 31.12.2020 dhe është prodhuar sipas ligjit të vendit"
+        }
+      ],
+      "note": "Për mikro dhe ndërmarrjet e vogla në BE afati është 30.06.2027, përveç produkteve të drurit."
+    },
+    {
+      "heading": "Kë prek në Shqipëri",
+      "rows": [
+        {
+          "value": "Druri",
+          "label": "eksportuesit e lëndës drusore, mobiljeve prej druri, letrës dhe produkteve të tjera nga druri"
+        },
+        {
+          "value": "Të tjera",
+          "label": "lëkura e gjedhit, kafeja, kakaoja, soja, kauçuku, vaji i palmës dhe produktet prej tyre"
+        }
+      ],
+      "note": "Deklaratën e dorëzon importuesi në BE, por të dhënat do t'jua kërkojë juve si furnitor."
+    },
+    {
+      "heading": "Çfarë të përgatisni",
+      "rows": [
+        {
+          "value": "Vendndodhja",
+          "label": "koordinatat e parcelës ku u pre druri ose u prodhua lënda e parë"
+        },
+        {
+          "value": "Ligjshmëria",
+          "label": "dokumente që provojnë origjinën e ligjshme të lëndës së parë"
+        }
+      ],
+      "note": "Shqipëria është në listën e BE-së të vendeve me rrezik të ulët: procedura është më e thjeshtë, por të dhënat duhen."
+    }
+  ]
+}
