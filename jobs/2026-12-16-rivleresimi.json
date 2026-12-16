@@ -1,0 +1,57 @@
+{
+  "tag": "AFAT",
+  "title": "Rivlerësimi i pronave me 5% shtyhet deri më 31 dhjetor 2027",
+  "subtitle": "Kuvendi miratoi zgjatjen më 14.12.2026; hyn në fuqi pas botimit në Fletoren Zyrtare",
+  "source": "Ligji nr. 85/2025 për rivlerësimin e pasurisë së paluajtshme dhe shtesa e miratuar nga Kuvendi më 14.12.2026",
+  "source_short": "Ligji nr. 85/2025 · Kuvendi",
+  "photo_queries": [
+    "real estate keys house"
+  ],
+  "photo_ids": [
+    4780574
+  ],
+  "slides": [
+    {
+      "heading": "Çfarë ndryshon",
+      "rows": [
+        {
+          "value": "2027",
+          "label": "afati për rivlerësimin shtyhet me një vit, deri më 31 dhjetor 2027 (sot 31 dhjetor 2026)"
+        },
+        {
+          "value": "5%",
+          "label": "tatimi mbetet i njëjtë: mbi diferencën mes vlerës së re dhe vlerës së regjistruar"
+        }
+      ],
+      "note": "Pa rivlerësim, fitimi nga shitja e pronës tatohet zakonisht me 15%."
+    },
+    {
+      "heading": "Për bizneset",
+      "rows": [
+        {
+          "value": "Shoqëritë",
+          "label": "që i mbajnë pronat në bilanc nën vlerën e tregut mund t'i rivlerësojnë"
+        },
+        {
+          "value": "Baza",
+          "label": "5% mbi diferencën mes vlerës së rivlerësuar dhe vlerës kontabël"
+        }
+      ],
+      "note": "Diferenca nuk amortizohet për qëllime tatimore. Në shitje, vlera e rivlerësuar zbritet nga çmimi."
+    },
+    {
+      "heading": "Si aplikohet",
+      "rows": [
+        {
+          "value": "e-Albania",
+          "label": "shërbimi \"Rivlerësimi i pasurisë\" pranë ASHK"
+        },
+        {
+          "value": "Vlera",
+          "label": "me çmimet fiskale minimale ose me ekspert të licencuar, jo më pak se çmimi fiskal"
+        }
+      ],
+      "note": "Derisa shtesa të botohet në Fletoren Zyrtare, afati në fuqi mbetet 31 dhjetor 2026."
+    }
+  ]
+}
