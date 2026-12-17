@@ -1,0 +1,57 @@
+{
+  "tag": "AFAT · 31 dhjetor 2026",
+  "title": "Fermerët: kërkesa për kompensimin 10% deri më 31 dhjetor",
+  "subtitle": "Për shitjet e janar–qershor 2026 te grumbulluesit dhe përpunuesit",
+  "source": "Udhëzimi nr. 19/2014 i MFE, ndryshuar me nr. 4/2026 · Administrata Tatimore",
+  "source_short": "Udhëzimi nr. 19/2014, ndryshuar · Tatimet",
+  "photo_queries": [
+    "vegetable harvest farmer"
+  ],
+  "photo_ids": [
+    2206895
+  ],
+  "slides": [
+    {
+      "heading": "Afatet",
+      "rows": [
+        {
+          "value": "31.12.2026",
+          "label": "kërkesa për shitjet e kryera janar–qershor 2026"
+        },
+        {
+          "value": "30.06.2027",
+          "label": "kërkesa për shitjet e kryera korrik–dhjetor 2026"
+        }
+      ],
+      "note": "Kompensimi është 10% e vlerës së faturave të periudhës. Tatimet e paguajnë në llogarinë bankare të fermerit brenda 30 ditëve."
+    },
+    {
+      "heading": "Kush përfiton",
+      "rows": [
+        {
+          "value": "Fermerët",
+          "label": "me NIPT, jo në TVSH, me xhiro vjetore nën pragun e regjistrimit për TVSH"
+        },
+        {
+          "value": "Blerësit",
+          "label": "grumbullues, përpunues ose agroturizëm i certifikuar, të regjistruar në TVSH"
+        }
+      ],
+      "note": "Blerësi lëshon faturë tatimore pa TVSH, të fiskalizuar, në momentin e dorëzimit të produktit."
+    },
+    {
+      "heading": "Si aplikohet",
+      "rows": [
+        {
+          "value": "e-Filing",
+          "label": "\"Kërkesë për rimbursim të fermerëve\": zgjidhni faturat e periudhës dhe llogarinë bankare"
+        },
+        {
+          "value": "10 ditë",
+          "label": "për të plotësuar dokumentet, nëse Tatimet ju njoftojnë që mungon diçka"
+        }
+      ],
+      "note": "Kontrolloni që faturat të jenë të fiskalizuara dhe llogaria bankare e regjistruar në e-Filing."
+    }
+  ]
+}
