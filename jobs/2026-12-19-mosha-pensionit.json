@@ -15,12 +15,12 @@
       "heading": "Kushtet për 2027",
       "rows": [
         {
-          "value": "65 vjeç",
-          "label": "burrat, me 39 vjet e 4 muaj sigurim (në 2026: 39 vjet)"
+          "value": "Burrat: 65 vjeç",
+          "label": "dhe 39 vjet e 4 muaj sigurim (në 2026: 65 vjeç, 39 vjet)"
         },
         {
-          "value": "62 vjeç e 2 muaj",
-          "label": "gratë, me 39 vjet e 4 muaj sigurim (në 2026: 62 vjeç, 39 vjet)"
+          "value": "Gratë: 62v 2m",
+          "label": "62 vjeç e 2 muaj dhe 39 vjet e 4 muaj sigurim (në 2026: 62 vjeç, 39 vjet)"
         }
       ],
       "note": "Vlen për ata që plotësojnë moshën nga 1 janari deri më 31 dhjetor 2027. Mosha rritet çdo vit sipas tabelës së ligjit, deri në 67 vjeç për të dy në 2056. Për punët e kategorisë së parë ka kushte të veçanta."
@@ -29,7 +29,7 @@
       "heading": "Çfarë duhet të dinë punëdhënësit",
       "rows": [
         {
-          "value": "Pension + punë",
+          "value": "Pa ndalesë",
           "label": "pensioni i pleqërisë nuk ndalet nëse pensionisti punon në sektorin privat"
         },
         {
