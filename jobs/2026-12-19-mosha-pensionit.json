@@ -1,0 +1,43 @@
+{
+  "tag": "PENSIONI · 1 janar 2027",
+  "title": "Mosha e pensionit në 2027: 65 vjeç për burrat, 62 vjeç e 2 muaj për gratë",
+  "subtitle": "Për të dy: 39 vjet e 4 muaj sigurim",
+  "source": "Ligji nr. 7703/1993 \"Për sigurimet shoqërore\", i ndryshuar, nenet 31, 57, 92 · ISSH",
+  "source_short": "Ligji nr. 7703/1993, neni 92 · ISSH",
+  "photo_queries": [
+    "senior worker office"
+  ],
+  "photo_ids": [
+    9603171
+  ],
+  "slides": [
+    {
+      "heading": "Kushtet për 2027",
+      "rows": [
+        {
+          "value": "65 vjeç",
+          "label": "burrat, me 39 vjet e 4 muaj sigurim (në 2026: 39 vjet)"
+        },
+        {
+          "value": "62 vjeç e 2 muaj",
+          "label": "gratë, me 39 vjet e 4 muaj sigurim (në 2026: 62 vjeç, 39 vjet)"
+        }
+      ],
+      "note": "Vlen për ata që plotësojnë moshën nga 1 janari deri më 31 dhjetor 2027. Mosha rritet çdo vit sipas tabelës së ligjit, deri në 67 vjeç për të dy në 2056. Për punët e kategorisë së parë ka kushte të veçanta."
+    },
+    {
+      "heading": "Çfarë duhet të dinë punëdhënësit",
+      "rows": [
+        {
+          "value": "Pension + punë",
+          "label": "pensioni i pleqërisë nuk ndalet nëse pensionisti punon në sektorin privat"
+        },
+        {
+          "value": "−0,6% në muaj",
+          "label": "pension i reduktuar deri 3 vjet më herët, vetëm për ata që nuk punojnë"
+        }
+      ],
+      "note": "Kontrolloni cilët punonjës plotësojnë kushtet në 2027, që të planifikoni vazhdimin e punës ose zëvendësimin."
+    }
+  ]
+}
