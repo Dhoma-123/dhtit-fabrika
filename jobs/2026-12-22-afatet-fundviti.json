@@ -1,8 +1,8 @@
 {
   "tag": "AFAT · 31 dhjetor 2026",
   "title": "31 dhjetori: 4 afate që biznesi nuk duhet t'i humbasë",
-  "subtitle": "POS, falja e gjobave, stoku për TVSH, kompensimi i fermerëve",
-  "source": "Ligji nr. 9920/2008, neni 59/3 · Ligji nr. 86/2025 · Ligji nr. 126/2026 · Udhëzimi nr. 19/2014, ndryshuar · Administrata Tatimore",
+  "subtitle": "POS, falja, stoku për TVSH, fermerët",
+  "source": "Ligjet nr. 9920/2008, 86/2025, 126/2026 · Administrata Tatimore",
   "source_short": "Administrata Tatimore · ligjet nr. 9920/2008, 86/2025, 126/2026",
   "photo_queries": [
     "financial documents pen"
@@ -23,7 +23,7 @@
           "label": "gjobat dhe kamatëvonesat e 2015–2024 falen vetëm nëse tatimi paguhet deri më 31.12.2026"
         }
       ],
-      "note": "Për 2015–2019 paguhet 75% e tatimit dhe 25% shuhet; për 2020–2024 paguhet i gjithë tatimi. Pas 31 dhjetorit lehtësitë nuk zbatohen më."
+      "note": "2015–2019: paguhet 75% e tatimit. 2020–2024: paguhet i gjithë tatimi."
     },
     {
       "heading": "TVSH dhe fermerët",
