@@ -1,0 +1,43 @@
+{
+  "tag": "AFAT · 31 dhjetor 2026",
+  "title": "31 dhjetori: 4 afate që biznesi nuk duhet t'i humbasë",
+  "subtitle": "POS, falja e gjobave, stoku për TVSH, kompensimi i fermerëve",
+  "source": "Ligji nr. 9920/2008, neni 59/3 · Ligji nr. 86/2025 · Ligji nr. 126/2026 · Udhëzimi nr. 19/2014, ndryshuar · Administrata Tatimore",
+  "source_short": "Administrata Tatimore · ligjet nr. 9920/2008, 86/2025, 126/2026",
+  "photo_queries": [
+    "financial documents pen"
+  ],
+  "photo_ids": [
+    4900983
+  ],
+  "slides": [
+    {
+      "heading": "Pagesat dhe terminali",
+      "rows": [
+        {
+          "value": "POS",
+          "label": "terminal për pagesa me kartë në çdo pikë shitjeje me para në dorë, deri më 31.12.2026"
+        },
+        {
+          "value": "Falja",
+          "label": "gjobat dhe kamatëvonesat e 2015–2024 falen vetëm nëse tatimi paguhet deri më 31.12.2026"
+        }
+      ],
+      "note": "Për 2015–2019 paguhet 75% e tatimit dhe 25% shuhet; për 2020–2024 paguhet i gjithë tatimi. Pas 31 dhjetorit lehtësitë nuk zbatohen më."
+    },
+    {
+      "heading": "TVSH dhe fermerët",
+      "rows": [
+        {
+          "value": "Stoku",
+          "label": "kush hyn në TVSH nga 1 janari numëron mallrat më 31.12.2026; inventari në e-Filing deri më 15.02.2027"
+        },
+        {
+          "value": "Fermerët",
+          "label": "kërkesa për kompensimin 10% për shitjet e janar–qershor 2026, deri më 31.12.2026"
+        }
+      ],
+      "note": "Kontrolloni me kontabilistin cilat afate ju prekin dhe mos e lini për ditët e fundit të vitit."
+    }
+  ]
+}
