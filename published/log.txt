@@ -65,3 +65,7 @@ Buffer channels: {'linkedin': 'chamber-of-commerce-and-industry-tirana-37167034'
 instagram OK, due 2026-12-18T14:25:25.115Z
 facebook OK, due 2026-12-18T14:25:35.588Z
 linkedin OK, due 2026-12-18T14:25:44.185Z
+Buffer channels: {'linkedin': 'chamber-of-commerce-and-industry-tirana-37167034', 'facebook': 'Dhoma e Tregtisë dhe Industrisë Tiranë', 'instagram': 'cci_tirana'}
+instagram OK, due 2026-12-22T12:39:57.047Z
+facebook OK, due 2026-12-22T12:40:07.901Z
+linkedin OK, due 2026-12-22T12:40:15.947Z
