@@ -209,8 +209,10 @@ def end_layer(source):
     for l in wrap(d, CLOSING, F(52, 700), 860):
         d.text(((W - d.textlength(l, font=F(52, 700))) / 2, y), l, font=F(52, 700), fill=WHITE)
         y += 68
-    s = "Burimi: " + source
-    d.text(((W - d.textlength(s, font=F(32, 500))) / 2, y + 60), s, font=F(32, 500), fill=MUTED)
+    y += 60
+    for l in wrap(d, "Burimi: " + source, F(32, 500), 900):  # long sources wrap instead of running off the card
+        d.text(((W - d.textlength(l, font=F(32, 500))) / 2, y), l, font=F(32, 500), fill=MUTED)
+        y += 44
     return lay
 
 
