@@ -1124,3 +1124,74 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
     }
   ]
 }
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{
+  "video": "out/reels/2026-12-23-tvsh-faturat-A.mp4",
+  "word_match": 0.95,
+  "missing_words": [
+    "lizingu",
+    "ndiqni",
+    "çdo"
+  ],
+  "forbidden_heard": [],
+  "numbers_script": [
+    "1",
+    "21",
+    "10",
+    "21",
+    "20",
+    "10",
+    "2"
+  ],
+  "numbers_heard": [
+    "1",
+    "21",
+    "10",
+    "21",
+    "20",
+    "2",
+    "1"
+  ],
+  "heard": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "Faturat dheri në fund të vitit mbajnë normat e vjetra."
+    },
+    {
+      "start": 4.0,
+      "end": 7.8,
+      "text": "Nga 1 janari, 21%, akomodimi 10."
+    },
+    {
+      "start": 8.6,
+      "end": 16.6,
+      "text": "Parapagim në djetor, mali në janar, fatura përfundimtare del me 21% dhe zbret parapagimin."
+    },
+    {
+      "start": 17.5,
+      "end": 23.7,
+      "text": "Faturat periodike të djetorit lëshohen me 20% vetëm dheri më djet janar, jo më vonë."
+    },
+    {
+      "start": 24.4,
+      "end": 25.0,
+      "text": "Hotelet."
+    },
+    {
+      "start": 25.6,
+      "end": 28.8,
+      "text": "Qëndrimi nga djetori në janar ndahet në dy fatura."
+    },
+    {
+      "start": 28.8,
+      "end": 33.0,
+      "text": "Në dërtimi dhe leasingu, si pas periodës së faturimit."
+    },
+    {
+      "start": 33.9,
+      "end": 37.4,
+      "text": "Ndish një dhomën e trektis për qdo ndryshim që prekë biznesin tuaj."
+    }
+  ]
+}

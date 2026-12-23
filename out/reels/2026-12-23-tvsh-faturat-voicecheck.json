@@ -1,10 +1,8 @@
 {
   "video": "out/reels/2026-12-23-tvsh-faturat-A.mp4",
-  "word_match": 0.93,
+  "word_match": 0.95,
   "missing_words": [
-    "përfundimtare",
     "lizingu",
-    "së",
     "ndiqni",
     "çdo"
   ],
@@ -30,33 +28,43 @@
   "heard": [
     {
       "start": 0.0,
-      "end": 9.7,
-      "text": "Faturat deri në fund të vitit mbajnë normat e vjetra, nga 1 janari 21%, akomodimi 10, edhe për kontratat e vjetra."
+      "end": 3.6,
+      "text": "Faturat dheri në fund të vitit mbajnë normat e vjetra."
     },
     {
-      "start": 10.7,
-      "end": 18.9,
-      "text": "Parapagim në djetor, por mali jepet në janar, fatura për fundim tare deli me 21% dhe zbret të vëshën e parapagimit."
+      "start": 4.0,
+      "end": 7.8,
+      "text": "Nga 1 janari, 21%, akomodimi 10."
     },
     {
-      "start": 19.9,
-      "end": 27.7,
-      "text": "Faturat periodike për muaj në djetor lëshohen me 20% vetëm deri më djet janar, pas kësaj date nuk lejohen më."
+      "start": 8.6,
+      "end": 16.6,
+      "text": "Parapagim në djetor, mali në janar, fatura përfundimtare del me 21% dhe zbret parapagimin."
     },
     {
-      "start": 27.7,
-      "end": 32.7,
-      "text": "Hotelet, që ndrimi nga djetori në janar, ndahet në dy fatura."
+      "start": 17.5,
+      "end": 23.7,
+      "text": "Faturat periodike të djetorit lëshohen me 20% vetëm dheri më djet janar, jo më vonë."
     },
     {
-      "start": 33.3,
-      "end": 38.1,
-      "text": "Ndërtimi dhe leasingu faturohen si pas periodës, jo si pas datës e kontratës."
+      "start": 24.4,
+      "end": 25.0,
+      "text": "Hotelet."
     },
     {
-      "start": 39.0,
-      "end": 42.6,
-      "text": "Ndish një dhomën e trektis për gjdo ndryshim që prekë biznesin tuaj."
+      "start": 25.6,
+      "end": 28.8,
+      "text": "Qëndrimi nga djetori në janar ndahet në dy fatura."
+    },
+    {
+      "start": 28.8,
+      "end": 33.0,
+      "text": "Në dërtimi dhe leasingu, si pas periodës së faturimit."
+    },
+    {
+      "start": 33.9,
+      "end": 37.4,
+      "text": "Ndish një dhomën e trektis për qdo ndryshim që prekë biznesin tuaj."
     }
   ]
 }
