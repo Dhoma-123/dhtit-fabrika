@@ -11,25 +11,25 @@
       "tag": "TVSH · 1 janar 2027",
       "big": "Fatura deri më 31 dhjetor: TVSH 20% dhe 6%",
       "small": "Nga 1 janari: 21%, akomodimi 10%",
-      "say": "Faturat deri në fund të vitit mbajnë normat e vjetra. Nga një janari: njëzet e një për qind, akomodimi dhjetë, edhe për kontratat e vjetra."
+      "say": "Faturat deri në fund të vitit mbajnë normat e vjetra. Nga një janari: njëzet e një për qind, akomodimi dhjetë."
     },
     {
       "photo": 5480508,
       "big": "Parapagim në dhjetor, furnizim në janar? 21%",
       "small": "Fatura përfundimtare zbret TVSH-në e parapagimit",
-      "say": "Parapagim në dhjetor, por malli jepet në janar? Fatura përfundimtare del me njëzet e një për qind dhe zbret tëvëshë-në e parapagimit."
+      "say": "Parapagim në dhjetor, malli në janar? Fatura përfundimtare del me njëzet e një për qind dhe zbret parapagimin."
     },
     {
       "photo": 7574111,
       "big": "Faturat periodike të dhjetorit: deri më 10 janar",
       "small": "Me normën 20%; pas 10 janarit nuk lëshohen më",
-      "say": "Faturat periodike për muajin dhjetor lëshohen me njëzet për qind vetëm deri më dhjetë janar. Pas kësaj date nuk lejohen më."
+      "say": "Faturat periodike të dhjetorit lëshohen me njëzet për qind vetëm deri më dhjetë janar, jo më vonë."
     },
     {
       "photo": 4292266,
       "big": "Hotel nga dhjetori në janar: dy fatura",
       "small": "Ndërtimi, lizingu, shërbimet: sipas periudhës së faturimit",
-      "say": "Hotelet: qëndrimi nga dhjetori në janar ndahet në dy fatura. Ndërtimi dhe lizingu faturohen sipas periudhës, jo sipas datës së kontratës."
+      "say": "Hotelet: qëndrimi nga dhjetori në janar ndahet në dy fatura. Ndërtimi dhe lizingu: sipas periudhës së faturimit."
     }
   ]
 }
