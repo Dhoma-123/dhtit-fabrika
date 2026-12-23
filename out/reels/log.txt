@@ -5,3 +5,4 @@ rendered /home/runner/work/dhtit-fabrika/dhtit-fabrika/out/reels/2026-12-12-tvsh
 rendered /home/runner/work/dhtit-fabrika/dhtit-fabrika/out/reels/2026-12-15-tatimi-pagave-A.mp4 43.4 s
 rendered /home/runner/work/dhtit-fabrika/dhtit-fabrika/out/reels/2026-12-16-tvsh-stoku-A.mp4 42.1 s
 rendered /home/runner/work/dhtit-fabrika/dhtit-fabrika/out/reels/2026-12-16-tvsh-stoku-A.mp4 39.9 s
+rendered /home/runner/work/dhtit-fabrika/dhtit-fabrika/out/reels/2026-12-23-tvsh-faturat-A.mp4 43.2 s
