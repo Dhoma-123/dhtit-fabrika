@@ -4,24 +4,42 @@
   "subtitle": "Çfarë duhet të kontrollojë sot çdo tregtar ushqimesh",
   "source": "Këshilli i Ministrave · ndryshim i VKM nr. 953/2014 · Ligji nr. 126/2026",
   "source_short": "Këshilli i Ministrave · ndryshim i VKM nr. 953/2014",
-  "photo_queries": ["fruit stall"],
-  "photo_ids": [8773085],
+  "photo_queries": [
+    "fruit stall"
+  ],
+  "photo_ids": [
+    8773085
+  ],
   "slides": [
     {
       "heading": "Çfarë u miratua",
       "rows": [
-        {"value": "6%", "label": "TVSH për ushqimet dhe produktet higjienike të Aneksit 7, sipas kodeve të Nomenklaturës së Kombinuar (në vend të 20%)", "down": true},
-        {"value": "1.1.2027", "label": "zbatohet nga 1 janari, pas botimit në Fletoren Zyrtare"}
+        {
+          "value": "6%",
+          "label": "TVSH për ushqimet dhe produktet higjienike të Aneksit 7, sipas kodeve të Nomenklaturës së Kombinuar (në vend të 20%)",
+          "down": true
+        },
+        {
+          "value": "1.1.2027",
+          "label": "zbatohet nga 1 janari, pas botimit në Fletoren Zyrtare"
+        }
       ],
-      "note": "Teksti i plotë dhe Aneksi 7 ende nuk janë botuar zyrtarisht. Kontrolloni listën përfundimtare para se të ndryshoni kodet."
+      "note": "Teksti i plotë dhe Aneksi 7 ende nuk janë botuar zyrtarisht."
     },
     {
       "heading": "Çfarë të bëni",
       "rows": [
-        {"value": "Kodet", "label": "kontrolloni kodin e çdo produkti në Aneksin 7 dhe ndryshoni normën në sistemin e fiskalizimit nga 20% në 6%"},
-        {"value": "−11,6%", "label": "ulja e pritur e çmimit me çmimin pa TVSH të pandryshuar (akti normativ i dhjetorit)", "down": true}
+        {
+          "value": "Kodet",
+          "label": "kontrolloni kodin e çdo produkti në Aneksin 7 dhe ndryshoni normën në sistemin e fiskalizimit nga 20% në 6%"
+        },
+        {
+          "value": "−11,6%",
+          "label": "ulja e pritur e çmimit me çmimin pa TVSH të pandryshuar (akti normativ i dhjetorit)",
+          "down": true
+        }
       ],
-      "note": "Sipas vendimit, fermerët në skemën e kompensimit kanë prag regjistrimi në TVSH 10 milionë lekë xhiro në vit."
+      "note": "Fermerët në skemën e kompensimit: prag regjistrimi në TVSH 10 mln lekë."
     }
   ]
 }
